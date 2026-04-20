@@ -1,0 +1,110 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "autoname": "field:ulb",
+ "creation": "2024-09-19 18:15:07.082709",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "ulb",
+  "arrear_penalty",
+  "total_penalty",
+  "applicable_date",
+  "enable_for_citizen",
+  "enable_for_ulb",
+  "enable_for_pos"
+ ],
+ "fields": [
+  {
+   "columns": 4,
+   "default": "0",
+   "fieldname": "arrear_penalty",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Arrear Penalty"
+  },
+  {
+   "columns": 4,
+   "default": "0",
+   "fieldname": "total_penalty",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Total Penalty"
+  },
+  {
+   "fieldname": "ulb",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "ULB",
+   "options": "ULB",
+   "unique": 1
+  },
+  {
+   "fieldname": "applicable_date",
+   "fieldtype": "Date",
+   "label": "Applicable Date"
+  },
+  {
+   "default": "0",
+   "fieldname": "enable_for_citizen",
+   "fieldtype": "Check",
+   "label": "Enable For Citizen"
+  },
+  {
+   "default": "0",
+   "fieldname": "enable_for_ulb",
+   "fieldtype": "Check",
+   "label": "Enable For ULB"
+  },
+  {
+   "default": "0",
+   "fieldname": "enable_for_pos",
+   "fieldtype": "Check",
+   "label": "Enable For POS"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-03-24 22:40:00.590233",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Water Lok Adalat Penalty",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "import": 1,
+   "read": 1,
+   "role": "Water Administrator",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "read": 1,
+   "role": "Water CMO",
+   "select": 1
+  },
+  {
+   "read": 1,
+   "role": "Water HOD",
+   "select": 1
+  },
+  {
+   "read": 1,
+   "role": "Water Clerk",
+   "select": 1
+  },
+  {
+   "read": 1,
+   "role": "Water Accountant",
+   "select": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

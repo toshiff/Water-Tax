@@ -1,0 +1,311 @@
+
+<style>
+    /* Reduce padding & margins */
+    .bordered {
+        border: 1px solid #333;
+        margin-bottom: 2px;  /* Less margin between sections */
+        padding: 8px;         /* Slightly less padding */
+        page-break-inside: avoid; /* Avoid page break inside sections */
+    }
+
+    /* Reduce table cell padding to save vertical space */
+    table td {
+        padding: 4px 6px;
+        vertical-align: top;
+    }
+
+    /* Smaller fonts for compactness */
+    .f-xl {
+        font-size: 16px;
+    }
+
+    .f-l {
+        font-size: 11px;
+    }
+
+    .f-s {
+        font-size: 6px;
+    }
+
+    /* Remove extra margin top on tables */
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        /* margin-top: 2px; */
+    }
+
+    /* Reduce vertical spacing on header texts */
+    .section-heading {
+        font-size: 16px;
+        padding: 2px 0;
+        align-items: center;
+        text-align: center;
+    }
+
+    .sub-heading {
+        font-size: 12px;
+        padding-bottom: 4px;
+        align-items: center;
+        text-align: center;
+    }
+
+    /* Optional: Make the signature block smaller */
+    .signature-block {
+        font-size: 11px;
+        padding: 10px 10px 0 10px;
+        align-items: right;
+        text-align: right;
+        justify-content: right;
+    }
+    
+    /* Other existing styles */
+    body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        margin: 0;
+        padding: 0;
+    }
+    .header-container {
+        width: 100%;
+        text-align: center;
+    }
+    .inline-logo {
+        width: 60px;
+        height: auto;
+        display: inline-block;
+    } 
+
+    .section-table {
+        border-top: 1px solid #444;
+    }
+
+    table td strong {
+        font-weight: bold;
+    }
+
+    .note {
+        font-size: 12px;
+        line-height: 1;
+        color: #444;
+        padding-left: 10px;
+    }
+
+    .signature-block img {
+        display: block;
+        /* margin-bottom: 2px; */
+        width: 60px;
+        height: auto;
+        margin-left: auto;
+    }
+
+    .footer-note {
+        font-size: 12px;
+        padding: 4px;
+        color: #333;
+        align-items: right;
+        text-align: right;
+    }
+
+    .divider {
+        text-align: center;
+        margin: 2px 0;
+        font-style: italic;
+        font-size: 8px;
+    }
+
+    .text-right {
+        text-align: right;
+    }
+
+    .text-center {
+        text-align: center;
+    }
+
+    .highlight {
+        background-color: #f7f7f7;
+    }
+
+    .bordered-table {
+        border: 1px solid #333;
+        border-collapse: collapse;
+        width: 100%;
+    }
+
+    .bordered-table td {
+        border: 1px solid #333;
+        padding: 6px 8px;
+    }
+</style>
+
+
+<div class="bordered">
+    <div class="header-container">
+        {% if logo_base64 %}
+            <img src="data:image/png;base64,{{ logo_base64 }}" alt="Logo" class="inline-logo">
+        {% endif %}
+    </div>
+
+    <div class="section-heading"><strong>{{ _(ulb_name if ulb_name else "N/A") }}</strong></div>
+    <div class="section-heading"><strong>{{ _("जल शुल्क बिल") }}</strong></div>
+    <div class="sub-heading"><strong>{{ _("मध्य प्रदेश नगर पालिका अधिनियम 1956 की धारा 174 के अंतर्गत") }}</strong></div>
+
+    <!-- Bill Info -->
+    <table class="f-l section-table">
+        <tr class="highlight">
+            <td><strong>{{ _("बिल क्रमांक") }}:</strong> {{ doc.bill_no or _('N/A') }}</td>
+            <td><strong>{{ _("बिल मुद्रण तिथि") }}:</strong> {{ frappe.utils.formatdate(frappe.utils.getdate(), "dd-MM-yyyy") }}</td>
+        </tr>
+        <tr>
+            <td><strong>{{ _("उपभोक्ता क्रमांक") }}:</strong> {{ doc.water_id or _('N/A') }}</td>
+            <td><strong>{{ _("बिल तिथि") }}:</strong> {{ frappe.utils.formatdate(doc.bill_date, "dd-MM-yyyy") }}</td>
+            
+        </tr>
+        <tr class="highlight">
+            <td><strong>{{ _("पुरानी उपभोक्ता आईडी") }}:</strong> {{ doc.old_water_id or "N/A" }}</td>
+            <td><strong>{{ _("नियत तिथि") }}:</strong> {{ frappe.utils.formatdate(doc.due_date, "dd-MM-yyyy") or 'N/A' }}</td>
+        </tr>
+        <tr>
+            <td><strong>{{ _("संपत्ति आईडी") }}:</strong> {{ doc.property_id or "N/A" }}</td>
+            <td><strong>{{ _("बिल अवधि") }}:</strong> {{ frappe.utils.formatdate(doc.bill_date, "MMMM, YYYY") or "N/A" }}</td>
+        </tr>
+    </table>
+
+    <!-- Consumer Details -->
+    <table class="f-l section-table">
+        <tr class="highlight">
+            <td  colspan="2"><strong>{{ _("उपभोक्ता का नाम") }}:</strong> {{ doc.consumer_name or "N/A" }}</td>
+        </tr>
+        <tr>
+            <td><strong>{{ _("मोबाइल नंबर") }}:</strong> {{ doc.mobile_number if doc.mobile_number else "N/A" }}</td>
+            <td><strong>{{ _("वार्ड/जोन") }}:</strong> {{ doc.ward or "N/A" }}/{{ doc.zone or "N/A" }}</td>
+        </tr>
+        <tr>
+            <td colspan="2"><strong>{{ _("पता") }}:</strong> {{ doc.address or "N/A" }}</td>
+        </tr>
+    </table>
+
+    <!-- Usage Details -->
+    <table class="f-l section-table">
+        <tr class="highlight">
+            <td><strong>{{ _("बिलिंग प्रकार") }}:</strong> {{ doc.billing_type or "N/A" }}</td>
+            <td class="text-center"><strong>{{ _("कनेक्शन का आकार") }}:</strong> {{ doc.connection_size or "N/A" }}</td>
+            <td class="text-right"><strong>{{ _("कनेक्शन उपयोग प्रकार") }}:</strong> {{ doc.water_usage_type or "N/A" }}</td>
+        </tr>
+    </table>
+
+    {% if doc.billing_type == "Metered" %}
+        <table class="f-l section-table">
+                <tr class="highlight">
+                    <td><strong>{{ _("मीटर संख्या") }}:</strong> {{ doc.meter_number if
+                        doc.meter_number else _('N/A') }}
+                    </td>
+                    <td class="text-center"><strong>{{ _("मीटर खपत") }}:</strong> {{ doc.meter_consumption if
+                        doc.meter_consumption else _('N/A') }}
+                    </td>
+                    <td class="text-center"><strong>{{ _("वर्तमान रीडिंग") }}:</strong> {{ 
+                        doc.current_reading if doc.current_reading else "N/A" }}
+                    </td>
+                    <td class="text-right"><strong>{{ _("पिछली रीडिंग") }}:</strong> {{ doc.previous_reading if
+                        doc.previous_reading else _('N/A') }}
+                    </td>
+                </tr>
+        </table>
+    {% endif %}  
+
+    <!-- Amount Details -->
+    <table class="f-l section-table bordered-table" style="border-bottom: 1px solid #333;">
+        <tr class="highlight">
+            <td><strong>{{ _("बकाया राशि") }}:</strong> {{ "%.2f"|format(doc.arrear_fees or 0.00) }}</td>
+            <td><strong>{{ _("वर्तमान माह का बिल") }}:</strong> {{ "%.2f"|format(doc.current_fees or 0.00) }}</td>
+        </tr>
+        <tr>
+            <td><strong>{{ _("बिलंब शुल्क") }}:</strong> {{ "%.2f"|format((doc.current_penalty or 0.00) + (doc.arrear_penalty or 0.00)) }}</td>
+            <td><strong>{{ _("अग्रिम भुगतान") }}:</strong> {{ "%.2f"|format(doc.advance or 0.00) }}</td>
+        </tr>
+        <tr class="highlight">
+            <td><strong>{{ _("कुल राशि") }}:</strong> {{ "%.2f"|format((doc.current_fees or 0.00) + (doc.current_penalty or 0.00) + (doc.arrear_fees or 0.00) + (doc.arrear_penalty or 0.00)) }}</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td colspan="2">
+                <strong>{{ _("शब्दों में कुल राशि") }}:</strong>
+                {{ frappe.utils.money_in_words((doc.current_fees or 0.00) + (doc.current_penalty or 0.00) + (doc.arrear_fees or 0.00) + (doc.arrear_penalty or 0.00)) }}
+            </td>
+        </tr>
+    </table>
+
+    <!-- Notes -->
+    <div class="f-l note">
+        <p>1. आपको पूर्व में धारा 173 का देयक जारी किया गया था, किन्तु आपके द्वारा पूर्ण राशि जमा नहीं की गई है।</p>
+        <p>2. अतः आप इस मांग-पत्र प्राप्ति के 15 दिवस के अंदर उक्त राशि का भुगतान करें, अन्यथा म.प्र. नगर निगम अधिनियम 1956 की धारा 175 के तहत वसूली की सख्त कार्रवाई की जाएगी।</p>
+        <p>3. उपरोक्त देयों का भुगतान यदि आपके द्वारा निगम खजाने में जमा किया गया है, तो उक्त मांग पत्र निरस्त माना जाएगा।</p>
+        <p>4. करदाताओं से अनुरोध है कि अपना मोबाइल नंबर अवश्य दें, जिससे भुगतान की जानकारी आपको एसएमएस के माध्यम से दी जा सके।</p>
+    </div>
+    <!-- Signature -->
+    <div class="signature-block">
+        {% if digital_signature.signature_174 %}
+            <img src="{{ frappe.utils.get_url(digital_signature.signature_174) }}" alt="Signature">
+        {% endif %}
+        {{ _('जल प्रभार / राजस्व अधिकारी') }}<br>
+        {{ _(ulb_name or "") }}
+    </div>
+
+    <div class="footer-note">
+        {{ _('आप इस लिंक के माध्यम से भी भुगतान कर सकते हैं - enagarpalika.mp.gov.in') }}
+    </div>
+</div>
+
+<div class="divider">--------------------------- {{ _('Office Copy') }} ---------------------------</div>
+<div class="bordered">
+    <table class="f-l section-table" style="border-top: 0;">
+        <tr class="highlight">
+            <td><strong>{{ _("उपभोक्ता क्रमांक") }}:</strong> {{ doc.water_id or _('N/A') }}</td>
+            <td><strong>{{ _("बिल तिथि") }}:</strong> {{ frappe.utils.formatdate(doc.bill_date, "dd-MM-yyyy") }}</td>
+            <td><strong>{{ _("नियत तिथि") }}:</strong> {{ frappe.utils.formatdate(doc.due_date, "dd-MM-yyyy") if doc.due_date else "N/A" }}</td>
+        </tr>
+        <tr>
+            <td><strong>{{ _("बिल क्रमांक") }}:</strong> {{ doc.bill_no or _('N/A') }}</td>
+            <td><strong>{{ _("पुरानी उपभोक्ता आईडी") }}:</strong> {{ doc.old_water_id or "N/A" }}</td>
+            <td><strong>{{ _("बिल अवधि") }}:</strong> {{ frappe.utils.formatdate(doc.bill_date, "MMMM, YYYY") if doc.bill_date else "N/A" }}</td>
+        </tr>
+        <tr class="highlight">
+            <td><strong>{{ _("मोबाइल नंबर") }}:</strong> {{ doc.mobile_number if doc.mobile_number else "N/A" }}</td>
+            <td><strong>{{ _("संपत्ति आईडी") }}:</strong> {{ doc.property_id or "N/A" }}</td>
+            <td><strong>{{ _("वार्ड/जोन") }}:</strong> {{ doc.ward or "N/A" }}/{{ doc.zone or "N/A" }}</td>
+        </tr>
+        <tr>
+            <td colspan="3"><strong>{{ _("उपभोक्ता का नाम") }}:</strong> {{ doc.consumer_name or "N/A" }}</td>
+        </tr>
+        <tr>
+            <td colspan="3"><strong>{{ _("पता") }}:</strong> {{ doc.address or "N/A" }}</td>
+        </tr>
+    </table>
+
+    <table class="f-l section-table bordered-table">
+        <tr class="highlight">
+            <td><strong>{{ _("बकाया राशि") }}:</strong> {{ "%.2f"|format(doc.arrear_fees or 0.00) }}</td>
+            <td><strong>{{ _("वर्तमान माह का बिल") }}:</strong> {{ "%.2f"|format(doc.current_fees or 0.00) }}</td>
+        </tr>
+        <tr>
+            <td><strong>{{ _("बिलंब शुल्क") }}:</strong> {{ "%.2f"|format((doc.current_penalty or 0.00) + (doc.arrear_penalty or 0.00)) }}</td>
+            <td><strong>{{ _("अग्रिम भुगतान") }}:</strong> {{ "%.2f"|format(doc.advance or 0.00) }}</td>
+        </tr>
+        <tr class="highlight">
+            <td><strong>{{ _("कुल राशि") }}:</strong> {{ "%.2f"|format((doc.current_fees or 0.00) + (doc.current_penalty or 0.00) + (doc.arrear_fees or 0.00) + (doc.arrear_penalty or 0.00)) }}</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td colspan="2">
+                <strong>{{ _("शब्दों में कुल राशि") }}:</strong>
+                {{ frappe.utils.money_in_words((doc.current_fees or 0.00) + (doc.current_penalty or 0.00) + (doc.arrear_fees or 0.00) + (doc.arrear_penalty or 0.00)) }}
+            </td>
+        </tr>
+    </table>
+        <div class="signature-block" style="margin-top: 30px;">
+        {{ _("प्राप्तकर्ता के हस्ताक्षर") }}
+    </div>
+</div>
+
+
+{% if page_no %}
+<div class="divider">page no: {{ page_no }}</div>
+{% endif %}

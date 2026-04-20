@@ -1,0 +1,218 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-01-16 13:43:45.327630",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "bill_details_section",
+  "user",
+  "ulb",
+  "bill_prints",
+  "column_break_mrrq",
+  "status",
+  "total_records_processed",
+  "file_type",
+  "filters_section",
+  "ward",
+  "zone",
+  "year",
+  "month",
+  "billing_type",
+  "column_break_gxbe",
+  "ward_name",
+  "zone_name",
+  "section_break_fknm",
+  "error"
+ ],
+ "fields": [
+  {
+   "fieldname": "user",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "User",
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "fieldname": "ulb",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "ULB",
+   "options": "ULB",
+   "read_only": 1
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Status",
+   "options": "Pending\nCompleted\nFailed",
+   "read_only": 1
+  },
+  {
+   "fieldname": "total_records_processed",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Total Records Processed",
+   "read_only": 1
+  },
+  {
+   "fieldname": "bill_prints",
+   "fieldtype": "Attach",
+   "label": "Bill Prints"
+  },
+  {
+   "fieldname": "column_break_mrrq",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "bill_details_section",
+   "fieldtype": "Section Break",
+   "label": "Bill Details"
+  },
+  {
+   "fieldname": "section_break_fknm",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "error",
+   "fieldtype": "Code",
+   "label": "Error",
+   "read_only": 1
+  },
+  {
+   "default": "PDF",
+   "fieldname": "file_type",
+   "fieldtype": "Select",
+   "label": "File Type",
+   "options": "PDF\nExcel"
+  },
+  {
+   "fieldname": "filters_section",
+   "fieldtype": "Section Break",
+   "label": "Filters"
+  },
+  {
+   "fieldname": "ward",
+   "fieldtype": "Link",
+   "label": "Ward",
+   "options": "Ward"
+  },
+  {
+   "fieldname": "zone",
+   "fieldtype": "Link",
+   "label": "Zone",
+   "options": "Zone"
+  },
+  {
+   "fieldname": "year",
+   "fieldtype": "Link",
+   "label": "Year",
+   "options": "Fiscal Year"
+  },
+  {
+   "fieldname": "month",
+   "fieldtype": "Data",
+   "label": "Month"
+  },
+  {
+   "fieldname": "billing_type",
+   "fieldtype": "Link",
+   "label": "Billing Type",
+   "options": "Water Billing Type"
+  },
+  {
+   "fieldname": "column_break_gxbe",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "ward.ward_name",
+   "fieldname": "ward_name",
+   "fieldtype": "Data",
+   "label": "Ward Name"
+  },
+  {
+   "fetch_from": "zone.zone_name",
+   "fieldname": "zone_name",
+   "fieldtype": "Data",
+   "label": "Zone Name"
+  }
+ ],
+ "in_create": 1,
+ "index_web_pages_for_search": 1,
+ "links": [
+  {
+   "group": "Batch Details",
+   "link_doctype": "Bill Print log Batch Wise",
+   "link_fieldname": "reference_doc"
+  }
+ ],
+ "modified": "2025-08-05 16:33:38.678938",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Water Bill Print Log",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "read": 1,
+   "role": "Water HOD",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "read": 1,
+   "role": "Water CMO",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "read": 1,
+   "role": "Water Clerk",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Water Administrator",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "read_only": 1,
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

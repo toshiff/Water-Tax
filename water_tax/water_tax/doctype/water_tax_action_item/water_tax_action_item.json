@@ -1,0 +1,645 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-07-29 16:51:08.107928",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "search_criteria_section",
+  "ulb",
+  "section_break_eewt",
+  "application_type",
+  "ward",
+  "column_break_omxt",
+  "status",
+  "colony",
+  "column_break_nyys",
+  "application_number",
+  "mobile_number",
+  "column_break_fgbo",
+  "zone",
+  "created_on_section",
+  "from_date",
+  "search",
+  "column_break_bfee",
+  "to_date",
+  "clear",
+  "section_break_vrdy",
+  "applications",
+  "application_detail_tab",
+  "status_html",
+  "section_break_njgq",
+  "cityulb",
+  "processed_by",
+  "column_break_jfka",
+  "application_number1",
+  "reason",
+  "column_break_iqaz",
+  "remark",
+  "section_break_ktnb",
+  "table_wnox",
+  "connection_address_section",
+  "house_no",
+  "locality",
+  "city",
+  "column_break_socz",
+  "building_name",
+  "zone1",
+  "postal_code",
+  "column_break_oukm",
+  "street",
+  "ward1",
+  "column_break_tghc",
+  "floor",
+  "colony1",
+  "correspondence_address_section",
+  "cor_house_no",
+  "cor_locality",
+  "cor_city",
+  "column_break_gsox",
+  "cor_building_name",
+  "cor_zone",
+  "cor_postal_code",
+  "column_break_dyut",
+  "cor_street",
+  "cor_ward",
+  "column_break_xalx",
+  "cor_floor",
+  "cor_colony",
+  "water_collection_and_usage_details_section",
+  "property_type",
+  "billing_type",
+  "column_break_cmhg",
+  "connection_type",
+  "connection_size",
+  "column_break_rrll",
+  "water_usage_type",
+  "rate",
+  "column_break_zqmp",
+  "water_usage_sub_type",
+  "tab_3_tab",
+  "workflow_html",
+  "workflow_section",
+  "workflow_application_number",
+  "column_break_vjgx",
+  "workflow_cityulb",
+  "column_break_naqp",
+  "applied_by",
+  "workflow_section2",
+  "application_attachment",
+  "document_verification",
+  "site_verification",
+  "payment_received",
+  "final_approved",
+  "action_tab_tab",
+  "action_html",
+  "section_break_lezd",
+  "application_number_action",
+  "action_remark",
+  "column_break_iwht",
+  "cityulb_action",
+  "column_break_wtzu",
+  "applied_by_action",
+  "section_break_yyvi",
+  "attachment_action",
+  "column_break_sdzu",
+  "section_break_ezes",
+  "column_break_kagj",
+  "column_break_fohf",
+  "action_html_buttons"
+ ],
+ "fields": [
+  {
+   "fieldname": "search_criteria_section",
+   "fieldtype": "Section Break",
+   "label": "Search Criteria"
+  },
+  {
+   "fieldname": "ulb",
+   "fieldtype": "Link",
+   "label": "ULB",
+   "options": "ULB"
+  },
+  {
+   "fieldname": "section_break_eewt",
+   "fieldtype": "Section Break"
+  },
+  {
+   "default": "Water Connection",
+   "fieldname": "application_type",
+   "fieldtype": "Link",
+   "label": "Application Type",
+   "options": "DocType"
+  },
+  {
+   "fieldname": "column_break_omxt",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Link",
+   "label": "Status",
+   "options": "Workflow State"
+  },
+  {
+   "fieldname": "column_break_nyys",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "application_number",
+   "fieldtype": "Dynamic Link",
+   "label": "Application Number",
+   "options": "application_type"
+  },
+  {
+   "fieldname": "column_break_fgbo",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "zone",
+   "fieldtype": "Link",
+   "label": "Zone",
+   "options": "Zone"
+  },
+  {
+   "fieldname": "ward",
+   "fieldtype": "Link",
+   "label": "Ward",
+   "options": "Ward"
+  },
+  {
+   "fieldname": "colony",
+   "fieldtype": "Link",
+   "label": "Colony",
+   "options": "Colony"
+  },
+  {
+   "fieldname": "mobile_number",
+   "fieldtype": "Data",
+   "label": "Mobile Number"
+  },
+  {
+   "fieldname": "created_on_section",
+   "fieldtype": "Section Break",
+   "label": "Created On"
+  },
+  {
+   "fieldname": "from_date",
+   "fieldtype": "Date",
+   "label": "From Date"
+  },
+  {
+   "fieldname": "column_break_bfee",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "to_date",
+   "fieldtype": "Date",
+   "label": "To Date"
+  },
+  {
+   "fieldname": "search",
+   "fieldtype": "Button",
+   "label": "Search"
+  },
+  {
+   "fieldname": "clear",
+   "fieldtype": "Button",
+   "label": "Clear"
+  },
+  {
+   "fieldname": "section_break_vrdy",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "applications",
+   "fieldtype": "Table",
+   "label": "Applications",
+   "options": "Water Action Applicants",
+   "read_only": 1
+  },
+  {
+   "fieldname": "application_detail_tab",
+   "fieldtype": "Tab Break",
+   "label": "Application Detail"
+  },
+  {
+   "fieldname": "cityulb",
+   "fieldtype": "Link",
+   "label": "City/ULB",
+   "options": "ULB"
+  },
+  {
+   "fieldname": "column_break_jfka",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "application_number1",
+   "fieldtype": "Data",
+   "label": "Application Number"
+  },
+  {
+   "fieldname": "processed_by",
+   "fieldtype": "Data",
+   "label": "Processed By"
+  },
+  {
+   "fieldname": "reason",
+   "fieldtype": "Data",
+   "label": "Reason"
+  },
+  {
+   "fieldname": "column_break_iqaz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "remark",
+   "fieldtype": "Data",
+   "label": "Remark "
+  },
+  {
+   "fieldname": "section_break_ktnb",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "table_wnox",
+   "fieldtype": "Table",
+   "options": "Water Applicant Details"
+  },
+  {
+   "fieldname": "connection_address_section",
+   "fieldtype": "Section Break",
+   "label": "Connection Address"
+  },
+  {
+   "fieldname": "house_no",
+   "fieldtype": "Data",
+   "label": "House No."
+  },
+  {
+   "fieldname": "locality",
+   "fieldtype": "Data",
+   "label": "Locality"
+  },
+  {
+   "fieldname": "city",
+   "fieldtype": "Data",
+   "label": "City"
+  },
+  {
+   "fieldname": "column_break_socz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "building_name",
+   "fieldtype": "Data",
+   "label": "Building Name"
+  },
+  {
+   "fieldname": "zone1",
+   "fieldtype": "Data",
+   "label": "Zone"
+  },
+  {
+   "fieldname": "postal_code",
+   "fieldtype": "Data",
+   "label": "Postal Code"
+  },
+  {
+   "fieldname": "column_break_oukm",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "street",
+   "fieldtype": "Data",
+   "label": "Street"
+  },
+  {
+   "fieldname": "ward1",
+   "fieldtype": "Link",
+   "label": "Ward",
+   "options": "Ward"
+  },
+  {
+   "fieldname": "column_break_tghc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "floor",
+   "fieldtype": "Data",
+   "label": "Floor"
+  },
+  {
+   "fieldname": "colony1",
+   "fieldtype": "Data",
+   "label": "Colony"
+  },
+  {
+   "fieldname": "water_collection_and_usage_details_section",
+   "fieldtype": "Section Break",
+   "label": "Water Collection and Usage Details"
+  },
+  {
+   "fieldname": "property_type",
+   "fieldtype": "Data",
+   "label": "Property Type",
+   "read_only": 1
+  },
+  {
+   "fieldname": "billing_type",
+   "fieldtype": "Data",
+   "label": "Billing Type",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_cmhg",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "connection_type",
+   "fieldtype": "Data",
+   "label": "Connection Type",
+   "read_only": 1
+  },
+  {
+   "fieldname": "connection_size",
+   "fieldtype": "Data",
+   "label": "Connection Size",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_rrll",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "water_usage_type",
+   "fieldtype": "Data",
+   "label": "Water Usage Type",
+   "read_only": 1
+  },
+  {
+   "fieldname": "rate",
+   "fieldtype": "Currency",
+   "label": "Rate",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_zqmp",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "water_usage_sub_type",
+   "fieldtype": "Data",
+   "label": "Water Usage Sub Type",
+   "read_only": 1
+  },
+  {
+   "fieldname": "correspondence_address_section",
+   "fieldtype": "Section Break",
+   "label": "Correspondence Address"
+  },
+  {
+   "fieldname": "cor_house_no",
+   "fieldtype": "Data",
+   "label": "House No."
+  },
+  {
+   "fieldname": "cor_locality",
+   "fieldtype": "Data",
+   "label": "Locality "
+  },
+  {
+   "fieldname": "cor_city",
+   "fieldtype": "Data",
+   "label": "City "
+  },
+  {
+   "fieldname": "column_break_gsox",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "cor_building_name",
+   "fieldtype": "Data",
+   "label": "Building Name"
+  },
+  {
+   "fieldname": "cor_zone",
+   "fieldtype": "Data",
+   "label": "Zone "
+  },
+  {
+   "fieldname": "cor_postal_code",
+   "fieldtype": "Data",
+   "label": "Postal Code "
+  },
+  {
+   "fieldname": "column_break_dyut",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "cor_street",
+   "fieldtype": "Data",
+   "label": "Street"
+  },
+  {
+   "fieldname": "cor_ward",
+   "fieldtype": "Link",
+   "label": "Ward ",
+   "options": "Ward"
+  },
+  {
+   "fieldname": "column_break_xalx",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "cor_floor",
+   "fieldtype": "Data",
+   "label": "Floor "
+  },
+  {
+   "fieldname": "cor_colony",
+   "fieldtype": "Data",
+   "label": "Colony "
+  },
+  {
+   "fieldname": "status_html",
+   "fieldtype": "HTML"
+  },
+  {
+   "fieldname": "section_break_njgq",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "tab_3_tab",
+   "fieldtype": "Tab Break",
+   "label": "Workflow"
+  },
+  {
+   "fieldname": "workflow_section",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "workflow_application_number",
+   "fieldtype": "Data",
+   "label": "Application Number"
+  },
+  {
+   "fieldname": "column_break_vjgx",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "workflow_cityulb",
+   "fieldtype": "Data",
+   "label": "City/ULB"
+  },
+  {
+   "fieldname": "column_break_naqp",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "applied_by",
+   "fieldtype": "Data",
+   "label": "Applied By"
+  },
+  {
+   "fieldname": "workflow_section2",
+   "fieldtype": "Section Break",
+   "label": "Workflow"
+  },
+  {
+   "fieldname": "application_attachment",
+   "fieldtype": "Table",
+   "label": "Application Attachment",
+   "options": "Approval Attachment"
+  },
+  {
+   "fieldname": "document_verification",
+   "fieldtype": "Table",
+   "label": "Document Verification",
+   "options": "Approval Attachment"
+  },
+  {
+   "fieldname": "site_verification",
+   "fieldtype": "Table",
+   "label": "Site Verification",
+   "options": "Approval Attachment"
+  },
+  {
+   "fieldname": "payment_received",
+   "fieldtype": "Table",
+   "label": "Payment Received",
+   "options": "Approval Attachment"
+  },
+  {
+   "fieldname": "final_approved",
+   "fieldtype": "Table",
+   "label": "Final Approved",
+   "options": "Approval Attachment"
+  },
+  {
+   "fieldname": "workflow_html",
+   "fieldtype": "HTML"
+  },
+  {
+   "fieldname": "action_tab_tab",
+   "fieldtype": "Tab Break",
+   "label": "Action"
+  },
+  {
+   "fieldname": "action_html",
+   "fieldtype": "HTML"
+  },
+  {
+   "fieldname": "section_break_lezd",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "application_number_action",
+   "fieldtype": "Data",
+   "label": "Application Number"
+  },
+  {
+   "fieldname": "column_break_iwht",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "cityulb_action",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "City/ULB",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_wtzu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "applied_by_action",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Applied By",
+   "reqd": 1
+  },
+  {
+   "fieldname": "action_remark",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Remark",
+   "reqd": 1
+  },
+  {
+   "fieldname": "attachment_action",
+   "fieldtype": "Attach",
+   "label": "Attachment",
+   "reqd": 1
+  },
+  {
+   "description": "Supported Formats: .jpg, .png, .svg, .pdf | Max File Size: 10MB",
+   "fieldname": "section_break_yyvi",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_sdzu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_ezes",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_kagj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_fohf",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "action_html_buttons",
+   "fieldtype": "HTML"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2024-09-06 11:25:51.626778",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Water Tax Action Item",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

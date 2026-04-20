@@ -1,0 +1,103 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-05-14 18:55:55.560969",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "water",
+  "ulb",
+  "column_break_jdsh",
+  "month",
+  "assessment_year",
+  "column_break_zwdg",
+  "date",
+  "calculate",
+  "section_break_zysq",
+  "applicable_penalty",
+  "column_break_ncms"
+ ],
+ "fields": [
+  {
+   "fieldname": "water",
+   "fieldtype": "Link",
+   "label": "Water",
+   "options": "Water"
+  },
+  {
+   "fieldname": "month",
+   "fieldtype": "Select",
+   "label": "Month",
+   "options": "\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12"
+  },
+  {
+   "fieldname": "column_break_jdsh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "water.ulb",
+   "fieldname": "ulb",
+   "fieldtype": "Link",
+   "label": "ULB",
+   "options": "ULB"
+  },
+  {
+   "fieldname": "assessment_year",
+   "fieldtype": "Link",
+   "label": "Assessment Year",
+   "options": "Fiscal Year"
+  },
+  {
+   "fieldname": "column_break_zwdg",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_zysq",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_ncms",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "applicable_penalty",
+   "fieldtype": "Currency",
+   "label": "Applicable Penalty",
+   "read_only": 1
+  },
+  {
+   "fieldname": "calculate",
+   "fieldtype": "Button",
+   "label": "Calculate"
+  },
+  {
+   "fieldname": "date",
+   "fieldtype": "Date",
+   "label": "Date"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2025-05-14 23:41:51.367928",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Water Penalty Calculator",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "read_only": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

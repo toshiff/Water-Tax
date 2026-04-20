@@ -1,0 +1,80 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "allow_rename": 1,
+ "autoname": "field:water_usage_sub_type_desc",
+ "creation": "2024-07-10 11:25:43.208118",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "water_usage_sub_type",
+  "water_usage_sub_type_desc",
+  "water_usage_sub_type_desc_hi"
+ ],
+ "fields": [
+  {
+   "fieldname": "water_usage_sub_type",
+   "fieldtype": "Data",
+   "in_global_search": 1,
+   "in_list_view": 1,
+   "label": "Water Usage Sub Type",
+   "unique": 1
+  },
+  {
+   "fieldname": "water_usage_sub_type_desc",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Water Usage Sub Type Desc",
+   "unique": 1
+  },
+  {
+   "fieldname": "water_usage_sub_type_desc_hi",
+   "fieldtype": "Data",
+   "label": "Water Usage Sub Type Desc hi"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-11-04 12:23:55.455238",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Water Usage Sub Type",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "import": 1,
+   "read": 1,
+   "role": "Water Administrator",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "read": 1,
+   "role": "Water CMO",
+   "select": 1
+  },
+  {
+   "read": 1,
+   "role": "Water HOD",
+   "select": 1
+  },
+  {
+   "read": 1,
+   "role": "Water Clerk",
+   "select": 1
+  },
+  {
+   "read": 1,
+   "role": "Water Accountant",
+   "select": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "water_usage_sub_type_desc"
+}

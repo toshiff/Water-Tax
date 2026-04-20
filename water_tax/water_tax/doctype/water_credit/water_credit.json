@@ -1,0 +1,367 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "allow_rename": 1,
+ "autoname": "format:{reference_document}-{posting_date}-{#####}",
+ "creation": "2024-09-26 13:43:42.245501",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "ulb",
+  "water_id",
+  "credit_type",
+  "billing_type",
+  "reason",
+  "remark",
+  "created_on",
+  "modified_by1",
+  "modified_on",
+  "usage_type",
+  "column_break_neho",
+  "old_id",
+  "assessment_year",
+  "month",
+  "posting_date",
+  "book_number",
+  "receipt_number",
+  "receipt_date",
+  "created_by",
+  "deletion_remark",
+  "deletion_status",
+  "cleared",
+  "is_day_closed",
+  "column_break_jnyt",
+  "zone",
+  "ward",
+  "reference_document_type",
+  "reference_document",
+  "amount",
+  "tax_code",
+  "reverse",
+  "reverse_date",
+  "reverse_by",
+  "reverse_remarks",
+  "bank_details_section",
+  "cheque_issue_date",
+  "transaction_id",
+  "other_payment_method",
+  "column_break_cyjb",
+  "cheque_number",
+  "account_holder_name",
+  "payment_date",
+  "column_break_yraf",
+  "cheque_status",
+  "bank_name"
+ ],
+ "fields": [
+  {
+   "fieldname": "ulb",
+   "fieldtype": "Link",
+   "label": "ULB",
+   "options": "ULB",
+   "read_only": 1
+  },
+  {
+   "fieldname": "water_id",
+   "fieldtype": "Data",
+   "label": "Water ID",
+   "read_only": 1
+  },
+  {
+   "fieldname": "amount",
+   "fieldtype": "Currency",
+   "label": "Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "tax_code",
+   "fieldtype": "Data",
+   "label": "Tax Code",
+   "read_only": 1
+  },
+  {
+   "fieldname": "reason",
+   "fieldtype": "Data",
+   "label": "Reason",
+   "read_only": 1
+  },
+  {
+   "fieldname": "remark",
+   "fieldtype": "Small Text",
+   "label": "Remark",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_neho",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "old_id",
+   "fieldtype": "Data",
+   "label": "Old ID",
+   "read_only": 1
+  },
+  {
+   "fieldname": "assessment_year",
+   "fieldtype": "Data",
+   "label": "Assessment Year",
+   "read_only": 1
+  },
+  {
+   "fieldname": "month",
+   "fieldtype": "Data",
+   "label": "Month",
+   "read_only": 1
+  },
+  {
+   "fieldname": "posting_date",
+   "fieldtype": "Date",
+   "label": "Posting Date",
+   "read_only": 1
+  },
+  {
+   "fieldname": "deletion_remark",
+   "fieldtype": "Small Text",
+   "label": "Deletion Remark",
+   "read_only": 1
+  },
+  {
+   "fieldname": "book_number",
+   "fieldtype": "Data",
+   "label": "Book Number",
+   "read_only": 1
+  },
+  {
+   "fieldname": "receipt_number",
+   "fieldtype": "Data",
+   "label": "Receipt Number",
+   "read_only": 1
+  },
+  {
+   "fieldname": "receipt_date",
+   "fieldtype": "Date",
+   "label": "Receipt Date",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "deletion_status",
+   "fieldtype": "Check",
+   "label": "Deletion Status",
+   "read_only": 1
+  },
+  {
+   "fieldname": "created_by",
+   "fieldtype": "Link",
+   "label": "Created By",
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "fieldname": "created_on",
+   "fieldtype": "Datetime",
+   "label": "Created On",
+   "read_only": 1
+  },
+  {
+   "fieldname": "modified_by1",
+   "fieldtype": "Link",
+   "label": "Modified By",
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "fieldname": "modified_on",
+   "fieldtype": "Data",
+   "label": "Modified On",
+   "read_only": 1
+  },
+  {
+   "fieldname": "reference_document_type",
+   "fieldtype": "Data",
+   "label": "Reference Document Type",
+   "read_only": 1
+  },
+  {
+   "fieldname": "reference_document",
+   "fieldtype": "Data",
+   "label": "Reference Document",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_jnyt",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "cleared",
+   "fieldtype": "Check",
+   "label": "Cleared",
+   "read_only": 1
+  },
+  {
+   "fieldname": "credit_type",
+   "fieldtype": "Select",
+   "label": "Credit Type",
+   "options": "Imc 50% discounct 2022-23\nElbiz\nEPAY\nFees\nLok Adalat Discount\nPenalty\nCredit Modification\nCash Payment\nCheque Payment\nPOS Payment\nOnline Web Payment\nOnline Mobile Payment\nRebate\nOther"
+  },
+  {
+   "default": "0",
+   "fieldname": "reverse",
+   "fieldtype": "Check",
+   "label": "Reverse",
+   "read_only": 1
+  },
+  {
+   "fieldname": "reverse_date",
+   "fieldtype": "Date",
+   "label": "Reverse Date",
+   "read_only": 1
+  },
+  {
+   "fieldname": "reverse_by",
+   "fieldtype": "Read Only",
+   "label": "Reverse By",
+   "read_only": 1
+  },
+  {
+   "fieldname": "reverse_remarks",
+   "fieldtype": "Data",
+   "label": "Reverse Remarks",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "water_id.zone",
+   "fieldname": "zone",
+   "fieldtype": "Data",
+   "label": "Zone",
+   "length": 30,
+   "read_only": 1
+  },
+  {
+   "fetch_from": "water_id.ward",
+   "fieldname": "ward",
+   "fieldtype": "Data",
+   "label": "Ward",
+   "length": 30,
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "is_day_closed",
+   "fieldtype": "Check",
+   "label": "Is Day Closed",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cheque_issue_date",
+   "fieldtype": "Date",
+   "label": "Cheque Issue date"
+  },
+  {
+   "fieldname": "cheque_status",
+   "fieldtype": "Data",
+   "label": "Cheque Status"
+  },
+  {
+   "fieldname": "column_break_cyjb",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "cheque_number",
+   "fieldtype": "Data",
+   "label": "Cheque Number"
+  },
+  {
+   "fieldname": "column_break_yraf",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "account_holder_name",
+   "fieldtype": "Data",
+   "label": "Account Holder Name"
+  },
+  {
+   "fieldname": "bank_name",
+   "fieldtype": "Data",
+   "label": "Bank Name"
+  },
+  {
+   "fieldname": "billing_type",
+   "fieldtype": "Data",
+   "label": "Billing Type"
+  },
+  {
+   "depends_on": "eval: doc.credit_type == \"Other\"",
+   "fieldname": "other_payment_method",
+   "fieldtype": "Data",
+   "label": "Other Payment Method",
+   "read_only": 1
+  },
+  {
+   "fieldname": "bank_details_section",
+   "fieldtype": "Section Break",
+   "label": "Bank Details "
+  },
+  {
+   "fieldname": "transaction_id",
+   "fieldtype": "Data",
+   "label": "Transaction ID"
+  },
+  {
+   "fieldname": "payment_date",
+   "fieldtype": "Data",
+   "label": "Payment Date"
+  },
+  {
+   "fieldname": "usage_type",
+   "fieldtype": "Data",
+   "label": "Usage Type"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-06-17 14:32:20.758697",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Water Credit",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "import": 1,
+   "read": 1,
+   "role": "Water Administrator",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "read": 1,
+   "role": "Water CMO",
+   "select": 1
+  },
+  {
+   "read": 1,
+   "role": "Water HOD",
+   "select": 1
+  },
+  {
+   "read": 1,
+   "role": "Water Clerk",
+   "select": 1
+  },
+  {
+   "read": 1,
+   "role": "Water Accountant",
+   "select": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

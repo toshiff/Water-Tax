@@ -1,0 +1,137 @@
+
+<style type="text/css">
+    .print-format {
+        margin-top: 10px;
+        margin-bottom: 10px;
+        margin-right: 10px;
+        margin-left: 10px;
+    }
+
+    .table {
+        width: 100%;
+        border-collapse: collapse;
+    }
+
+    td, th {
+        border: 1px solid black;
+        padding: 3px;
+        word-wrap: break-word;
+        font-size: 10px;
+    }
+
+    .table th {
+        font-size: 10px;
+    }
+
+    table {
+        width: 100%;
+        table-layout: auto;
+        margin: 0;
+    }
+
+        .watermark-container {
+        position: relative;
+        background-image: url('/files/logo.png'); /* Adjust the path as needed */
+        background-size: 300px;
+        background-repeat: no-repeat;
+        background-position: center;
+        opacity: 1;
+        z-index: 1;
+    }
+
+    .watermark-overlay {
+        position: relative;
+        z-index: 2;
+        background-color: rgba(255, 255, 255, 0.8); /* Semi-transparent white background */
+        padding: 10px;
+    }
+
+    @media print {
+        .print-format {
+            margin: 0;
+            padding: 0;
+        }
+
+        th, td {
+            padding: 3px;
+        }
+    }
+</style>
+{% set ulb = frappe.get_doc("ULB", doc.ulb) if doc.ulb else doc.ulb %}
+<!-- Header Section -->
+<div class="watermark-container">
+    <div class="watermark-overlay">
+
+<!-- Water Information Table -->
+<table class="table">
+    <tr>
+        <th colspan="6">
+            <h4 style="text-align: center; margin: 0;">{{ulb.ulb_name  if doc.ulb else doc.ulb}}</h4>
+            <h4 style="text-align: center; margin: 0;">{{ _('Water Charges Ledger Report') }}</h4>
+        </th>
+    </tr>
+    <tr>
+        <td style="width: 16%;"><strong>{{ _('Consumer ID') }}</strong></td>
+        <td style="width: 17%;">{{ doc.water_connection if doc.water_connection else "N/A"}}</td>
+
+        <td style="width: 16%;"><strong>{{ _('Old Consumer No.')}}</strong></td>
+        <td style="width: 17%;">{{ doc.old_water_id if doc.old_water_id else "N/A" }}</td>
+
+        <td style="width: 15%;"><strong>{{ _('Zone') }}</strong></td>
+        <td style="border:1px solid black; padding: 4px;" colspan="1">
+            {% set zone = frappe.db.get_value("Zone", doc.zone, "zone_name") if doc.zone else None %}
+            {{ zone if zone else (doc.zone if doc.zone else "N/A") }}
+        </td>
+    </tr>
+    <tr>
+        <td><strong>{{ _('Consumer Name') }}:</strong></td>
+        <td colspan="5">{{ doc.consumer_name or 'N/A' }}</td>
+    </tr>
+    <tr>
+        <td><strong>{{ _('Address') }}</strong></td>
+        <td colspan="5">
+            {{ doc.address if doc.address else 'N/A' }}
+        </td>
+    </tr>
+    <tr>
+        <td style="width: 15%;"><strong>{{ _('Mobile Number') }}</strong></td>
+        <td style="width: 18%;">{{ '******' + doc.mobile_number[-4:] if doc.mobile_number else 'N/A' }}</td>
+        <td style="width: 15%;"><strong>{{ _('Email') }}</strong></td>
+        <td style="width: 20%;">{{ doc.email_id or 'N/A' }}</td>
+		<td style="width: 15%;"><strong>{{ _('Ward')}}</strong></td>
+        <td style="border:1px solid black; padding: 4px;" colspan="1">
+            {% set ward = frappe.db.get_value("Ward", doc.ward, "ward_name") if doc.ward else None %}
+            {{ ward if ward else (doc.ward if doc.ward else "N/A") }}
+        </td>
+    </tr>
+    
+</table>
+<br>
+
+
+<!-- Water Tax Summary Table -->
+    <table class="table">
+		<h4><th colspan="4" class="ledger-header" style="font-weight: bold;background-color: #dad5d4;">{{ _('Summary Ledger') }}</th></h4>
+</tr>
+<tr>
+		<th style="font-weight: bold;">{{ _('Year') }}</th>
+		<th style="font-weight: bold;">{{ _('Demand') }}</th>
+		<th style="font-weight: bold;">{{ _('Collection/Paid') }}</th>
+		<th style="font-weight: bold;">{{ _('Cumulative Balance') }}</th>
+</tr>
+{% for item in ledger_data %}
+<tr>
+		<td style="text-align: center;"> {{item.assessment_year}}</td>
+		<td style="text-align: center;">{{ "%.2f"|format(item.demand_amount) if item.demand_amount else "0.00"}}</td>
+		<td style="text-align: center;">{{ "%.2f"|format(item.credit_amount) if item.credit_amount else "0.00"}}</td>
+		<td style="text-align: center;">{{ "%.2f"|format(item.balance) if item.balance else "0.00"}}</td>
+</tr>
+{% endfor %}
+
+<tr style="border-bottom:1px solid black;font-weight: bold; ">
+	<td style="border:1px solid black; text-align: center;">Total</td>
+	<td style="border:1px solid black; text-align: center;">{{ "%.2f"|format(total_demand) }}</td>
+	<td style="border:1px solid black; text-align: center;">{{ "%.2f"|format(total_collection) }}</td>
+	<td style="border:1px solid black; text-align: center;">{{ "%.2f"|format(total_demand - total_collection) }}</td>
+</tr>
+    </table>

@@ -1,0 +1,46 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-07-02 15:43:49.177021",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "ulb_details_section",
+  "ulb",
+  "column_break_yafa"
+ ],
+ "fields": [
+  {
+   "fieldname": "ulb_details_section",
+   "fieldtype": "Section Break",
+   "label": "ULB Details"
+  },
+  {
+   "fieldname": "column_break_yafa",
+   "fieldtype": "Column Break"
+  },
+  {
+   "allow_in_quick_entry": 1,
+   "fieldname": "ulb",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "ULB",
+   "options": "ULB"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-07-02 16:25:11.008201",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Bulk MIS ULB",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

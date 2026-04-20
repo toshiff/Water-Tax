@@ -1,0 +1,348 @@
+{% set ulb_name = frappe.db.get_value("ULB", doc.ulb, "ulb_name") %}
+{% set connection_details = frappe.db.get_value("Water", {"name": doc.water_connection}, ["billing_type", "connection_date"], as_dict=True) %}
+{% set lok_adalat = frappe.db.get_value("Water Lok Adalat Penalty", {"ulb": doc.ulb}, ["arrear_penalty", "total_penalty"], as_dict=True) %}
+{% set applicant_details = frappe.db.get_value("Water Applicant Details", {'parent': doc.water_connection}, ['father_husband_name_english'], as_dict=True) %}
+
+<style type="text/css">
+    .watermark-container {
+        position: relative;
+        background-image: url('/files/logo.png'); /* Adjust the path as needed */
+        background-size: 400px;
+        background-repeat: no-repeat;
+        background-position: center;
+        opacity: 1;
+        z-index: 1;
+    }
+
+    .watermark-overlay {
+        position: relative;
+        z-index: 2;
+        background-color: rgba(255, 255, 255, 0.8); /* Semi-transparent white background */
+        padding: 10px;
+    }
+</style>
+<div class="watermark-container">
+    <div class="watermark-overlay">
+
+        <div style="text-align:center; font-size: 17px; margin: 0; padding: 2px;">
+            <b>{{ ulb_name if ulb_name else "N/A" }}</b>
+          </div>
+          <div style="text-align:center; font-size: 16px; margin: 0; padding: 2px;">
+            <b>{{ _('Water Charges Receipt') }}</b>
+          </div>
+          
+
+
+    <table style="width:100%;font-size:14px;border-collapse: collapse;">
+        <tr>
+            <td style="border:1px solid black; padding: 1px;" colspan="1"><b>{{ _('Receipt No') }}</b></td>
+            <td style="border:1px solid black; padding: 1px;" colspan="1">{{ doc.name if doc.name else "N/A"}}</td>
+            <td style="border:1px solid black; padding: 1px;" colspan="1"><b>{{ _('Date(DD-MM-YYYY)') }}</b></td>
+            <td style="border:1px solid black; padding: 1px;" colspan="1">{{ frappe.utils.formatdate(doc.creation, "dd.MM.yyyy") }}</td>
+        </tr>
+        
+        <tr>
+            <td style="border:1px solid black; padding: 1px;"><b>{{ _('Reference No') }}</b></td>
+            <td style="border:1px solid black; padding: 1px;">{{ doc.name if doc.name else "N/A"}}</td>
+            <td style="border:1px solid black; padding: 1px;"><b>{{ _('Connection Date') }}</b></td>
+            <td style="border:1px solid black; padding: 1px;">{{ frappe.utils.formatdate(connection_details.connection_date, "dd.MM.yyyy") if connection_details.connection_date else "N/A" }}
+            </td>
+        
+        <tr>
+            <td style="border:1px solid black; padding: 1px;" colspan="1"><b>{{ _('Connection ID') }}</b></td>
+            <td style="border:1px solid black; padding: 1px;" colspan="1">{{doc.water_connection if doc.water_connection else "N/A" }}</td>
+            <td style="border:1px solid black; padding: 1px;" colspan="1"><b>{{ _('Old Id') }}</b></td>
+            <td style="border:1px solid black; padding: 1px;" colspan="1">{{ doc.old_water_id if doc.old_water_id else _('N/A') }}</td>
+        </tr>
+        <tr>
+            <td style="border:1px solid black; padding: 1px;" colspan="1"><b>{{ _('Connection Type') }}</b></td>
+            <td style="border:1px solid black; padding: 1px;" colspan="1">{{doc.connection_type if doc.connection_type else "N/A" }}</td>
+            <td style="border:1px solid black; padding: 1px;" colspan="1"><b>{{ _('Connection Size') }}</b></td>
+            <td style="border:1px solid black; padding: 1px;" colspan="1">{{ doc.connection_size if doc.connection_size else _('N/A') }}</td>
+        </tr>
+
+        <tr>
+            <td style="border:1px solid black; padding: 1px;" colspan="1"><b>{{ _('Connection Usage Type') }}</b></td>
+            <td style="border:1px solid black; padding: 1px;" colspan="1">{{doc.connection_usage_type if doc.connection_usage_type else "N/A" }}</td>
+            <td style="border:1px solid black; padding: 1px;" colspan="1"><b>{{ _('Connection Usage Sub Type') }}</b></td>
+            <td style="border:1px solid black; padding: 1px;" colspan="1">{{ doc.connection_usage_sub_type if doc.connection_usage_sub_type else _('N/A') }}</td>
+        </tr>
+        <tr>
+            <td style="border:1px solid black; padding: 1px;" colspan="1"><b>{{ _('Billing Type') }}</b></td>
+            <td style="border:1px solid black; padding: 1px;" colspan="1">{{ connection_details.billing_type if connection_details.billing_type else "N/A" }}</td>
+            <td style="border:1px solid black; padding: 1px;" colspan="1"><b>{{ _('Mobile Number') }}</b></td>
+            <td style="border:1px solid black; padding: 1px;" colspan="1">{{ '******' + doc.mobile_number[-4:] if doc.mobile_number else "N/A" }}</td>
+        </tr>
+        <tr>
+            <td style="border:1px solid black; padding: 1px;" colspan="1"><b>{{ _('Ward') }}</b></td>
+            <td style="border:1px solid black; padding: 1px;" colspan="1">
+                {% set ward = frappe.db.get_value("Ward", doc.ward, "ward_name") if doc.ward else None %}
+                {{ ward if ward else (doc.ward if doc.ward else "N/A") }}
+            </td>
+            <td style="border:1px solid black; padding: 1px;" colspan="1"><b>{{ _('Zone') }}</b></td>
+            <td style="border:1px solid black; padding: 1px;" colspan="1">
+                {% set zone = frappe.db.get_value("Zone", doc.zone, "zone_name") if doc.zone else None %}
+                {{ zone if zone else (doc.zone if doc.zone else "N/A") }}
+            </td>
+        </tr>
+        
+        <tr>
+            <td style="border:1px solid black; padding: 1px;" colspan="1"><b>{{ _('Consumer Name') }}</b></td>
+            <td style="border:1px solid black; padding: 1px;" colspan="3">{{ doc.consumer_name if doc.consumer_name else "N/A" }}</td>
+        </tr>
+        <tr>
+            <td style="border:1px solid black; padding: 1px;" colspan="1"><b>{{ _('Father/Husband Name') }}</b></td>
+            <td style="border:1px solid black; padding: 1px;" colspan="3">{{ applicant_details.father_husband_name_english if doc.father_husband_name_english else "N/A" }}</td>
+        </tr>
+        
+        <tr>
+            <td style="border:1px solid black; padding: 1px;" colspan="1"><b>{{ _('Consumer Address') }}</b></td>
+            <td style="border:1px solid black; padding: 1px;" colspan="3">{{ doc.address if doc.address else ""}} </td>
+        </tr>
+
+        <tr>
+            <td style="border:1px solid black; padding: 1px;" colspan="1"><b>{{ _('Payment Type') }}</b></td>
+            {% if doc.partial_payment ==1 %}
+                        <td style="border:1px solid black; padding: 1px;" colspan="1">{{ _("Partial Payment")}}</td>
+            {% elif doc.advance_payment ==1 %}
+                        <td style="border:1px solid black; padding: 1px;" colspan="1">{{ _("Advance Payment")}}</td>
+            {% else %}
+                        <td style="border:1px solid black; padding: 1px;" colspan="1">{{ _("Full Payment")}}</td>
+            {% endif %}
+
+            <td style="border:1px solid black; padding: 1px;" colspan="1"><b>{{ _('Payment Mode') }}</b></td>
+            {% if doc.cash == 1 %}
+            <td style="border:1px solid black; padding: 1px;" colspan="1">{{ _('Cash') }}</td>
+            {% elif doc.upi == 1 %}
+            <td style="border:1px solid black; padding: 1px;" colspan="1">{{ _('UPI') }}</td>
+            {% elif doc.cheque == 1 %}
+            <td style="border:1px solid black; padding: 1px;" colspan="1">{{ _('Cheque') }}</td>
+            {% elif doc.pos == 1 %}
+            <td style="border:1px solid black; padding: 1px;" colspan="1">{{ _('POS') }}</td>
+            {% elif doc.other == 1 %}
+            <td style="border:1px solid black; padding: 1px;" colspan="1">{{doc.other_payment_type if doc.other_payment_type else "N/A"}}</td>
+            {% endif %}
+        </tr>
+        {% if doc.cheque %}
+        <tr>
+            <td style="border:1px solid black; padding: 1px;" colspan="1"><b>{{ _('Cheque Number') }}</b></td>
+            <td style="border:1px solid black; padding: 1px;" colspan="1">{{ doc.cheque_number  if doc.cheque_number else "N/A" }}</td>
+            <td style="border:1px solid black; padding: 1px;" colspan="1"><b>{{ _('Cheque Issue Date') }}</b></td>
+            <td style="border:1px solid black; padding: 1px;" colspan="1">{{ frappe.utils.formatdate(doc.cheque_issue_date) if doc.cheque_issue_date else "N/A" }}</td>
+        </tr>  
+        <tr>
+            <td style="border:1px solid black; padding: 1px;" colspan="1"><b>{{ _('Cheque Holder Name') }}</b></td>
+            <td style="border:1px solid black; padding: 1px;" colspan="1">{{ doc.account_holder_name if doc.account_holder_name else "N/A" }}</td>
+            <td style="border:1px solid black; padding: 1px;" colspan="1"><b>{{ _('Bank Name') }}</b></td>
+            <td style="border:1px solid black; padding: 1px;" colspan="1">{{ doc.bank_name if doc.bank_name else "N/A" }}</td>
+        </tr>
+        {% endif %}
+         {% if doc.katta_posting %}
+
+        <tr>
+            <td style="border:1px solid black; padding: 1px;" colspan="1"><b>{{ _('Katta No.') }}</b></td>
+            <td style="border:1px solid black; padding: 1px;" colspan="1">{{doc.katta_no}}</td>  
+            <td style="border:1px solid black; padding: 1px;" colspan="1"><b>{{ _('Katta Collection User') }}</b></td>
+            <td style="border:1px solid black; padding: 1px;" colspan="1">{{doc.katta_collection_user }}</td>
+           
+        </tr>
+        <tr>
+            <td style="border:1px solid black; padding: 1px;" colspan="1"><b>{{ _('Katta Receipt No') }}</b></td>
+            <td style="border:1px solid black; padding: 1px;" colspan="1">{{ doc.katta_receipt_no}}</td>  
+            <td style="border:1px solid black; padding: 1px;" colspan="1"><b>{{ _('Katta Receipt Date') }}</b></td>
+            <td style="border:1px solid black; padding: 1px;" colspan="1">{{ frappe.utils.formatdate(doc.katta_receipt_date, "dd.MM.yyyy") }}</td>
+           
+        </tr>
+        {% endif %}
+    </table>
+    <table style="width:100%;font-size:14px;border-collapse: collapse;">
+        <tr style="background-color: #ccd0d1; font-size: 13px;" >
+            <td style="border:1px solid black; padding: 3px;" colspan="1"><b>{{ _('Total Amount Paid') }}</b></td>
+            <td style="border:1px solid black; padding: 3px;" colspan="1"><b>{{ _('Total Fees') }}</b></td>
+            <td style="border:1px solid black; padding: 3px;" colspan="1"><b>{{ _('Total Penalty') }}</b></td>
+            {% if doc.discount_amount>0 %}
+            <td style="border:1px solid black; padding: 3px;" colspan="1"><b>{{ _('Arrear Penalty') }}</b></td>
+            {% endif %}
+            {% if doc.rebate_amount>0 %}
+            <td style="border:1px solid black; padding: 3px;" colspan="1"><b>{{ _('Rebate Amount') }}</b></td>
+            {% endif%}
+            <td style="border:1px solid black; padding: 3px;" colspan="1"><b>{{ _('Current Amount') }}</b></td>
+            <td style="border:1px solid black; padding: 3px;" colspan="1"><b>{{ _('Arrear Amount') }}</b></td>
+            {% if doc.advance>0 %}
+            <td style="border:1px solid black; padding: 3px;" colspan="1"><b>{{ _('Advance Paid') }}</b></td>
+            {% endif %}
+            {% if doc.discount_amount>0 %}
+            <td style="border:1px solid black; padding: 3px;" colspan="1"><b>{{ _('Lok Adalat Discount') }}</b></td>
+             {% endif %}
+              <td style="border:1px solid black; padding: 3px;" colspan="1"><b>{{ _('Balance Amount') }}</b></td>
+
+
+        </tr>
+        <tr style="font-size: 13px;">
+            <td style="border:1px solid black; padding: 3px;">
+                {% if doc.partial_payment %}
+                {{ "%.2f"|format(doc.payment_received) }}
+                {% else %}
+                    {{
+                        "%.2f"|format(
+                            doc.total_payable if doc.total_payable else 0
+                        )
+                    }}
+                {% endif %}
+
+            </td>
+            <td style="border:1px solid black; padding: 3px;">{{"%.2f"|format((doc.fees_amount_arrear if doc.fees_amount_arrear else 0) +(doc.fees_amount if doc.fees_amount else 0))}}</td>
+            <td style="border:1px solid black; padding: 3px;">{{"%.2f"|format((doc.penalty if doc.penalty else 0) + (doc.penalty_arrear if doc.penalty_arrear else 0))}}</td>
+            {% if doc.discount_amount>0 %}
+            <td style="border:1px solid black; padding: 3px;">{{ "%.2f"|format(doc.previous_year_penalty if doc.previous_year_penalty else 0.00)}}</td>
+            {% endif%}
+            {% if doc.rebate_amount>0 %}
+            <td style="border:1px solid black; padding: 3px;">{{ "%.2f"|format(doc.rebate_amount if doc.rebate_amount else 0)}}</td>
+            {% endif %}
+            <td style="border:1px solid black; padding: 3px;">{{ "%.2f"|format(doc.fees_amount if doc.fees_amount else 0.00)}}</td>
+            <td style="border:1px solid black; padding: 3px;">{{ "%.2f"|format(doc.fees_amount_arrear if doc.fees_amount_arrear else 0.00)}}</td>
+            {% if doc.advance>0 %}
+            <td style="border:1px solid black; padding: 3px;">{{ "%.2f"|format(doc.advance if doc.advance else 0.00)}}</td>
+            {% endif %}
+            {% if doc.discount_amount>0 %}
+            <td style="border:1px solid black; padding: 3px;">{{ "%.2f"|format(doc.discount_amount if doc.discount_amount else 0.00)}}</td>
+            {% endif %}
+            {% if doc.partial_payment %}
+            <td style="border:1px solid black; padding: 3px;">
+                {{ "%.2f"|format((doc.total_current_dues if doc.total_current_dues else 0) - (doc.total_payable if doc.total_payable else 0)) }}
+            </td>
+            {% else %}      
+            <td style="border:1px solid black; padding: 3px;">0.00</td>
+            {% endif %}
+        </tr>
+    
+        <tr>
+
+            {% if doc.partial_payment %}
+            <td style="border:1px solid black; padding: 1px;" colspan="12"><b>{{ _('Total in Words') }}:</b> {{ frappe.utils.money_in_words(doc.payment_received) }}</td>
+                {% else %}
+                <td style="border:1px solid black; padding: 1px;" colspan="12"><b>{{ _('Total in Words') }}:</b> {{ frappe.utils.money_in_words(doc.total_payable) }}</td>
+                {% endif %}
+        </tr>
+        {% if doc.discount_amount>0 %}
+        <tr>
+            <td style="border:1px solid black; padding: 1px;" colspan="12">
+                <b>{{ _('Note') }}:</b> {{ _('Lok Adalat') }} 
+                {{ doc.discount_percentage_applicable if doc.discount_percentage_applicable else 0 }}% 
+                {{ _('discount of Rs.') }}{{ "%.2f"|format(doc.discount_amount if doc.discount_amount else 0.00) }} 
+                {% if lok_adalat.total_penalty %}
+                    {{ _('on Total Penalty Rs.') }} {{ "%.2f"|format(doc.total_penalty) }}
+                {% else %}
+                    {{ _('on Previous Year Penalty Rs.') }} {{ "%.2f"|format(doc.previous_year_penalty if doc.previous_year_penalty else 0.00) }}
+                {% endif %}
+            </td>
+        </tr>
+        {% endif %}
+        <tr>
+            <td style="border:1px solid black; padding: 1px;" colspan="12"><b>{{ _('Remarks') }}:</b> {{ doc.remarks if doc.remarks else "" }}</td>
+        </tr>
+        <tr>
+
+            <td style="border:1px solid black; padding: 1px;" colspan="12"><b>{{ _('Collection By') }}:</b> 
+            {% if doc.mode_of_collection == "Citizen Mobile"  or doc.mode_of_collection == "Citizen Web"%} 
+                {{ _("Online Payment") }}
+            {% else %}
+              {{ frappe.get_fullname(doc.owner) or '' }}
+            {% endif %}
+            </td>
+        </tr>
+    </table>
+
+    <p style="font-size: 14px;"><b>{{ _('You can also pay through link') }} - www.enagarpalika.mp.gov.in</b></p>
+    <p style="text-align:center; font-size: 14px;"> <b>Note: {{ _('this is a system generated receipt/certificate and does not need a signature...') }}</b></p>
+
+  {% if office_copy %}  
+    <p style="text-align: center;">------------------------{{ _('office copy') }}-------------------------</p>
+
+    <table style="width:100%;font-size:14px; border-collapse: collapse;">
+        <tr>
+            <td style="border:1px solid black; padding: 1px;" colspan="1"><b>{{ _('Connection ID') }}:</b> {{doc.water_connection if doc.water_connection else "N/A"}}</td>
+            <td style="border:1px solid black; padding: 1px;" colspan="1"><b>{{ _('Consumer Name') }}: </b></td>
+            <td style="border:1px solid black; padding: 1px;" colspan="1"><b>{{ doc.consumer_name if doc.consumer_name else "N/A"}}</td>
+
+        </tr>
+        <tr>
+            <td style="border:1px solid black; padding: 1px;" colspan="1"><b>{{ _('Old Id: ') }}</b>{{ doc.old_water_id if doc.old_water_id else _('N/A') }}</td>
+            <td style="border:1px solid black; padding: 1px;" colspan="1"><b>{{ _('Father/Husband Name: ') }}</b>{{ applicant_details.father_husband_name_english if doc.father_husband_name_english else "N/A" }}</td>
+            <td style="border:1px solid black; padding: 1px;" colspan="1"><b>{{ _('Connection Date') }}: </b>{{ frappe.utils.formatdate(connection_details.connection_date, "dd.MM.yyyy") if connection_details.connection_date else "N/A" }}</td>
+
+            
+        </tr>
+        <tr>
+            <td style="border:1px solid black; padding: 1px;" colspan="1"><b>{{ _('Connection Type') }}:</b> {{doc.connection_type if doc.connection_type else "N/A"}}</td>
+            <td style="border:1px solid black; padding: 1px;" colspan="1"><b>{{ _('Connection Size') }}: </b>{{ doc.connection_size if doc.connection_size else _('N/A') }}</td>
+            <td style="border:1px solid black; padding: 1px;" colspan="1"><b>{{ _('Connection Usage Type') }}: </b>{{ doc.connection_usage_type if doc.connection_usage_type else "N/A" }}</td>
+        </tr>  
+        <tr>
+            <td style="border:1px solid black; padding: 1px;" colspan="1"><b>{{ _('Connection Usage Sub Type') }}:</b> {{doc.connection_usage_sub_type if doc.connection_usage_sub_type else "N/A"}}</td>
+            <td style="border:1px solid black; padding: 1px;" colspan="1"><b>{{ _('Billing Type') }}: </b>{{ connection_details.billing_type if connection_details.billing_type else _('N/A') }}</td>
+            <td style="border:1px solid black; padding: 1px;" colspan="1"><b>{{ _('Mobile Number') }}: </b>{{ '******' + doc.mobile_number[-4:] if doc.mobile_number else "N/A" }}</td>
+        </tr>  
+        <tr>
+            <td style="border:1px solid black; padding: 1px;" colspan="1"><b>{{ _('Receipt No') }}:</b> {{ doc.name if doc.name else "N/A" }}</td>
+            <td style="border:1px solid black; padding: 1px;" colspan="1"><b>{{ _('Date') }}:</b> {{ frappe.utils.formatdate(doc.creation, "dd.MM.yyyy") }}</td>
+            <td style="border:1px solid black; padding: 1px;" colspan="1"><b>{{ _('At') }}: </b>{{ ulb_name if ulb_name else "N/A"}}</td>
+        </tr>
+        
+        <tr>
+            {% if doc.cash == 1 %}
+            <td style="border:1px solid black; padding: 1px;" colspan="1"><b>{{ _('Payment Mode') }}: </b>{{ _('Cash') }}</td>
+            {% elif doc.upi == 1 %}
+            <td style="border:1px solid black; padding: 1px;" colspan="1"><b>{{ _('Payment Mode') }}:</b> {{ _('UPI') }}</td>
+            {% elif doc.cheque == 1 %}
+            <td style="border:1px solid black; padding: 1px;" colspan="1"><b>{{ _('Payment Mode') }}:</b> {{ _('Cheque') }}</td>
+            {% elif doc.pos == 1 %}
+            <td style="border:1px solid black; padding: 1px;" colspan="1"><b>{{ _('Payment Mode') }}: </b>{{ _('POS') }}</td>
+            {% endif %}
+            <td style="border:1px solid black; padding: 1px;" colspan="1"><b>{{ _('Total Amount Paid') }}:</b> 
+                {% if doc.partial_payment %}
+                    {{ "%.2f"|format(doc.payment_received) }}
+                {% else %}
+                    {{
+                        "%.2f"|format(
+                            doc.total_payable if doc.total_payable > 0 
+                            else doc.payment_received + doc.advance 
+                            if doc.payment_received > 0 
+                            else doc.advance
+                        )
+                    }}
+                {% endif %}
+
+            </td>
+            <td style="border:1px solid black; padding: 1px;" colspan="2"><b>{{ _('Ref No') }}:</b> {{ doc.name }}</td>
+        </tr>
+        <tr>
+            <td style="border:1px solid black; padding: 1px;" colspan="1"><b>{{ _('Consumer Address') }}</b></td>
+            <td style="border:1px solid black; padding: 1px;" colspan="3">{{ doc.address if doc.address else ""}}
+                {% set ward = frappe.db.get_value("Ward", doc.ward, "ward_name") if doc.ward else None %}
+                {{ ward if ward else (doc.ward if doc.ward else "N/A") }}
+                {% set zone = frappe.db.get_value("Zone", doc.zone, "zone_name") if doc.zone else None %}
+                {{ zone if zone else (doc.zone if doc.zone else "N/A") }}
+            </td>
+        </tr>
+    </table>
+    {% if doc.discount_amount>0 %}
+        <p style="font-size: 14px;"><b>{{ _('Note') }}:</b> {{ _('Lok Adalat')}} {{ doc.discount_percentage_applicable if doc.discount_percentage_applicable else 0}}% 
+            {{ _('discount of  Rs.')}}{{ "%.2f"|format(doc.discount_amount if doc.discount_amount else 0.00)}} 
+            {% if lok_adalat.total_penalty %}
+            {{ _('on Total Penalty Rs.') }} {{ "%.2f"|format(doc.total_penalty) }}
+        {% else %}
+            {{ _('on Previous Year Penalty Rs.') }} {{ "%.2f"|format(doc.previous_year_penalty if doc.previous_year_penalty else 0.00) }}
+        {% endif %}
+        </p>
+    {% endif %}
+    <p style="font-size: 14px;"><b>{{ _('Remark') }}:</b> {{ doc.remarks if doc.remarks else "N/A" }}</p>
+    <p style="font-size: 14px;"><b>{{ _('Collection By') }}:</b> 
+    {% if doc.mode_of_collection == "Citizen Mobile"  or doc.mode_of_collection == "Citizen Web"%} 
+        {{ _("Online Payment") }}
+    {% else %}
+    {{ frappe.get_fullname(doc.owner) or '' }}
+    {% endif %}
+</p>
+{% endif%}
+</div>

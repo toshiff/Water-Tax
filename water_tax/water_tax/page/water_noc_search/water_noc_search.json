@@ -1,0 +1,23 @@
+{
+ "content": null,
+ "creation": "2024-10-16 18:38:09.146024",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 2,
+ "modified": "2024-12-30 13:17:26.036920",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "water-noc-search",
+ "owner": "Administrator",
+ "page_name": "water-noc-search",
+ "roles": [
+  {
+   "role": "System Manager"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Water Noc Search"
+}

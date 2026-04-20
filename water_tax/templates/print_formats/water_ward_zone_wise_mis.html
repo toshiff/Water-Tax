@@ -1,0 +1,132 @@
+
+<html>
+<head>
+    <style>
+        @media print {
+            body {
+                font-family: Arial, sans-serif;
+                margin: 0;
+                padding: 20px;
+                font-size: 10px; 
+            }
+            #header {
+                background: #D8BFD8;
+                padding: 10px;
+                text-align: center;
+                margin-bottom: 20px;
+                font-size: 18px; 
+                border-radius: 5px;
+            }
+            .table {
+                width: 100%;
+                border-collapse: collapse;
+                margin-bottom: 20px;
+                table-layout: fixed; 
+            }
+            .table th, .table td {
+                border: 1px solid #000;
+                text-align: center;
+                padding: 4px; 
+                font-size: 10px; 
+                word-wrap: break-word; 
+                white-space: normal; 
+            }
+            .table th {
+                background-color: #f2f2f2;
+                font-weight: bold;
+            }
+            .highlight {
+                background-color: #fcfbfa;
+            }
+            .clearfix::after {
+                content: "";
+                display: table;
+                clear: both;
+            }
+        }
+    </style>
+    
+</head>
+<body>
+    <p id="header">{{_('Water Charges')}}<br>{{transactions[0].get('ulb_name')}} {{_('Collection Report')}}</p>
+    <div class="clearfix" style="margin-bottom:20px;">
+        <div class="highlight">
+            <p style="font-size: large;"><b>{{ _('Collection Date') }} </b> {{ from_date }} {{ _('to') }} {{ to_date }}</p>
+            <p style="font-size: large;"><b>{{ _('Total Collection ') }} </b> {{ "%.2f"|format(total_amt) or 0.00}}</p>
+
+        </div>
+    </div>
+    <table class="table">
+        <thead>
+            <tr>
+                <th>{{_('S.No')}}</th>
+                <th>{{_('ULB Code')}}</th>
+                <th>{{_('ULB Name')}}</th>
+                <th>{{_('Receipt No.')}}</th>
+                <th>{{_('Connection ID')}}</th>
+                <th>{{_('Old Water ID')}}</th>
+                <th>{{_('Consumer Name')}}</th>
+                <th>{{_('Mobile Number')}}</th>
+                <th>{{_('Arrear Collection')}}</th>
+                <th>{{_('Current Collection')}}</th>
+                <th>{{_('Rebate Amount')}}</th>
+                <th>{{_('Lok Adalat Discount')}}</th>
+                <th>{{_('Advance')}}</th>
+                <th>{{_('Collected Amount')}}</th>
+                <th>{{_('Mode of Collection')}}</th>
+                <th>{{_('Collection Type')}}</th>
+                <th>{{_('Collection Usage Type')}}</th>
+                <th>{{_('Payment Status')}}</th>
+                <th>{{_('Collection Date')}}</th>
+                <th>{{_('Billing Type')}}</th>
+                <th>{{_('Connection Size')}}</th>
+                <th>{{_('Collected By')}}</th>
+                <th>{{_('Ward')}}</th>
+                <th>{{_('Zone')}}</th>
+                <th>{{_('Address')}}</th>
+                <th>{{_('Remarks')}}</th>
+                <th>{{_('Cheque No.')}}</th>
+                <th>{{_('Cheque Date')}}</th>
+                <th>{{_('Bank Name')}}</th>
+                <th>{{_('Cheque Status')}}</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for transaction in transactions %}
+            <tr> 
+                <td>{{ loop.index }}</td>
+                <td>{{ (transaction.ulb) or '' }}</td>
+                <td>{{ (transaction.ulb_name) or '' }}</td>
+                <td>{{ (transaction.name) or '' }}</td>
+                <td>{{ (transaction.water_connection) or '' }}</td>
+                <td>{{ (transaction.old_water_id) or '' }}</td>
+                <td>{{ (transaction.consumer_name) or 0}}</td>
+                <td>{{ (transaction.mobile_number) or '' }}</td>
+                <td>{{ "%.2f"|format(transaction.arrear_collection or 0.0) }}</td>
+                <td>{{ "%.2f"|format(transaction.current_year_collection or 0.0) }}</td>
+                <td>{{ "%.2f"|format(transaction.rebate_amount or 0.0) }}</td>
+                <td>{{ "%.2f"|format(transaction.discount_amount or 0.0) }}</td>
+                <td>{{ "%.2f"|format(transaction.advance or 0.0) }}</td>
+                <td>{{ "%.2f"|format(transaction.tax_amount or 0.0) }}</td>
+                <td>{{ (transaction.mode_of_collection) or '' }}</td>
+                <td>{{ (transaction.collection_type) or '' }}</td>
+                <td>{{ (transaction.connection_usage_type) or '' }}</td>
+                <td>{{ (transaction.payment_status) or '' }}</td>
+                <td>{{ (transaction.creation) or '' }}</td>
+                <td>{{ (transaction.billing_type) or '' }}</td>
+                <td>{{ (transaction.connection_size) or '' }}</td>
+                <td>{{ (transaction.owner) or '' }}</td>
+                <td>{{ (transaction.ward) or '' }}</td>
+                <td>{{ (transaction.zone) or '' }}</td>
+                <td>{{ (transaction.address) or '' }}</td>
+                <td>{{ (transaction.remarks) or '' }}</td>
+                <td>{{ (transaction.cheque_number) or '' }}</td>
+                <td>{{ (transaction.cheque_issue_date) or '' }}</td>
+                <td>{{ (transaction.bank_name) or '' }}</td>
+                <td>{{ (transaction.cheque_status) or '' }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</body>
+</html>

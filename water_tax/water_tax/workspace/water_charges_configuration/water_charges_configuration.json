@@ -1,0 +1,192 @@
+{
+ "charts": [],
+ "content": "[{\"id\":\"1GT_orf-iK\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Water Charges Configuration</span>\",\"col\":12}},{\"id\":\"GJMDDj5o3A\",\"type\":\"card\",\"data\":{\"card_name\":\"Masters\",\"col\":4}},{\"id\":\"7BEQUmPxVP\",\"type\":\"card\",\"data\":{\"card_name\":\"Water Charges Mapping\",\"col\":4}}]",
+ "creation": "2024-09-11 18:13:44.257616",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "setting",
+ "idx": 0,
+ "indicator_color": "green",
+ "is_hidden": 0,
+ "label": "Water Charges Configuration",
+ "links": [
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Water Charges Mapping",
+   "link_count": 6,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "ULB Usage Type Mapping",
+   "link_count": 0,
+   "link_to": "Water Usage Type Mapping",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "ULB Usage Sub Type Mapping",
+   "link_count": 0,
+   "link_to": "Water Usage Sub Type Mapping",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "ULB Connection Type Mapping",
+   "link_count": 0,
+   "link_to": "Water Connection Type Mapping",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "ULB Connection Size Mapping",
+   "link_count": 0,
+   "link_to": "Water Connection Size Mapping",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "ULB Billing Type Mapping",
+   "link_count": 0,
+   "link_to": "Water Billing Type Mapping",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "ULB Wise Water Charges Configuration",
+   "link_count": 0,
+   "link_to": "Water ULB Mapping",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Water Lok Adalat Config",
+   "link_count": 0,
+   "link_to": "Water Lok Adalat Config",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Water Lok Adalat Penalty",
+   "link_count": 0,
+   "link_to": "Water Lok Adalat Penalty",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Property Type and Water Usage Type Mapping",
+   "link_count": 0,
+   "link_to": "Property Type and Water Usage Type Mapping",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Masters",
+   "link_count": 5,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Connection Type",
+   "link_count": 0,
+   "link_to": "Water Connection Type",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Usage Type",
+   "link_count": 0,
+   "link_to": "Water Usage Type",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Usage Sub Type",
+   "link_count": 0,
+   "link_to": "Water Usage Sub Type",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Billing Type",
+   "link_count": 0,
+   "link_to": "Water Billing Type",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Connection Size",
+   "link_count": 0,
+   "link_to": "Water Connection Size",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2024-12-04 17:52:46.564952",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Water Charges Configuration",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [
+  {
+   "role": "System Manager"
+  }
+ ],
+ "sequence_id": 28.0,
+ "shortcuts": [],
+ "title": "Water Charges Configuration"
+}

@@ -1,0 +1,273 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "MRC-.######",
+ "creation": "2024-08-19 02:07:35.897158",
+ "default_view": "List",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "customer_details_section",
+  "ulb",
+  "consumer_name",
+  "colony",
+  "connection_size",
+  "column_break_qcne",
+  "meter_number",
+  "address",
+  "connection_type",
+  "mobile_number",
+  "column_break_vido",
+  "water_connection_id",
+  "zone",
+  "usage_type",
+  "column_break_iknc",
+  "old_water_id",
+  "ward",
+  "usage_sub_type",
+  "meter_reading_details_section",
+  "updated_meter_reading",
+  "column_break_lknd",
+  "meter_reading_attach",
+  "column_break_gpnk",
+  "column_break_wjwc",
+  "section_break_jqeu",
+  "remarks",
+  "column_break_nvbw"
+ ],
+ "fields": [
+  {
+   "fieldname": "ulb",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "ULB",
+   "options": "ULB",
+   "read_only": 1
+  },
+  {
+   "fieldname": "meter_number",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Meter Number ",
+   "read_only": 1
+  },
+  {
+   "fieldname": "water_connection_id",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Water Connection ID",
+   "options": "Water",
+   "read_only": 1
+  },
+  {
+   "fieldname": "customer_details_section",
+   "fieldtype": "Section Break",
+   "label": "Customer Details"
+  },
+  {
+   "fieldname": "consumer_name",
+   "fieldtype": "Data",
+   "label": "Consumer Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_qcne",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "address",
+   "fieldtype": "Data",
+   "label": "Address",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_vido",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_iknc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "meter_reading_details_section",
+   "fieldtype": "Section Break",
+   "label": "Meter Reading Details"
+  },
+  {
+   "fieldname": "column_break_lknd",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_gpnk",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_wjwc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "meter_reading_attach",
+   "fieldtype": "Attach",
+   "label": "Meter Reading Attach",
+   "reqd": 1
+  },
+  {
+   "fieldname": "section_break_jqeu",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Remarks",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_nvbw",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "zone",
+   "fieldtype": "Data",
+   "label": "Zone ",
+   "read_only": 1
+  },
+  {
+   "fieldname": "ward",
+   "fieldtype": "Data",
+   "label": "Ward ",
+   "read_only": 1
+  },
+  {
+   "fieldname": "colony",
+   "fieldtype": "Data",
+   "label": "Colony ",
+   "read_only": 1
+  },
+  {
+   "fieldname": "old_water_id",
+   "fieldtype": "Data",
+   "label": "Old Water ID",
+   "read_only": 1
+  },
+  {
+   "fieldname": "connection_size",
+   "fieldtype": "Link",
+   "label": "Connection Size ",
+   "options": "Water Connection Size",
+   "read_only": 1
+  },
+  {
+   "fieldname": "connection_type",
+   "fieldtype": "Link",
+   "label": "Connection Type ",
+   "options": "Water Connection Type",
+   "read_only": 1
+  },
+  {
+   "fieldname": "usage_type",
+   "fieldtype": "Link",
+   "label": "Usage Type ",
+   "options": "Water Usage Type",
+   "read_only": 1
+  },
+  {
+   "fieldname": "usage_sub_type",
+   "fieldtype": "Link",
+   "label": "Usage Sub Type ",
+   "options": "Water Usage Sub Type",
+   "read_only": 1
+  },
+  {
+   "fieldname": "updated_meter_reading",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Updated Meter Reading"
+  },
+  {
+   "fieldname": "mobile_number",
+   "fieldtype": "Data",
+   "label": "Mobile Number"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-02-11 17:36:36.813812",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Change in Meter Reading",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Water HOD",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Water Clerk",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Water CMO",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Water Administrator",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

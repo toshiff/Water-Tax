@@ -1,0 +1,83 @@
+{
+ "add_total_row": 0,
+ "columns": [],
+ "creation": "2024-08-19 13:06:39.398728",
+ "disabled": 0,
+ "docstatus": 0,
+ "doctype": "Report",
+ "filters": [
+  {
+   "fieldname": "ulb",
+   "fieldtype": "Link",
+   "label": "ULB",
+   "mandatory": 0,
+   "options": "ULB",
+   "wildcard_filter": 0
+  },
+  {
+   "fieldname": "from_date",
+   "fieldtype": "Date",
+   "label": "From Date",
+   "mandatory": 0,
+   "wildcard_filter": 0
+  },
+  {
+   "fieldname": "to_date",
+   "fieldtype": "Date",
+   "label": "To Date",
+   "mandatory": 0,
+   "wildcard_filter": 0
+  },
+  {
+   "fieldname": "water_connection",
+   "fieldtype": "Link",
+   "label": "Connection ID",
+   "mandatory": 0,
+   "options": "Water Connection",
+   "wildcard_filter": 0
+  },
+  {
+   "fieldname": "zone",
+   "fieldtype": "Link",
+   "label": "Zone",
+   "mandatory": 0,
+   "options": "Zone",
+   "wildcard_filter": 0
+  },
+  {
+   "fieldname": "ward",
+   "fieldtype": "Link",
+   "label": "Ward",
+   "mandatory": 0,
+   "options": "Ward",
+   "wildcard_filter": 0
+  },
+  {
+   "fieldname": "colony",
+   "fieldtype": "Link",
+   "label": "Colony",
+   "mandatory": 0,
+   "options": "Colony",
+   "wildcard_filter": 0
+  }
+ ],
+ "idx": 12,
+ "is_standard": "Yes",
+ "letterhead": null,
+ "modified": "2024-12-30 14:45:37.383945",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Water Defaulter Report",
+ "owner": "Administrator",
+ "prepared_report": 0,
+ "query": "select wc.ulb as \"ULB Code\",\nwc.name as \"Connection ID\",\nwad.applicant_name_english as \"Consumer Name\",\npe.name as \"Receipt No\",\npe.paid_amount as \"Amount\",\npe.paid_amount as \"Current Amount\",\n'' as \"Penalty\",\n'' as \"Arrears Amount\",\n'' as \"Total Due Amount\"\n\nfrom `tabWater Connection` wc , `tabWater Applicant Details` wad,\n`tabPayment Entry` pe\nwhere pe.party = wc.name and\npe.party_type = 'Customer' and\nwad.parent=wc.name group by wad.parent",
+ "ref_doctype": "Sales Invoice",
+ "report_name": "Water Defaulter Report",
+ "report_type": "Query Report",
+ "roles": [
+  {
+   "role": "System Manager"
+  }
+ ],
+ "timeout": 0
+}

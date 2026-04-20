@@ -1,0 +1,140 @@
+{
+ "actions": [],
+ "autoname": "WC.######",
+ "creation": "2024-09-27 11:19:47.573450",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "ulb",
+  "posting_date",
+  "time",
+  "amount",
+  "assessment_year",
+  "year",
+  "month",
+  "deposit_payment",
+  "cash_desk_id",
+  "column_break_vakm",
+  "water_id",
+  "ward",
+  "zone",
+  "mode_of_payment",
+  "remarks",
+  "user"
+ ],
+ "fields": [
+  {
+   "fieldname": "ulb",
+   "fieldtype": "Link",
+   "label": "ULB",
+   "options": "ULB"
+  },
+  {
+   "fieldname": "time",
+   "fieldtype": "Time",
+   "label": "Time"
+  },
+  {
+   "fieldname": "amount",
+   "fieldtype": "Currency",
+   "label": "Amount"
+  },
+  {
+   "fieldname": "assessment_year",
+   "fieldtype": "Link",
+   "label": "Assessment Year",
+   "options": "Fiscal Year"
+  },
+  {
+   "fieldname": "year",
+   "fieldtype": "Data",
+   "label": "Year"
+  },
+  {
+   "fieldname": "month",
+   "fieldtype": "Select",
+   "label": "Month",
+   "options": "1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12"
+  },
+  {
+   "default": "0",
+   "fieldname": "deposit_payment",
+   "fieldtype": "Check",
+   "label": "Deposit Payment"
+  },
+  {
+   "fieldname": "column_break_vakm",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "ward",
+   "fieldtype": "Link",
+   "label": "Ward",
+   "options": "Ward"
+  },
+  {
+   "fieldname": "zone",
+   "fieldtype": "Link",
+   "label": "Zone",
+   "options": "Zone"
+  },
+  {
+   "fieldname": "mode_of_payment",
+   "fieldtype": "Data",
+   "label": "Mode of Payment"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  },
+  {
+   "fieldname": "user",
+   "fieldtype": "Link",
+   "label": "User",
+   "options": "User"
+  },
+  {
+   "fieldname": "water_id",
+   "fieldtype": "Link",
+   "label": "Water ID",
+   "options": "Water"
+  },
+  {
+   "fieldname": "posting_date",
+   "fieldtype": "Date",
+   "label": "Date"
+  },
+  {
+   "fieldname": "cash_desk_id",
+   "fieldtype": "Link",
+   "label": "Cash Desk ID",
+   "options": "Water Tax Cash Desk"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-09-27 14:35:28.689059",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Water Collection",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

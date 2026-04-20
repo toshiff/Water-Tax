@@ -1,0 +1,545 @@
+{
+ "charts": [],
+ "content": "[{\"id\":\"U0UJALyOaP\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Water Charges Homepage</b></span>\",\"col\":12}},{\"id\":\"7lR2Xoo1pz\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"FUfe6YrAMk\",\"type\":\"card\",\"data\":{\"card_name\":\"To See Consumer List\",\"col\":6}},{\"id\":\"vHj2Rz2zX-\",\"type\":\"card\",\"data\":{\"card_name\":\"Reconnection / Disconnection\",\"col\":6}},{\"id\":\"PLhWdfWf1L\",\"type\":\"card\",\"data\":{\"card_name\":\"Cash Desk\",\"col\":6}},{\"id\":\"1a2V7N-GDR\",\"type\":\"card\",\"data\":{\"card_name\":\"Order Billing Monthly Activity \",\"col\":6}},{\"id\":\"ZjjztK2RlA\",\"type\":\"card\",\"data\":{\"card_name\":\"New Connection\",\"col\":6}},{\"id\":\"KHmEKCA8dj\",\"type\":\"card\",\"data\":{\"card_name\":\"All type of Modification in Arrears (Consumer Account)\",\"col\":6}},{\"id\":\"H4K1I2YwSt\",\"type\":\"card\",\"data\":{\"card_name\":\"MIS Reports\",\"col\":6}},{\"id\":\"P53pJ91bUg\",\"type\":\"card\",\"data\":{\"card_name\":\"Invoice Clearing\",\"col\":6}},{\"id\":\"xBhlLPuwud\",\"type\":\"card\",\"data\":{\"card_name\":\"Interest Calculation\",\"col\":6}},{\"id\":\"3CV4BroZ0S\",\"type\":\"card\",\"data\":{\"card_name\":\"Bill Reverse\",\"col\":6}},{\"id\":\"E4LWSpTblv\",\"type\":\"card\",\"data\":{\"card_name\":\"To Release Security Deposit \",\"col\":6}},{\"id\":\"Ve8rzi6iP1\",\"type\":\"card\",\"data\":{\"card_name\":\"Masters\",\"col\":6}}]",
+ "creation": "2024-07-22 19:53:20.309605",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "money-coins-1",
+ "idx": 0,
+ "indicator_color": "green",
+ "is_hidden": 0,
+ "label": "Water tax",
+ "links": [
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "To See Consumer List",
+   "link_count": 3,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "To See ULB Mobile/Email Status",
+   "link_count": 0,
+   "link_to": "under-development",
+   "link_type": "Page",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "To See Consumer List",
+   "link_count": 0,
+   "link_to": "under-development",
+   "link_type": "Page",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Water Arrears List",
+   "link_count": 0,
+   "link_to": "under-development",
+   "link_type": "Page",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Reconnection / Disconnection",
+   "link_count": 1,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Contract - Reconnection / Disconnection",
+   "link_count": 0,
+   "link_to": "under-development",
+   "link_type": "Page",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "All type of Modification in Arrears (Consumer Account)",
+   "link_count": 3,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Arrears Correction (Debit/Credit)",
+   "link_count": 0,
+   "link_to": "under-development",
+   "link_type": "Page",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Payment Revers of Consumer",
+   "link_count": 0,
+   "link_to": "under-development",
+   "link_type": "Page",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Payment Reset Clearing Consumer",
+   "link_count": 0,
+   "link_to": "under-development",
+   "link_type": "Page",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "MIS Reports",
+   "link_count": 9,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Water tax Arrears MIS Report",
+   "link_count": 0,
+   "link_to": "under-development",
+   "link_type": "Page",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "For Seeing Collection Report of the Day",
+   "link_count": 0,
+   "link_to": "under-development",
+   "link_type": "Page",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Ward Wise Report",
+   "link_count": 0,
+   "link_to": "under-development",
+   "link_type": "Page",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Collection Report",
+   "link_count": 0,
+   "link_to": "under-development",
+   "link_type": "Page",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Reconnection / Disconnection",
+   "link_count": 0,
+   "link_to": "under-development",
+   "link_type": "Page",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Security Deposit MIS",
+   "link_count": 0,
+   "link_to": "under-development",
+   "link_type": "Page",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "New Connection Demand Collection MIS",
+   "link_count": 0,
+   "link_to": "under-development",
+   "link_type": "Page",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "New Connection MIS",
+   "link_count": 0,
+   "link_to": "under-development",
+   "link_type": "Page",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Ward Zone Wise New Connection MIS",
+   "link_count": 0,
+   "link_to": "under-development",
+   "link_type": "Page",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Interest Calculation",
+   "link_count": 2,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Interest Calculation for Single Consumer",
+   "link_count": 0,
+   "link_to": "under-development",
+   "link_type": "Page",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Interest Calculation for Mass",
+   "link_count": 0,
+   "link_to": "under-development",
+   "link_type": "Page",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Invoice Clearing",
+   "link_count": 2,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Automatic Clearing for those who have Advance Payment",
+   "link_count": 0,
+   "link_to": "under-development",
+   "link_type": "Page",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Get First and Last Data of Connection No / Contract Account",
+   "link_count": 0,
+   "link_to": "under-development",
+   "link_type": "Page",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Bill Reverse",
+   "link_count": 1,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Bill Reverse For Individual Consumer",
+   "link_count": 0,
+   "link_to": "under-development",
+   "link_type": "Page",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "To Release Security Deposit ",
+   "link_count": 1,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "To Return the Security Deposit of Consumer",
+   "link_count": 0,
+   "link_to": "under-development",
+   "link_type": "Page",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Cash Desk",
+   "link_count": 2,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Cash Desk / Ledger Display / Duplicate Receipt / Post Old Receipt with<br> book number or katta",
+   "link_count": 0,
+   "link_to": "under-development",
+   "link_type": "Page",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Correction in Consumer Details",
+   "link_count": 0,
+   "link_to": "Change in Consumer Personal Detail",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Masters",
+   "link_count": 5,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Water Connection Size",
+   "link_count": 0,
+   "link_to": "Water Connection Size",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Water Connection Type",
+   "link_count": 0,
+   "link_to": "Water Connection Type",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Water Billing Type",
+   "link_count": 0,
+   "link_to": "Water Billing Type",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Water Usage Sub Type",
+   "link_count": 0,
+   "link_to": "Water Usage Sub Type",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Water ULB Mapping",
+   "link_count": 0,
+   "link_to": "Water ULB Mapping",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Order Billing Monthly Activity ",
+   "link_count": 7,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Mass Order",
+   "link_count": 0,
+   "link_to": "under-development",
+   "link_type": "Page",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Mass Billing",
+   "link_count": 0,
+   "link_to": "under-development",
+   "link_type": "Page",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Mass Invoicing ",
+   "link_count": 0,
+   "link_to": "under-development",
+   "link_type": "Page",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Mass Billing Print",
+   "link_count": 0,
+   "link_to": "under-development",
+   "link_type": "Page",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Metered Bill Print Out",
+   "link_count": 0,
+   "link_to": "under-development",
+   "link_type": "Page",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Water Meter Reading Update",
+   "link_count": 0,
+   "link_to": "Water Meter Reading Update",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Water Action Item",
+   "link_count": 0,
+   "link_to": "Water Action Item",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "New Connection",
+   "link_count": 4,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "New Connection Form",
+   "link_count": 0,
+   "link_to": "Water Connection Criteria",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Approval for New Connection",
+   "link_count": 0,
+   "link_to": "under-development",
+   "link_type": "Page",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Duplicate Receipt for New Connection",
+   "link_count": 0,
+   "link_to": "under-development",
+   "link_type": "Page",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "New Missing Connection Form",
+   "link_count": 0,
+   "link_to": "under-development",
+   "link_type": "Page",
+   "onboard": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2024-09-12 19:08:04.362928",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Water tax",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [
+  {
+   "role": "Water Management"
+  },
+  {
+   "role": "Water tax User"
+  }
+ ],
+ "sequence_id": 5.0,
+ "shortcuts": [],
+ "title": "Water tax"
+}

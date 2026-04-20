@@ -1,0 +1,202 @@
+{
+ "actions": [],
+ "creation": "2024-10-14 15:45:48.896524",
+ "default_view": "List",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_xpa2",
+  "search_criteria_section",
+  "ulb_search",
+  "section_break_wzao",
+  "water_connection_id_search",
+  "colony_search",
+  "rental_id_search",
+  "column_break_ky2c",
+  "old_water_id_search",
+  "mobile_number_search",
+  "property_id_search",
+  "column_break_wjch",
+  "zone_search",
+  "address_search",
+  "samagra_id_search",
+  "column_break_vuue",
+  "ward_search",
+  "consumer_name_search",
+  "section_break_i1cz",
+  "clear",
+  "column_break_9mpy",
+  "search",
+  "connection_details_section",
+  "owner_details"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_xpa2",
+   "fieldtype": "Tab Break",
+   "label": "Search Criteria"
+  },
+  {
+   "fieldname": "search_criteria_section",
+   "fieldtype": "Section Break",
+   "label": "Search Criteria"
+  },
+  {
+   "fieldname": "section_break_wzao",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "colony_search",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Colony",
+   "options": "Colony"
+  },
+  {
+   "fieldname": "column_break_ky2c",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "mobile_number_search",
+   "fieldtype": "Data",
+   "label": "Mobile Number"
+  },
+  {
+   "fieldname": "column_break_wjch",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "zone_search",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Zone",
+   "options": "Zone"
+  },
+  {
+   "fieldname": "address_search",
+   "fieldtype": "Data",
+   "label": "Address"
+  },
+  {
+   "fieldname": "column_break_vuue",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "ward_search",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Ward",
+   "options": "Ward"
+  },
+  {
+   "fieldname": "section_break_i1cz",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "clear",
+   "fieldtype": "Button",
+   "label": "Clear"
+  },
+  {
+   "fieldname": "column_break_9mpy",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "search",
+   "fieldtype": "Button",
+   "label": "Search"
+  },
+  {
+   "fieldname": "connection_details_section",
+   "fieldtype": "Section Break",
+   "label": "Connection Details"
+  },
+  {
+   "fieldname": "ulb_search",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "ULB",
+   "options": "ULB",
+   "reqd": 1
+  },
+  {
+   "fieldname": "water_connection_id_search",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Water Connection ID",
+   "options": "Water Connection"
+  },
+  {
+   "fieldname": "rental_id_search",
+   "fieldtype": "Link",
+   "label": "Rental ID",
+   "options": "Rental"
+  },
+  {
+   "fieldname": "old_water_id_search",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Old ID"
+  },
+  {
+   "fieldname": "property_id_search",
+   "fieldtype": "Link",
+   "label": "Property ID",
+   "options": "Property"
+  },
+  {
+   "fieldname": "samagra_id_search",
+   "fieldtype": "Data",
+   "label": "Samagra ID"
+  },
+  {
+   "fieldname": "consumer_name_search",
+   "fieldtype": "Data",
+   "label": "Consumer Name"
+  },
+  {
+   "fieldname": "owner_details",
+   "fieldtype": "Table",
+   "options": "Water NOC Owner Details",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2024-10-30 16:48:01.978044",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Water NOC Criteria",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "read": 1,
+   "role": "Water CMO",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "read": 1,
+   "role": "Water HOD",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "read": 1,
+   "role": "Water Clerk",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "read": 1,
+   "role": "Water Administrator",
+   "select": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,97 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "WTAX-BULK-GEN-.{month}.-.{year}.-.#####",
+ "creation": "2025-02-07 20:16:18.944057",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "posting_date",
+  "column_break_kcap",
+  "month",
+  "column_break_uljs",
+  "year",
+  "section_break_mjwj",
+  "water_tax_bulk_ulb_selection",
+  "column_break_bafp",
+  "create_billing"
+ ],
+ "fields": [
+  {
+   "fieldname": "posting_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Posting Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_kcap",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "month",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Month",
+   "options": "1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_uljs",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "year",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Year",
+   "options": "Fiscal Year",
+   "reqd": 1
+  },
+  {
+   "fieldname": "section_break_mjwj",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "water_tax_bulk_ulb_selection",
+   "fieldtype": "Table",
+   "label": "Water Tax Bulk ULB Selection",
+   "options": "Water Tax Bulk ULB Selection",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_bafp",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "create_billing",
+   "fieldtype": "Button",
+   "label": "Create Billing"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-02-07 20:42:22.369774",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Water Demand Billing ULB Wise Bulk",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

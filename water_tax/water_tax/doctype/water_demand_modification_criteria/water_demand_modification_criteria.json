@@ -1,0 +1,184 @@
+{
+ "actions": [],
+ "creation": "2024-09-23 13:32:03.517738",
+ "default_view": "List",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "basic_details_tab",
+  "search_criteria_section",
+  "ulb",
+  "colony_search",
+  "property_id",
+  "column_break_emcw",
+  "connection_id",
+  "old_id_search",
+  "column_break_qlzk",
+  "ward_search",
+  "consumer_name",
+  "column_break_mqrs",
+  "zone_search",
+  "mobile_number_search",
+  "section_break_rrhb",
+  "column_break_mozo",
+  "column_break_pksh",
+  "column_break_yycl",
+  "column_break_eggs",
+  "clear",
+  "column_break_sufd",
+  "search",
+  "connection_details_section",
+  "connection_search_result"
+ ],
+ "fields": [
+  {
+   "fieldname": "basic_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Search Criteria"
+  },
+  {
+   "fieldname": "ulb",
+   "fieldtype": "Link",
+   "label": "ULB",
+   "options": "ULB",
+   "reqd": 1
+  },
+  {
+   "fieldname": "search_criteria_section",
+   "fieldtype": "Section Break",
+   "label": "Search Criteria"
+  },
+  {
+   "fieldname": "colony_search",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Colony",
+   "options": "Colony"
+  },
+  {
+   "fieldname": "column_break_emcw",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "old_id_search",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Old ID"
+  },
+  {
+   "fieldname": "mobile_number_search",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Mobile Number"
+  },
+  {
+   "fieldname": "column_break_qlzk",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "ward_search",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Ward",
+   "options": "Ward"
+  },
+  {
+   "fieldname": "column_break_mqrs",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "zone_search",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Zone",
+   "options": "Zone"
+  },
+  {
+   "fieldname": "section_break_rrhb",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "clear",
+   "fieldtype": "Button",
+   "label": "Clear"
+  },
+  {
+   "fieldname": "column_break_sufd",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "search",
+   "fieldtype": "Button",
+   "label": "Search"
+  },
+  {
+   "fieldname": "connection_id",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Connection ID",
+   "options": "Water"
+  },
+  {
+   "fieldname": "consumer_name",
+   "fieldtype": "Data",
+   "label": "Consumer Name"
+  },
+  {
+   "fieldname": "property_id",
+   "fieldtype": "Link",
+   "label": "Property ID",
+   "options": "Property"
+  },
+  {
+   "fieldname": "connection_details_section",
+   "fieldtype": "Section Break",
+   "label": "Connection Details"
+  },
+  {
+   "fieldname": "connection_search_result",
+   "fieldtype": "Table",
+   "label": " ",
+   "options": "Water Connection Details",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_mozo",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_pksh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_yycl",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_eggs",
+   "fieldtype": "Column Break"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2024-10-03 12:43:00.319709",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Water Demand Modification Criteria",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

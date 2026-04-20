@@ -1,0 +1,68 @@
+{
+ "actions": [],
+ "creation": "2025-01-10 14:53:44.029854",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "method",
+  "error",
+  "water",
+  "ulb",
+  "reference_name"
+ ],
+ "fields": [
+  {
+   "fieldname": "method",
+   "fieldtype": "Data",
+   "label": "Method",
+   "read_only": 1
+  },
+  {
+   "fieldname": "error",
+   "fieldtype": "Code",
+   "label": "Error",
+   "read_only": 1
+  },
+  {
+   "fieldname": "ulb",
+   "fieldtype": "Read Only",
+   "in_list_view": 1,
+   "label": "ULB"
+  },
+  {
+   "fieldname": "water",
+   "fieldtype": "Read Only",
+   "in_list_view": 1,
+   "label": "Water"
+  },
+  {
+   "fieldname": "reference_name",
+   "fieldtype": "Read Only",
+   "label": "Reference Name"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-01-16 11:01:38.143930",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Water Tax Error Log",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,115 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-07-29 17:02:41.477939",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "app_type",
+  "status",
+  "app_no",
+  "zone",
+  "colony",
+  "ward",
+  "mobile_no",
+  "created_on",
+  "applied_by",
+  "approved_on",
+  "approved_by"
+ ],
+ "fields": [
+  {
+   "columns": 1,
+   "fieldname": "app_type",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "App Type"
+  },
+  {
+   "columns": 1,
+   "fieldname": "status",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Status"
+  },
+  {
+   "columns": 1,
+   "fieldname": "app_no",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "App No",
+   "options": "Water Connection"
+  },
+  {
+   "columns": 1,
+   "fieldname": "zone",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Zone",
+   "options": "Zone"
+  },
+  {
+   "columns": 1,
+   "fieldname": "colony",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Colony",
+   "options": "Colony"
+  },
+  {
+   "columns": 1,
+   "fieldname": "ward",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Ward",
+   "options": "Ward"
+  },
+  {
+   "columns": 1,
+   "fieldname": "mobile_no",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Mobile No"
+  },
+  {
+   "columns": 1,
+   "fieldname": "created_on",
+   "fieldtype": "Datetime",
+   "in_list_view": 1,
+   "label": "Created On"
+  },
+  {
+   "columns": 1,
+   "fieldname": "applied_by",
+   "fieldtype": "Data",
+   "label": "Applied By"
+  },
+  {
+   "columns": 1,
+   "fieldname": "approved_on",
+   "fieldtype": "Datetime",
+   "in_list_view": 1,
+   "label": "Approved On"
+  },
+  {
+   "columns": 1,
+   "fieldname": "approved_by",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Approved By"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2024-07-29 17:10:01.602764",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Water Action Applicants",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,72 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "allow_rename": 1,
+ "autoname": "WBTM-.######",
+ "creation": "2024-07-11 13:47:24.396743",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "billing_type",
+  "ulb"
+ ],
+ "fields": [
+  {
+   "fieldname": "billing_type",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Billing Type",
+   "options": "Water Billing Type"
+  },
+  {
+   "fieldname": "ulb",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "ULB",
+   "options": "ULB"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-11-04 13:08:45.337185",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Water Billing Type Mapping",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "import": 1,
+   "read": 1,
+   "role": "Water Administrator",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "read": 1,
+   "role": "Water HOD",
+   "select": 1
+  },
+  {
+   "read": 1,
+   "role": "Water CMO",
+   "select": 1
+  },
+  {
+   "read": 1,
+   "role": "Water Clerk",
+   "select": 1
+  },
+  {
+   "read": 1,
+   "role": "Water Accountant",
+   "select": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

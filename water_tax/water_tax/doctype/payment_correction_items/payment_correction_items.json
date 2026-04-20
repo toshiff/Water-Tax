@@ -1,0 +1,51 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-01-21 13:13:50.426284",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "reference_document_type",
+  "reference_document",
+  "created_on",
+  "mode_of_collection"
+ ],
+ "fields": [
+  {
+   "fieldname": "reference_document_type",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Reference Document Type"
+  },
+  {
+   "fieldname": "reference_document",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Reference Document"
+  },
+  {
+   "fieldname": "created_on",
+   "fieldtype": "Datetime",
+   "in_list_view": 1,
+   "label": "Created on"
+  },
+  {
+   "fieldname": "mode_of_collection",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Mode of Collection"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-03-12 12:21:29.791736",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Payment Correction Items",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

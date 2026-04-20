@@ -1,0 +1,60 @@
+{
+ "add_total_row": 0,
+ "columns": [],
+ "creation": "2024-08-18 19:40:39.170265",
+ "disabled": 0,
+ "docstatus": 0,
+ "doctype": "Report",
+ "filters": [
+  {
+   "fieldname": "from_date",
+   "fieldtype": "Date",
+   "label": "From Date",
+   "mandatory": 1,
+   "wildcard_filter": 0
+  },
+  {
+   "fieldname": "to_date",
+   "fieldtype": "Date",
+   "label": "To Date",
+   "mandatory": 1,
+   "wildcard_filter": 0
+  },
+  {
+   "fieldname": "zone",
+   "fieldtype": "Link",
+   "label": "Zone",
+   "mandatory": 1,
+   "options": "Zone",
+   "wildcard_filter": 0
+  },
+  {
+   "fieldname": "ward",
+   "fieldtype": "Link",
+   "label": "Ward",
+   "mandatory": 1,
+   "options": "Ward",
+   "wildcard_filter": 0
+  }
+ ],
+ "idx": 12,
+ "is_standard": "Yes",
+ "json": "{\"filters\":[[\"Water Connection\",\"workflow_state\",\"=\",\"Approved\",false]],\"fields\":[[\"ulb\",\"Water Connection\"],[\"name\",\"Water Connection\"],[\"rate\",\"Water Connection\"],[\"zone_corres\",\"Water Connection\"],[\"ward_corres\",\"Water Connection\"],[\"colony_corres\",\"Water Connection\"],[\"house_no_english_corres\",\"Water Connection\"],[\"property\",\"Water Connection\"],[\"applicant_name_english\",\"Water Applicant Details\"],[\"mobile_number\",\"Water Applicant Details\"]],\"order_by\":\"`tabWater Connection`.`modified` desc\",\"add_totals_row\":0,\"page_length\":20,\"column_widths\":{\"ulb\":120,\"name\":120,\"rate\":120,\"zone_corres\":120,\"ward_corres\":120,\"colony_corres\":120,\"house_no_english_corres\":120,\"property\":120,\"Water Applicant Details:applicant_name_english\":120,\"Water Applicant Details:mobile_number\":120},\"group_by\":null}",
+ "letterhead": null,
+ "modified": "2024-12-30 14:49:13.603285",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "New Connection Report",
+ "owner": "Administrator",
+ "prepared_report": 0,
+ "query": "select wc.name as \"Application Number\",\nwc.workflow_state as \"Status\",\nwc.owner as \"Applied by\",\nwc.name as \"Consumer ID\",\nwad.applicant_name_english as \"Name\",\nwc.zone as \"Zone\",\nwc.ward as \"Ward\",\nwc.colony as \"Colony\",\nwc.house_no_english as \"Address\",\nwad.mobile_number as \"Mobile Number\",\nwc.connection_type as \"Connection Type\",\nwc.water_usage_sub_type as \"Connection Usage Type\"\n\nfrom `tabWater Connection` wc,\n`tabWater Applicant Details` wad\nwhere wad.parent=wc.name \ngroup by wad.parent",
+ "ref_doctype": "Water Connection",
+ "report_name": "New Connection Report",
+ "report_type": "Query Report",
+ "roles": [
+  {
+   "role": "System Manager"
+  }
+ ],
+ "timeout": 0
+}

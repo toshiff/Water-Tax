@@ -1,0 +1,81 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "allow_rename": 1,
+ "autoname": "field:billing_type_desc",
+ "creation": "2024-07-11 13:30:50.849789",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "billing_type",
+  "billing_type_desc",
+  "billing_type_desc_hi"
+ ],
+ "fields": [
+  {
+   "fieldname": "billing_type",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Billing Type",
+   "unique": 1
+  },
+  {
+   "fieldname": "billing_type_desc",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Billing Type Description",
+   "length": 100,
+   "unique": 1
+  },
+  {
+   "fieldname": "billing_type_desc_hi",
+   "fieldtype": "Data",
+   "label": "Billing Type Description Hindi",
+   "length": 100
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-11-04 12:25:01.713739",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Water Billing Type",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "read": 1,
+   "role": "Water CMO",
+   "select": 1
+  },
+  {
+   "read": 1,
+   "role": "Water HOD",
+   "select": 1
+  },
+  {
+   "read": 1,
+   "role": "Water Clerk",
+   "select": 1
+  },
+  {
+   "read": 1,
+   "role": "Water Accountant",
+   "select": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "import": 1,
+   "read": 1,
+   "role": "Water Administrator",
+   "select": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "billing_type_desc"
+}

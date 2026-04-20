@@ -1,0 +1,142 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-08-18 17:44:38.667220",
+ "default_view": "List",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "search_criteria_section",
+  "ulb_code",
+  "section_break_cyud",
+  "billing_type",
+  "column_break_azqo",
+  "year",
+  "column_break_ftfq",
+  "month",
+  "column_break_pjvi",
+  "water_connection_id",
+  "log_detail_section",
+  "total_billing_done",
+  "penalty_reversed",
+  "column_break_bzma",
+  "penalty_reverse",
+  "errors",
+  "column_break_ucds",
+  "column_break_hbks"
+ ],
+ "fields": [
+  {
+   "fieldname": "search_criteria_section",
+   "fieldtype": "Section Break",
+   "label": "Search Criteria"
+  },
+  {
+   "fieldname": "ulb_code",
+   "fieldtype": "Link",
+   "label": "Ulb Code",
+   "options": "ULB"
+  },
+  {
+   "fieldname": "section_break_cyud",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "billing_type",
+   "fieldtype": "Link",
+   "label": "Billing Type",
+   "options": "Water Billing Type"
+  },
+  {
+   "fieldname": "column_break_azqo",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "year",
+   "fieldtype": "Date",
+   "label": "Year"
+  },
+  {
+   "fieldname": "column_break_ftfq",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "month",
+   "fieldtype": "Select",
+   "label": "Month"
+  },
+  {
+   "fieldname": "column_break_pjvi",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "water_connection_id",
+   "fieldtype": "Link",
+   "label": "Water Connection ID",
+   "options": "Water Connection"
+  },
+  {
+   "fieldname": "log_detail_section",
+   "fieldtype": "Section Break",
+   "label": "Log Detail"
+  },
+  {
+   "fieldname": "total_billing_done",
+   "fieldtype": "Currency",
+   "label": "Total Billing Done"
+  },
+  {
+   "fieldname": "penalty_reversed",
+   "fieldtype": "Currency",
+   "label": "Penalty Reversed"
+  },
+  {
+   "fieldname": "column_break_bzma",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "penalty_reverse",
+   "fieldtype": "Button",
+   "label": "Penalty Reverse"
+  },
+  {
+   "fieldname": "errors",
+   "fieldtype": "Data",
+   "label": "Errors"
+  },
+  {
+   "fieldname": "column_break_ucds",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_hbks",
+   "fieldtype": "Column Break"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-10-30 17:26:45.072147",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Water Penalty Reverse",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "read": 1,
+   "role": "Water CMO",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "read": 1,
+   "role": "Water Administrator",
+   "select": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

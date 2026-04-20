@@ -1,0 +1,22 @@
+{
+ "content": null,
+ "creation": "2025-02-03 18:31:52.521377",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2025-02-03 18:31:52.521377",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "meter-reading-update",
+ "owner": "Administrator",
+ "page_name": "meter-reading-update",
+ "roles": [
+  {
+   "role": "System Manager"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0
+}

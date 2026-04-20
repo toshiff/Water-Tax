@@ -1,0 +1,151 @@
+<html>
+<head>
+    <style>      
+        @media print {
+            body {
+                font-family: Arial, sans-serif;
+                margin: 0;
+                padding: 20px;
+                font-size: 12px; /* Smaller font size for better fit */
+            }
+            #header {
+                background: #D8BFD8;
+                padding: 10px;
+                text-align: center;
+                margin-bottom: 20px;
+                font-size: 24px; /* Adjusted header size */
+                border-radius: 5px;
+            }
+            .table {
+                width: 100%;
+                border-collapse: collapse;
+                margin-bottom: 20px;
+            }
+            .table th, .table td {
+                border: 1px solid #000;
+                text-align: center;
+                padding: 8px; /* Adjusted padding */
+                font-size: 12px; /* Smaller font size for better fit */
+            }
+            .table th {
+                background-color: #f2f2f2;
+                font-weight: bold;
+            }
+        }
+
+            .highlight {
+                background-color:  #f9f7fa ;
+            }
+            .clearfix::after {
+                content: "";
+                display: table;
+                clear: both;
+            }.heading {
+            font-weight: bold;
+            margin: 10px 0;
+        }
+
+        .summary-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 10px 0;
+            font-size: 0.9rem;
+        }
+
+        .summary-table th, 
+        .summary-table td {
+            border: 1px solid #ddd;
+            padding: 5px 8px;
+            text-align: right;
+        }
+
+        .summary-table th {
+            background-color: #e8d7f3;
+            text-align: left;
+            font-weight: bold;
+        }
+
+        .summary-table td:first-child {
+            text-align: left;
+        }
+
+        .bold {
+            font-weight: bold;
+        }
+
+        .section-title {
+            font-weight: bold;
+            margin-top: 15px;
+        }
+
+        .total-highlight {
+            background-color: #fca311;
+            font-weight: bold;
+            padding: 5px;
+            color: black;
+        }
+    </style>
+</head>
+<body>
+    <p id="header">{{ type }} {{_('Water Charges Arrear Correction Report')}}</p>
+    <div class="clearfix" style="margin-bottom:20px;">
+            <p><b>{{_('Correction Date')}}</b> {{ from_date }} {{_('to')}} {{ to_date }}</p>
+    </div>
+    <table class="table">
+        <thead>
+            <tr>
+                <th>{{_('S.No')}}</th>
+                <th>{{_('ULB Code')}}</th>
+                <th>{{_('ULB Name')}}</th>
+                <th>{{_('Water ID')}}</th>
+                <th>{{_('Consumser Name')}}</th>
+                <th>{{_('Year')}}</th>
+                <th>{{_('Month')}}</th>
+                <th>{{_('Fees Amount')}}</th>
+                <th>{{_('Penalty')}}</th>
+                <th>{{_('Total Amount')}}</th>
+                <th>{{_('Billing Type')}}</th>
+                <th>{{_('Ward')}}</th>
+                <th>{{_('Zone')}}</th>
+                <th>{{_('Colony')}}</th>
+                <th>{{_('Address')}}</th>
+                <th>{{_('Modified By')}}</th>
+                <th>{{_('Modified ON')}}</th>
+                <th>{{_('Remarks')}}</th>
+
+
+
+
+            </tr>
+        </thead>
+        <tbody>
+            {% for transaction in transactions %}
+            <tr>
+                <td>{{ loop.index }}</td>
+                <td>{{ (transaction.ulb_code) or '' }}</td>
+                <td>{{ (transaction.ulb_name) or '' }}</td>
+                <td>{{ (transaction.water_connection_id) or '' }}</td>
+                <td>{{ (transaction.consumer_name) or '' }}</td>
+                <td>{{ (transaction.year) or '' }}</td>
+                <td>{{ (transaction.month) or '' }}</td>
+                <td>{{ "%.2f"|format(transaction.fees_amount) if transaction.fees_amount else "0.00" }}</td>
+                <td>{{ "%.2f"|format(transaction.penalty) if transaction.penalty else "0.00" }}</td>
+                <td>{{ "%.2f"|format(transaction.total_amount) if transaction.total_amount else "0.00" }}</td>
+                <tfd>{{ (transaction.billing_type) or '' }}</td>
+                <td>{{ (transaction.ward) or '' }}</td>
+                <td>{{ (transaction.zone) or '' }}</td>
+                <td>{{ (transaction.colony) or '' }}</td>
+                <td>{{ (transaction.address) or '' }}</td>
+                <td>{{ (transaction.modified_by) or '' }}</td>
+                <td>{{ (transaction.modified) or '' }}</td>
+                <td>{{ (transaction.remark) or '' }}</td>
+
+
+
+            </tr>
+            {% endfor %}
+        </tbody>
+        
+    </table>
+</body>
+</html>

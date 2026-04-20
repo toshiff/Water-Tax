@@ -1,0 +1,26 @@
+{
+ "content": null,
+ "creation": "2025-01-24 13:10:04.722393",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2025-02-25 13:08:28.867604",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "wt_transaction_repor",
+ "owner": "Administrator",
+ "page_name": "wt_transaction_repor",
+ "roles": [
+  {
+   "role": "Water Administrator"
+  },
+  {
+   "role": "System Manager"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 1,
+ "title": "Water Transaction Report "
+}

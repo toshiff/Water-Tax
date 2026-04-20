@@ -1,0 +1,361 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "RSD-.########",
+ "creation": "2024-08-18 18:30:45.145401",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "details_of_applicants_tab",
+  "details_of_applicant_section",
+  "ulb",
+  "consumer_name",
+  "colony",
+  "colony_name",
+  "connection_size",
+  "column_break_vtst",
+  "application_number",
+  "address",
+  "connection_type",
+  "meter_number",
+  "column_break_arep",
+  "water_id",
+  "ward",
+  "ward_name",
+  "water_usage_type",
+  "column_break_tbzm",
+  "old_water_id",
+  "zone",
+  "zone_name",
+  "water_usage_sub_type",
+  "deposit_details_tab",
+  "security_deposit_section",
+  "security_deposit",
+  "column_break_gtad",
+  "return_security_deposit",
+  "column_break_egkz",
+  "paid_by_status",
+  "column_break_trtx",
+  "comment_section",
+  "remark",
+  "column_break_fjnt",
+  "attachment_document_section",
+  "attach_receipt",
+  "column_break_ttsc",
+  "receipt_description",
+  "column_break_vfxm",
+  "other",
+  "column_break_jcoy",
+  "other_description"
+ ],
+ "fields": [
+  {
+   "fetch_from": "application_number.connection_size",
+   "fieldname": "connection_size",
+   "fieldtype": "Link",
+   "label": "Connection Size",
+   "options": "Water Connection Size",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_vtst",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "connection_type",
+   "fieldtype": "Link",
+   "label": "Connection Type",
+   "options": "Water Connection Type",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_arep",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "doc.water_id",
+   "fieldname": "column_break_tbzm",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "meter_number",
+   "fieldname": "meter_number",
+   "fieldtype": "Data",
+   "label": "Meter Number",
+   "read_only": 1
+  },
+  {
+   "fieldname": "details_of_applicant_section",
+   "fieldtype": "Section Break",
+   "label": "Details of Applicant"
+  },
+  {
+   "fieldname": "security_deposit_section",
+   "fieldtype": "Section Break",
+   "label": "Security Deposit"
+  },
+  {
+   "fetch_from": "application_number.security_deposit",
+   "fieldname": "security_deposit",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Security Deposit",
+   "precision": "2",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_gtad",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "return_security_deposit",
+   "fieldtype": "Currency",
+   "label": "Return Security Deposit",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_egkz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_trtx",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "paid_by_status",
+   "fieldtype": "Select",
+   "label": "Paid By Status",
+   "options": "\nCheque\nNEFT\nRTGS",
+   "placeholder": "Select",
+   "reqd": 1
+  },
+  {
+   "fieldname": "comment_section",
+   "fieldtype": "Section Break",
+   "label": "Comment"
+  },
+  {
+   "fieldname": "remark",
+   "fieldtype": "Small Text",
+   "label": "Remark",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_fjnt",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "attachment_document_section",
+   "fieldtype": "Section Break",
+   "label": "Attachment Document"
+  },
+  {
+   "fieldname": "attach_receipt",
+   "fieldtype": "Attach",
+   "label": "Attach Receipt",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_ttsc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "receipt_description",
+   "fieldtype": "Data",
+   "label": "Receipt Description"
+  },
+  {
+   "fieldname": "column_break_vfxm",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "other",
+   "fieldtype": "Attach",
+   "label": "Other"
+  },
+  {
+   "fieldname": "column_break_jcoy",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "other_description",
+   "fieldtype": "Data",
+   "label": "Other Description"
+  },
+  {
+   "fieldname": "ulb",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "ULB",
+   "options": "ULB",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "details_of_applicants_tab",
+   "fieldtype": "Tab Break",
+   "label": "Details of Applicants"
+  },
+  {
+   "fieldname": "deposit_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Deposit Details"
+  },
+  {
+   "fieldname": "application_number",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Application Number",
+   "mandatory_depends_on": "eval: !doc.water_id",
+   "options": "Water Connection",
+   "read_only": 1
+  },
+  {
+   "fieldname": "consumer_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Consumer Name",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "colony",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Colony",
+   "read_only": 1
+  },
+  {
+   "fieldname": "address",
+   "fieldtype": "Data",
+   "label": "Address",
+   "read_only": 1
+  },
+  {
+   "fieldname": "water_id",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Water Connection ID",
+   "mandatory_depends_on": "eval: !doc.application_number",
+   "options": "Water",
+   "read_only": 1
+  },
+  {
+   "fieldname": "ward",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Ward",
+   "read_only": 1
+  },
+  {
+   "fieldname": "old_water_id",
+   "fieldtype": "Data",
+   "label": "Old Water ID",
+   "read_only": 1
+  },
+  {
+   "fieldname": "zone",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Zone",
+   "read_only": 1
+  },
+  {
+   "fieldname": "water_usage_type",
+   "fieldtype": "Link",
+   "label": "Usage Type",
+   "options": "Water Usage Type",
+   "read_only": 1
+  },
+  {
+   "fieldname": "water_usage_sub_type",
+   "fieldtype": "Link",
+   "label": "Usage Sub Type",
+   "options": "Water Usage Sub Type",
+   "read_only": 1
+  },
+  {
+   "fieldname": "colony_name",
+   "fieldtype": "Data",
+   "label": "Colony",
+   "read_only": 1
+  },
+  {
+   "fieldname": "ward_name",
+   "fieldtype": "Data",
+   "label": "Ward",
+   "read_only": 1
+  },
+  {
+   "fieldname": "zone_name",
+   "fieldtype": "Data",
+   "label": "Zone",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-05-29 17:55:32.583388",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Water Return Security Deposit",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Water HOD",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Water CMO",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Water Administrator",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

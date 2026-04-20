@@ -1,0 +1,118 @@
+<div class="print-format">
+    <style>
+        .print-format tr td {
+            border: 1px solid black;
+        }
+        .print-format {
+            zoom: 0.9;
+            font-size: 15px;
+            padding: 0 !important;
+        }
+        .print-format table {
+            border-collapse: collapse;
+            width: 100%;
+        }
+        .print-format td, .print-format th {
+            border: 3px solid black;
+            padding: 8px;
+        }
+        .watermark-container {
+            position: relative;
+            background-image: url('{{ frappe.utils.get_url() }}/files/logo.png'); /* Full path */
+            background-size: 500px;
+            background-repeat: no-repeat;
+            background-position: center;
+            opacity: 1;
+            z-index: 1;
+        }
+        .watermark-overlay {
+            position: relative;
+            z-index: 2;
+            background-color: rgba(255, 255, 255, 0.85); /* Soft overlay */
+            padding: 10px;
+        }
+    </style>
+    
+    {% set obj = frappe.db.get_value("Water Applicant Details", {'parent': doc.name}, ['mobile_number', 'applicant_name_english','father_husband_name_english'], as_dict=True) %}
+    {% set ulb_name = frappe.db.get_value("ULB", doc.ulb, "ulb_name") %}
+    {% set colony_name = frappe.db.get_value("Colony", {'name': doc.colony}, ['colony'], as_dict=True) %}
+    
+    <div class="watermark-container">
+        <div class="watermark-overlay">
+            <div style="border:1px solid black;border-bottom:0;">
+                <h2 style="text-align:center;"><b>{{ _(ulb_name if ulb_name else "") }}</b></h2>
+                <h4 style="text-align:center;"><b>{{ _("New Water Connection Certificate") }}</b></h4>
+                <p style="text-align:right; font-size:15px; margin-right:10px;">
+                    {{ _("Approval Date(DD-MM-YYYY)") }}: 
+                    {{ frappe.utils.formatdate(doc.approval_date, "dd-mm-yyyy") if doc.approval_date else "N/A" }}
+                </p>
+            </div>
+    
+            <table>
+                <tr>
+                    <td><strong>{{ _("Connection No.") }}</strong></td>
+                    <td>{{ doc.application_number or "N/A" }}</td>
+                    <td><strong>{{ _("Connection Type") }}</strong></td>
+                    <td>{{ doc.connection_type or "N/A" }}</td>
+                </tr>
+                <tr>
+                    <td><strong>{{ _("Connection Size") }}</strong></td>
+                    <td>{{ doc.connection_size or "N/A" }}</td>
+                    <td><strong>{{ _("Usage Type") }}</strong></td>
+                    <td>{{ doc.water_usage_type or "N/A" }}</td>
+                </tr>
+                <tr>
+                    <td><strong>{{ _("Billing Type") }}</strong></td>
+                    <td>{{ doc.billing_type or "N/A" }}</td>
+                    <td><strong>{{ _("Billing Cycle") }}</strong></td>
+                    <td>{{ doc.billing_cycle or "N/A" }}</td>
+                </tr>
+                <tr>
+                    <td><strong>{{ _("Consumer Name") }}</strong></td>
+                    <td colspan="3">{{ obj.applicant_name_english or "N/A" }}</td>
+                </tr>
+                <tr>
+                    <td><strong>{{ _("Father/Husband Name") }}</strong></td>
+                    <td colspan="3">{{ obj.father_husband_name_english or "N/A" }}</td>
+                </tr>
+                <tr>
+                    <td><strong>{{ _("Mobile Number") }}</strong></td>
+                    <td colspan="3">{{ '******' + obj.mobile_number[-4:] if obj.mobile_number else "N/A" }}</td>
+                </tr>
+                <tr>
+                    <td><strong>{{ _("Address") }}</strong></td>
+                    <td colspan="3">
+                        {{ _("H.No.") }} {{ doc.house_no_english or "" }},
+                        {{ _("Colony-") }} {{ colony_name.colony or "" }},
+                        {{ _("Locality-") }} {{ doc.locality_english or "" }},
+                        {{ _("City-") }} {{ doc.city or "" }},
+                        {{ _("Pincode-") }} {{ doc.postal_code or "" }}
+                    </td>
+                </tr>
+                <tr>
+                    <td><strong>{{ _("Zone") }}</strong></td>
+                    <td>{{ doc.zone or "N/A" }}</td>
+                    <td><strong>{{ _("Ward") }}</strong></td>
+                    <td>{{ doc.ward or "N/A" }}</td>
+                </tr>
+                <tr>
+                    <td><strong>{{ _("Approved By") }}</strong></td>
+                    {% if doc.ulb == "0101" %}
+                        <td colspan="3">{{ _("Commissioner Gwalior Municipal Corporation") }}</td>
+                    {% else %}
+                       <td colspan="3">{{ frappe.get_fullname(doc.approved_by) }}</td>
+                    {% endif %}
+                
+                </tr>
+            </table>
+            <p style="text-align: right; font-size: 15px; margin-right: 150px; margin-top: 200px;">
+                {{ _("E-sign") }}
+            </p>
+           <br>
+            <p style="text-align:center; font-size: 16px;">
+                <b>{{ _('Note: this is a system generated receipt/certificate and does not need a signature...') }}</b>
+            </p>
+        </div>
+    </div>
+    </div>
+    

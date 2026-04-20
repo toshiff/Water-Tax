@@ -1,0 +1,47 @@
+{
+ "add_total_row": 0,
+ "columns": [],
+ "creation": "2025-01-20 19:10:26.803260",
+ "disabled": 0,
+ "docstatus": 0,
+ "doctype": "Report",
+ "filters": [
+  {
+   "fieldname": "ulb",
+   "fieldtype": "Link",
+   "label": "ULB",
+   "mandatory": 0,
+   "options": "ULB",
+   "wildcard_filter": 0
+  },
+  {
+   "fieldname": "creation",
+   "fieldtype": "Date",
+   "label": "Date",
+   "mandatory": 0,
+   "wildcard_filter": 0
+  }
+ ],
+ "idx": 0,
+ "is_standard": "Yes",
+ "json": "{\"filters\":[],\"fields\":[[\"name\",\"Water Tax Cash Desk\"],[\"water_connection\",\"Water Tax Cash Desk\"],[\"ulb\",\"Water Tax Cash Desk\"],[\"mode_of_collection\",\"Water Tax Cash Desk\"],[\"payment_status\",\"Water Tax Cash Desk\"],[\"pos\",\"Water Tax Cash Desk\"],[\"upi\",\"Water Tax Cash Desk\"],[\"cash\",\"Water Tax Cash Desk\"],[\"cheque\",\"Water Tax Cash Desk\"],[\"creation\",\"Water Tax Cash Desk\"],[\"total_payable\",\"Water Tax Cash Desk\"],[\"payment_received\",\"Water Tax Cash Desk\"],[\"partial_payment\",\"Water Tax Cash Desk\"],[\"remarks\",\"Water Tax Cash Desk\"],[\"colony_name\",\"Water Tax Cash Desk\"]],\"order_by\":\"`tabWater Tax Cash Desk`.`modified` desc\",\"page_length\":20,\"column_widths\":{\"name\":120,\"water_connection\":120,\"ulb\":120,\"mode_of_collection\":120,\"payment_status\":120,\"pos\":120,\"upi\":120,\"cash\":120,\"cheque\":120,\"creation\":120,\"total_payable\":120,\"payment_received\":120,\"partial_payment\":120,\"remarks\":120,\"colony_name\":120},\"group_by\":null}",
+ "letterhead": null,
+ "modified": "2025-01-20 20:08:08.808611",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Water Transaction Report",
+ "owner": "Administrator",
+ "prepared_report": 0,
+ "ref_doctype": "Water Tax Cash Desk",
+ "report_name": "Water Transaction Report",
+ "report_type": "Report Builder",
+ "roles": [
+  {
+   "role": "Water Administrator"
+  },
+  {
+   "role": "Water CMO"
+  }
+ ],
+ "timeout": 0
+}

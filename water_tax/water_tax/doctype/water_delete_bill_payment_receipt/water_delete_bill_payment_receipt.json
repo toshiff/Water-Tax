@@ -1,0 +1,296 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-08-18 16:32:09.400430",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "search_criteria_section",
+  "water_connection_id",
+  "column_break_rlaa",
+  "receipt_number",
+  "column_break_vwex",
+  "mobile_number",
+  "column_break_dlje",
+  "section_break_noqd",
+  "column_break_svrz",
+  "column_break_gfnb",
+  "column_break_pdvj",
+  "clear",
+  "column_break_wwgf",
+  "search",
+  "section_break_satc",
+  "section_break_jjnb",
+  "receipt_details_list",
+  "details_of_transaction_section",
+  "receipt_no",
+  "zone",
+  "transaction_time",
+  "paid_amount",
+  "remarks",
+  "column_break_ejtl",
+  "connection_id",
+  "ward",
+  "payment_mode",
+  "rebate",
+  "column_break_mmrb",
+  "receipt_date",
+  "colony",
+  "mobile_no",
+  "lok_adalat_discount",
+  "column_break_dtjj",
+  "owner_name",
+  "address",
+  "email",
+  "remark",
+  "attachment_section",
+  "property_tax_receipt",
+  "column_break_wpie",
+  "column_break_ugsg",
+  "column_break_bsbo"
+ ],
+ "fields": [
+  {
+   "fieldname": "search_criteria_section",
+   "fieldtype": "Section Break",
+   "label": "Search Criteria"
+  },
+  {
+   "fieldname": "water_connection_id",
+   "fieldtype": "Link",
+   "label": "Water Connection ID",
+   "options": "Water Connection"
+  },
+  {
+   "fieldname": "column_break_rlaa",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "receipt_number",
+   "fieldtype": "Data",
+   "label": "Receipt Number"
+  },
+  {
+   "fieldname": "column_break_vwex",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "mobile_number",
+   "fieldtype": "Data",
+   "label": "Mobile Number"
+  },
+  {
+   "fieldname": "column_break_dlje",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_noqd",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_svrz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_gfnb",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_pdvj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "clear",
+   "fieldtype": "Button",
+   "label": "Clear"
+  },
+  {
+   "fieldname": "column_break_wwgf",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "search",
+   "fieldtype": "Button",
+   "label": "Search"
+  },
+  {
+   "fieldname": "section_break_satc",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "section_break_jjnb",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "receipt_details_list",
+   "fieldtype": "Table",
+   "label": "Receipt Details List",
+   "options": "Water Delete Receipt Consumers"
+  },
+  {
+   "fieldname": "details_of_transaction_section",
+   "fieldtype": "Section Break",
+   "label": "Details Of Transaction"
+  },
+  {
+   "fieldname": "receipt_no",
+   "fieldtype": "Data",
+   "label": "Receipt No"
+  },
+  {
+   "fieldname": "column_break_ejtl",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "connection_id",
+   "fieldtype": "Link",
+   "label": "Connection ID",
+   "options": "Water Connection"
+  },
+  {
+   "fieldname": "column_break_mmrb",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "receipt_date",
+   "fieldtype": "Date",
+   "label": "Receipt Date"
+  },
+  {
+   "fieldname": "column_break_dtjj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "owner_name",
+   "fieldtype": "Data",
+   "label": "Owner Name"
+  },
+  {
+   "fieldname": "zone",
+   "fieldtype": "Link",
+   "label": "Zone",
+   "options": "Zone"
+  },
+  {
+   "fieldname": "ward",
+   "fieldtype": "Link",
+   "label": "Ward",
+   "options": "Ward"
+  },
+  {
+   "fieldname": "colony",
+   "fieldtype": "Link",
+   "label": "Colony",
+   "options": "Colony"
+  },
+  {
+   "fieldname": "transaction_time",
+   "fieldtype": "Time",
+   "label": "Transaction Time"
+  },
+  {
+   "fieldname": "address",
+   "fieldtype": "Data",
+   "label": "Address"
+  },
+  {
+   "fieldname": "paid_amount",
+   "fieldtype": "Currency",
+   "label": "Paid Amount"
+  },
+  {
+   "fieldname": "payment_mode",
+   "fieldtype": "Link",
+   "label": "Payment Mode",
+   "options": "Mode of Payment"
+  },
+  {
+   "fieldname": "mobile_no",
+   "fieldtype": "Data",
+   "label": "Mobile No"
+  },
+  {
+   "fieldname": "email",
+   "fieldtype": "Data",
+   "label": "Email"
+  },
+  {
+   "fieldname": "rebate",
+   "fieldtype": "Currency",
+   "label": "Rebate"
+  },
+  {
+   "fieldname": "lok_adalat_discount",
+   "fieldtype": "Currency",
+   "label": "Lok Adalat Discount"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  },
+  {
+   "fieldname": "remark",
+   "fieldtype": "Data",
+   "label": "Remark"
+  },
+  {
+   "fieldname": "attachment_section",
+   "fieldtype": "Section Break",
+   "label": "Attachment"
+  },
+  {
+   "fieldname": "property_tax_receipt",
+   "fieldtype": "Attach",
+   "label": "Property Tax Receipt"
+  },
+  {
+   "fieldname": "column_break_wpie",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_ugsg",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_bsbo",
+   "fieldtype": "Column Break"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-11-04 16:17:52.107626",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Water Delete Bill Payment Receipt",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Water CMO",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Water HOD",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Water Administrator",
+   "select": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

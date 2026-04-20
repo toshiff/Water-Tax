@@ -1,0 +1,167 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-07-30 12:50:56.966620",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "water_connection_id",
+  "old_water_id",
+  "name1",
+  "property_id",
+  "rental_id",
+  "samagra_id",
+  "address",
+  "ward",
+  "zone",
+  "colony",
+  "mobile_no",
+  "aadhar_number",
+  "meter_number",
+  "email_id",
+  "connection_type",
+  "connection_usage_type",
+  "connection_usage_sub_type",
+  "connection_size"
+ ],
+ "fields": [
+  {
+   "fieldname": "name1",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "address",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Address",
+   "read_only": 1
+  },
+  {
+   "fieldname": "ward",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Ward",
+   "options": "Ward",
+   "read_only": 1
+  },
+  {
+   "fieldname": "zone",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Zone",
+   "options": "Zone",
+   "read_only": 1
+  },
+  {
+   "fieldname": "colony",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Colony",
+   "options": "Colony",
+   "read_only": 1
+  },
+  {
+   "fieldname": "mobile_no",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Mobile No",
+   "read_only": 1
+  },
+  {
+   "fieldname": "connection_type",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Connection Type",
+   "options": "Water Connection Type",
+   "read_only": 1
+  },
+  {
+   "fieldname": "connection_usage_type",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Connection Usage Type",
+   "options": "Usage Type",
+   "read_only": 1
+  },
+  {
+   "fieldname": "connection_usage_sub_type",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Connection Usage Sub Type",
+   "options": "Water Usage Sub Type",
+   "read_only": 1
+  },
+  {
+   "fieldname": "connection_size",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Connection size",
+   "options": "Water Connection Size",
+   "read_only": 1
+  },
+  {
+   "fieldname": "water_connection_id",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Water Connection ID",
+   "options": "Water Connection",
+   "read_only": 1
+  },
+  {
+   "fieldname": "old_water_id",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Old Water ID",
+   "read_only": 1
+  },
+  {
+   "fieldname": "property_id",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Property ID",
+   "read_only": 1
+  },
+  {
+   "fieldname": "rental_id",
+   "fieldtype": "Link",
+   "label": "Rental ID",
+   "options": "Rental"
+  },
+  {
+   "fieldname": "samagra_id",
+   "fieldtype": "Data",
+   "label": "Samagra ID"
+  },
+  {
+   "fieldname": "aadhar_number",
+   "fieldtype": "Data",
+   "label": "Aadhaar Number"
+  },
+  {
+   "fieldname": "email_id",
+   "fieldtype": "Data",
+   "label": "Email ID"
+  },
+  {
+   "fieldname": "meter_number",
+   "fieldtype": "Data",
+   "label": "Meter Number"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2024-10-16 15:40:37.766829",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Water NOC Owner Details",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

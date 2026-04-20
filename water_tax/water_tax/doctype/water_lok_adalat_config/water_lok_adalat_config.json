@@ -1,0 +1,40 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-10-29 13:39:13.236108",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "table_afkp"
+ ],
+ "fields": [
+  {
+   "fieldname": "table_afkp",
+   "fieldtype": "Table",
+   "options": "Lok Adalat Config Details"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2024-10-29 13:40:10.624564",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Water Lok Adalat Config",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

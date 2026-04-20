@@ -1,0 +1,228 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "WDM-.######",
+ "creation": "2024-08-18 17:43:02.004483",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "consumer_details_tab",
+  "consumer_details_section",
+  "ulb_code",
+  "zone",
+  "column_break_pafv",
+  "water_connection_id",
+  "ward",
+  "column_break_rhfh",
+  "old_water_id",
+  "colony",
+  "column_break_dwee",
+  "consumer_name",
+  "address",
+  "section_break_ppaa",
+  "add_demand",
+  "column_break_rdkg",
+  "delete_demand",
+  "column_break_tiqq",
+  "column_break_vnhx",
+  "column_break_kiuc",
+  "demand_list_section",
+  "remark_column",
+  "table_qdxg",
+  "table_gqil",
+  "remark",
+  "choose_file",
+  "section_break_jkzl",
+  "demand_button"
+ ],
+ "fields": [
+  {
+   "fieldname": "consumer_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Consumer Details"
+  },
+  {
+   "fieldname": "consumer_details_section",
+   "fieldtype": "Section Break",
+   "label": "Consumer Details"
+  },
+  {
+   "fetch_from": "water_connection_id.ulb",
+   "fieldname": "ulb_code",
+   "fieldtype": "Link",
+   "label": "ULB Code",
+   "options": "ULB",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "water_connection_id.zone",
+   "fieldname": "zone",
+   "fieldtype": "Data",
+   "label": "Zone",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_pafv",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "water_connection_id",
+   "fieldtype": "Link",
+   "label": "Water Connection ID",
+   "options": "Water",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "water_connection_id.ward",
+   "fieldname": "ward",
+   "fieldtype": "Data",
+   "label": "Ward",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_rhfh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "water_connection_id.colony",
+   "fieldname": "colony",
+   "fieldtype": "Link",
+   "label": "Colony",
+   "options": "Colony"
+  },
+  {
+   "fieldname": "column_break_dwee",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "consumer_name",
+   "fieldtype": "Data",
+   "label": "Consumer Name"
+  },
+  {
+   "fieldname": "address",
+   "fieldtype": "Data",
+   "label": "Address"
+  },
+  {
+   "fieldname": "section_break_ppaa",
+   "fieldtype": "Section Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "add_demand",
+   "fieldtype": "Check",
+   "label": "Add Demand"
+  },
+  {
+   "fieldname": "column_break_rdkg",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "delete_demand",
+   "fieldtype": "Check",
+   "label": "Delete Demand"
+  },
+  {
+   "fieldname": "column_break_tiqq",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_vnhx",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_kiuc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "eval:doc.add_demand || doc.delete_demand",
+   "fieldname": "demand_list_section",
+   "fieldtype": "Section Break",
+   "label": "Demand List"
+  },
+  {
+   "allow_in_quick_entry": 1,
+   "depends_on": "eval:doc.add_demand",
+   "fieldname": "table_qdxg",
+   "fieldtype": "Table",
+   "mandatory_depends_on": "eval:doc.add_demand",
+   "options": "Demand List"
+  },
+  {
+   "allow_in_quick_entry": 1,
+   "depends_on": "eval:doc.delete_demand",
+   "description": "<b>Note: The records in the table will be deleted.</b>",
+   "fieldname": "table_gqil",
+   "fieldtype": "Table",
+   "mandatory_depends_on": "eval:doc.delete_demand",
+   "options": "Delete Demand List"
+  },
+  {
+   "fieldname": "remark_column",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "remark",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Remark",
+   "reqd": 1
+  },
+  {
+   "fieldname": "choose_file",
+   "fieldtype": "Attach",
+   "label": "Choose File",
+   "reqd": 1
+  },
+  {
+   "fieldname": "old_water_id",
+   "fieldtype": "Data",
+   "label": "Old Water ID"
+  },
+  {
+   "fieldname": "section_break_jkzl",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "demand_button",
+   "fieldtype": "HTML",
+   "label": "Demand Button"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-02-05 16:02:43.459903",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Water Demand Modification",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "read": 1,
+   "role": "Water CMO",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "read": 1,
+   "role": "Water HOD",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "read": 1,
+   "role": "Water Administrator",
+   "select": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

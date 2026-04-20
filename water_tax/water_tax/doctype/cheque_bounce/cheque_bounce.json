@@ -1,0 +1,47 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-11-22 11:24:10.173056",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "fiscal_year",
+  "percentage_of_total_amount",
+  "minimum_amount"
+ ],
+ "fields": [
+  {
+   "description": "This will process only when the percentage value surpasses the amount defined in Minimum Amount field. If minimum amount is not defined than it will be taken for calculation.",
+   "fieldname": "percentage_of_total_amount",
+   "fieldtype": "Percent",
+   "in_list_view": 1,
+   "label": "Percentage of Total Amount"
+  },
+  {
+   "fieldname": "minimum_amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Minimum Amount"
+  },
+  {
+   "fieldname": "fiscal_year",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Fiscal Year",
+   "options": "Fiscal Year"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2024-11-22 14:53:09.832973",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Cheque Bounce",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,222 @@
+<html>
+<head>
+    <style>      
+        @media print {
+            body {
+                font-family: Arial, sans-serif;
+                margin: 0;
+                padding: 20px;
+                font-size: 10px; /* Smaller font size */
+            }
+            #header {
+                background: #D8BFD8;
+                padding: 10px;
+                text-align: center;
+                margin-bottom: 20px;
+                font-size: 18px; /* Reduced header size */
+                border-radius: 5px;
+            }
+            .table {
+                width: 100%;
+                border-collapse: collapse;
+                margin-bottom: 20px;
+                table-layout: fixed; /* Ensures consistent column width */
+            }
+            .table th, .table td {
+                border: 1px solid #000;
+                text-align: center;
+                padding: 4px; /* Reduced padding */
+                font-size: 10px; /* Smaller font size */
+                word-wrap: break-word; /* Break long words */
+                white-space: normal; /* Allow wrapping */
+            }
+            .table th {
+                background-color: #f2f2f2;
+                font-weight: bold;
+            }
+            .highlight {
+                background-color: #FFB400;
+            }
+            .clearfix::after {
+                content: "";
+                display: table;
+                clear: both;
+            }
+        }
+
+            .highlight {
+                background-color:  #f9f7fa ;
+            }
+            .clearfix::after {
+                content: "";
+                display: table;
+                clear: both;
+            }.heading {
+            font-weight: bold;
+            margin: 10px 0;
+        }
+
+        .summary-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 10px 0;
+            font-size: 0.9rem;
+        }
+
+        .summary-table th, 
+        .summary-table td {
+            border: 1px solid #ddd;
+            padding: 5px 8px;
+            text-align: right;
+        }
+
+        .summary-table th {
+            background-color: #e8d7f3;
+            text-align: left;
+            font-weight: bold;
+        }
+
+        .summary-table td:first-child {
+            text-align: left;
+        }
+
+        .bold {
+            font-weight: bold;
+        }
+
+        .section-title {
+            font-weight: bold;
+            margin-top: 15px;
+        }
+
+        .total-highlight {
+            background-color: #fca311;
+            font-weight: bold;
+            padding: 5px;
+            color: black;
+        }
+        .total-row {
+            display: flex;
+            font-size: 1.0rem;
+            justify-content: space-between;
+            padding-top: 10px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <p style="text-align: right;"><b>{{_('Print Date')}}</b> {{ current_date }} </p>
+   
+    <p id="header">{{ ulb }}<br><br>{{ type }} {{_('Water Charges Collection Report')}}</p>
+    <div class="clearfix" style="margin-bottom:20px;">
+            <p><b>{{_('Cashier Name')}}</b> {{ frappe.get_fullname(user_id) }}</p>
+            <p><b>{{_('Cashier id')}}</b> {{ user }}</p>
+            <p><b>{{_('Collection Date')}}</b> {{ from_date }} {{_('to')}} {{ to_date }}</p>
+            <p class="heading"> Total Collection: <span class="total-highlight">{{"%.2f" | format(total_sum)}}</span></p>
+
+    </div>
+    <table class="table">
+        <thead>
+            <tr>
+                <th>{{_('S.No')}}</th>
+                <th>{{_('Transaction ID')}}</th>
+                <th>{{_('Connection/Application ID')}}</th>
+                <th>{{_('Old Water ID')}}</th>
+                <th>{{_('Collection Date')}}</th>
+                <th>{{_('Billing Type')}}</th>
+                <th>{{_('Connection Size')}}</th>
+                <th>{{_('Consumer Name')}}</th>
+                <th>{{_('Mobile Number')}}</th>
+                <th>{{_('Amount')}}</th>
+                <th>{{_('Ward')}}</th>
+                <th>{{_('Zone')}}</th>
+                <th>{{_('Address')}}</th>
+                {% if type == 'Cheque' %}
+                <th>{{_('Cheque  Number')}}</th>
+                <th>{{_('Account Holder Name')}}</th>
+                <th>{{_('Bank Name')}}</th>
+                <th>{{_('Cheque Issue Date')}}</th>
+                <th>{{_('Cheque Status')}}</th>
+                {% endif %}
+                <th>{{_('Remarks')}}</th>
+
+            </tr>
+        </thead>
+        <tbody>
+            {% for transaction in transactions %}
+            <tr>
+                <td>{{ loop.index }}</td>
+                <td>{{ (transaction.name) or '' }}</td>
+                <td>{{ (transaction.water_connection) or '' }}</td>
+                <td>{{ (transaction.old_water_id) or '' }}</td>
+                <td>{{ (transaction.creation) or '' }}</td>
+                <td>{{ (transaction.billing_type) or '' }}</td>
+                <td>{{ (transaction.connection_size) or '' }}</td>
+                <td>{{ (transaction.consumer_name) or '' }}</td>
+                <td>{{ (transaction.mobile_number) or '' }}</td>
+                <td>{{ "%.2f"|format(transaction.tax_amount) or 0}}</td>
+                <td>{{ (transaction.ward) or '' }}</td>
+                <td>{{ (transaction.zone) or '' }}</td>
+                <td>{{ (transaction.address) or '' }}</td>
+                {% if type == 'Cheque' %}
+                <td>{{ (transaction.cheque_number) or '' }}</td>
+                <td>{{ (transaction.account_holder_name) or '' }}</td>
+                <td>{{ (transaction.bank_name) or '' }}</td>
+                <td>{{ frappe.utils.formatdate(transaction.cheque_issue_date, "dd/mm/yyyy") if transaction.cheque_issue_date else '-' }}</td>
+                <td>{{ (transaction.cheque_status) or '' }}</td>
+                {% endif %}
+                <td>{{ (transaction.remarks) or '' }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+       
+    </table>
+        <h3 class="section-title">{{_('Total Summary:')}}</h3>
+        <table class="summary-table">
+            <tr>
+                <td>{{_("Current Month Collection")}}</td><td>{{"%.2f" | format(totalcurrentSum)}}</td>
+            </tr>
+            <tr>
+                <td>{{_("Arrear Collection")}}</td><td>{{"%.2f" | format(totalarrearSum)}}</td> 
+            </tr>
+            <tr>
+                <td>{{_("Penalty Collection")}}</td><td>{{"%.2f" | format(totalPenaltySum+totalArrearPenaltySum)}}</td>
+            </tr>
+            <tr>
+                <td>{{_("Advance Collection")}}</td><td>{{"%.2f" | format(totalAdvanceSum)}}</td>
+            </tr>
+            <tr>
+                <td>{{_("New Connection Collection")}}</td><td>{{"%.2f" | format(totalNewcSum)}}</td>
+            </tr>
+            <tr>
+                <td>{{_("Reconnection Collection")}}</td><td>{{"%.2f" | format(totalRecSum)}}</td>
+            </tr>
+            <tr>
+                <td>{{_("Disconnection Collection")}}</td><td>{{"%.2f" | format(disTransactionSum)}}</td>
+            </tr>
+            <tr>
+                <td>{{_("Security Deposit Collection")}}</td><td>0.00</td>
+            </tr>
+            {% if totalRebateSum>0 %}
+            <tr>
+                <td>{{_("Rebate Discount")}}</td><td>-{{"%.2f" | format(totalRebateSum)}}</td>
+            </tr>
+            {% endif %}
+            {% if total_current_year_tax_sum>0 %}
+            <tr>
+                <td>{{_("Current Year Advance Amount")}}</td><td>-{{"%.2f" | format(total_current_year_tax_sum)}}</td>
+            </tr>
+            {% endif %}
+
+
+            {% if totaLokadalatSum>0 %}
+            <tr>    
+                <td>{{_("Lok Adalat Discount")}}</td><td>-{{"%.2f" | format(totaLokadalatSum)}}</td>
+            </tr>
+            {% endif %}
+            <tr style="background-color: #fca311;">
+                <td>{{_("Total Collection")}}</td><td>{{"%.2f" | format(total_sum)}}</td>
+            </tr>
+        </table>
+</body>
+</html>

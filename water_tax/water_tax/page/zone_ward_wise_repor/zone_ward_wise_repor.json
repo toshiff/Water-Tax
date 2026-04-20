@@ -1,0 +1,32 @@
+{
+ "content": null,
+ "creation": "2024-10-30 18:10:19.526974",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 6,
+ "modified": "2025-02-25 17:09:14.736648",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "zone_ward_wise_repor",
+ "owner": "Administrator",
+ "page_name": "zone_ward_wise_repor",
+ "roles": [
+  {
+   "role": "Water Accountant"
+  },
+  {
+   "role": "Water Administrator"
+  },
+  {
+   "role": "Water CMO"
+  },
+  {
+   "role": "Water HOD"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Zone Ward wise Report"
+}

@@ -1,0 +1,318 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-08-18 18:12:59.271246",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "day_closure_section",
+  "date_from",
+  "column_break_wrhk",
+  "user",
+  "column_break_dvoc",
+  "search",
+  "column_break_hsar",
+  "total_collection_section",
+  "cash_total",
+  "column_break_btju",
+  "cheque_total",
+  "column_break_ggen",
+  "pos_collection",
+  "column_break_ytoe",
+  "upi",
+  "cash_transactions_section",
+  "cash_transactions",
+  "section_break_lkut",
+  "cash_total_txn",
+  "column_break_cmny",
+  "bank_reference_number",
+  "column_break_mrvi",
+  "column_break_lnos",
+  "confirm_cash",
+  "cheque_transactions_section",
+  "cheque_transactions",
+  "section_break_htla",
+  "cheque_total_txn",
+  "column_break_ahdn",
+  "reference_number",
+  "column_break_xfyy",
+  "column_break_pgfe",
+  "confirm_cheque",
+  "pos_transactions_section",
+  "pos_transactions",
+  "section_break_seip",
+  "pos_total",
+  "column_break_amjw",
+  "column_break_bzyf",
+  "column_break_txmo",
+  "confirm_pos",
+  "upi_transactions_section",
+  "table_fvun",
+  "section_break_eggj",
+  "upi_total",
+  "column_break_cgvf",
+  "column_break_dujb",
+  "column_break_jffe",
+  "confirm_upi"
+ ],
+ "fields": [
+  {
+   "fieldname": "day_closure_section",
+   "fieldtype": "Section Break",
+   "label": "Day Closure"
+  },
+  {
+   "fieldname": "date_from",
+   "fieldtype": "Date",
+   "label": "Date From"
+  },
+  {
+   "fieldname": "column_break_wrhk",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "user",
+   "fieldtype": "Link",
+   "label": "User ID",
+   "options": "User"
+  },
+  {
+   "fieldname": "column_break_dvoc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_hsar",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "search",
+   "fieldtype": "Button",
+   "label": "Search"
+  },
+  {
+   "fieldname": "total_collection_section",
+   "fieldtype": "Section Break",
+   "label": "Total Collection"
+  },
+  {
+   "fieldname": "cash_total",
+   "fieldtype": "Currency",
+   "label": "Cash Total"
+  },
+  {
+   "fieldname": "column_break_btju",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "cheque_total",
+   "fieldtype": "Currency",
+   "label": "Cheque Total"
+  },
+  {
+   "fieldname": "column_break_ggen",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "pos_collection",
+   "fieldtype": "Currency",
+   "label": "POS Collection"
+  },
+  {
+   "fieldname": "column_break_ytoe",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "upi",
+   "fieldtype": "Currency",
+   "label": "UPI"
+  },
+  {
+   "fieldname": "cash_transactions_section",
+   "fieldtype": "Section Break",
+   "label": "Cash Transactions"
+  },
+  {
+   "fieldname": "cash_transactions",
+   "fieldtype": "Table",
+   "label": "Cash Transactions",
+   "options": "Day Closure Transactions"
+  },
+  {
+   "fieldname": "section_break_lkut",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "cash_total_txn",
+   "fieldtype": "Currency",
+   "label": "Cash Total"
+  },
+  {
+   "fieldname": "column_break_cmny",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "bank_reference_number",
+   "fieldtype": "Data",
+   "label": "Bank Reference Number"
+  },
+  {
+   "fieldname": "column_break_mrvi",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_lnos",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "cheque_transactions",
+   "fieldtype": "Table",
+   "options": "Day Closure Transactions"
+  },
+  {
+   "fieldname": "cheque_transactions_section",
+   "fieldtype": "Section Break",
+   "label": "Cheque Transactions"
+  },
+  {
+   "fieldname": "section_break_htla",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "cheque_total_txn",
+   "fieldtype": "Currency",
+   "label": "Cheque Total"
+  },
+  {
+   "fieldname": "column_break_ahdn",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "reference_number",
+   "fieldtype": "Data",
+   "label": "Reference Number"
+  },
+  {
+   "fieldname": "column_break_xfyy",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_pgfe",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "pos_transactions_section",
+   "fieldtype": "Section Break",
+   "label": "POS Transactions"
+  },
+  {
+   "fieldname": "pos_transactions",
+   "fieldtype": "Table",
+   "options": "Day Closure Transactions"
+  },
+  {
+   "fieldname": "section_break_seip",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "pos_total",
+   "fieldtype": "Currency",
+   "label": "POS Total"
+  },
+  {
+   "fieldname": "column_break_amjw",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_bzyf",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_txmo",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "upi_transactions_section",
+   "fieldtype": "Section Break",
+   "label": "UPI Transactions"
+  },
+  {
+   "fieldname": "table_fvun",
+   "fieldtype": "Table",
+   "options": "Day Closure Transactions"
+  },
+  {
+   "fieldname": "upi_total",
+   "fieldtype": "Currency",
+   "label": "UPI Total"
+  },
+  {
+   "fieldname": "confirm_cash",
+   "fieldtype": "Button",
+   "label": "Confirm"
+  },
+  {
+   "fieldname": "confirm_cheque",
+   "fieldtype": "Button",
+   "label": "Confirm"
+  },
+  {
+   "fieldname": "confirm_pos",
+   "fieldtype": "Button",
+   "label": "Confirm"
+  },
+  {
+   "fieldname": "section_break_eggj",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_cgvf",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_dujb",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_jffe",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "confirm_upi",
+   "fieldtype": "Button",
+   "label": "Confirm"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-10-30 17:34:41.385375",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Water Day Closure",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "read": 1,
+   "role": "Water Accountant",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "read": 1,
+   "role": "Water CMO",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "read": 1,
+   "role": "Water Administrator",
+   "select": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

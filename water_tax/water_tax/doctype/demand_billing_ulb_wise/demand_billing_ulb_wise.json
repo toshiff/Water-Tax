@@ -1,0 +1,114 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "WDB-.YY.-.######.",
+ "creation": "2024-11-29 16:18:34.720020",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "billing_details_section",
+  "ulb",
+  "month",
+  "column_break_wjnf",
+  "posting_date",
+  "year",
+  "billing_status_section",
+  "total_consumer",
+  "column_break_yebe",
+  "column_break_pffy"
+ ],
+ "fields": [
+  {
+   "fieldname": "ulb",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "ULB",
+   "options": "ULB",
+   "reqd": 1
+  },
+  {
+   "fieldname": "posting_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Posting Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "billing_details_section",
+   "fieldtype": "Section Break",
+   "label": "Billing Details"
+  },
+  {
+   "fieldname": "column_break_wjnf",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "billing_status_section",
+   "fieldtype": "Section Break",
+   "label": "Billing Status",
+   "read_only": 1
+  },
+  {
+   "fieldname": "total_consumer",
+   "fieldtype": "Data",
+   "label": "Total Consumer",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_yebe",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_pffy",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "month",
+   "fieldtype": "Select",
+   "label": "Month",
+   "options": "1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12",
+   "reqd": 1
+  },
+  {
+   "fieldname": "year",
+   "fieldtype": "Link",
+   "label": "Year",
+   "options": "Fiscal Year",
+   "reqd": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [
+  {
+   "link_doctype": "Water Demand Log",
+   "link_fieldname": "reference_name"
+  },
+  {
+   "link_doctype": "Water Tax Error Log",
+   "link_fieldname": "reference_name"
+  }
+ ],
+ "modified": "2025-01-13 13:11:40.491826",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Demand Billing ULB Wise",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

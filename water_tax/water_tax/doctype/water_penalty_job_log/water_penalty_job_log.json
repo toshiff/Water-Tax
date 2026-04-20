@@ -1,0 +1,88 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-05-06 11:53:12.304692",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "ulb",
+  "demand_billing_document",
+  "status",
+  "column_break_wpqx",
+  "job_name",
+  "penalty_done",
+  "penalty_pending"
+ ],
+ "fields": [
+  {
+   "fieldname": "ulb",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "ULB",
+   "options": "ULB",
+   "read_only": 1
+  },
+  {
+   "fieldname": "demand_billing_document",
+   "fieldtype": "Link",
+   "label": "Demand Billing Document",
+   "options": "Demand Penalty ULB Wise"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Status",
+   "options": "Pending\nCompleted",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_wpqx",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "job_name",
+   "fieldtype": "Read Only",
+   "in_list_view": 1,
+   "label": "Job Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "penalty_done",
+   "fieldtype": "Read Only",
+   "in_list_view": 1,
+   "label": "Penalty Done"
+  },
+  {
+   "fieldname": "penalty_pending",
+   "fieldtype": "Read Only",
+   "label": "Penalty Pending"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-05-06 12:21:05.797932",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Water Penalty Job Log",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

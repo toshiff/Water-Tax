@@ -1,0 +1,41 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-11-25 12:37:32.650349",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "mapping_details"
+ ],
+ "fields": [
+  {
+   "fieldname": "mapping_details",
+   "fieldtype": "Table",
+   "label": "Mapping Details",
+   "options": "Property and Water Usage Type Mapping"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2024-11-25 12:37:59.494958",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Property Type and Water Usage Type Mapping",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,23 @@
+{
+ "content": null,
+ "creation": "2024-11-12 13:47:21.335279",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2025-02-12 13:05:48.086203",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "bill-reverse",
+ "owner": "Administrator",
+ "page_name": "bill-reverse",
+ "roles": [
+  {
+   "role": "Water CMO"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Bill Reverse"
+}

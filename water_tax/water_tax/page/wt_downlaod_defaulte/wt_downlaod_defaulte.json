@@ -1,0 +1,29 @@
+{
+ "content": null,
+ "creation": "2025-04-04 13:42:15.803004",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2025-05-05 17:00:46.374102",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "wt_downlaod_defaulte",
+ "owner": "Administrator",
+ "page_name": "wt_downlaod_defaulte",
+ "roles": [
+  {
+   "role": "Water Administrator"
+  },
+  {
+   "role": "Water CMO"
+  },
+  {
+   "role": "Water HOD"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 1,
+ "title": "Downlaod Defaulter List"
+}

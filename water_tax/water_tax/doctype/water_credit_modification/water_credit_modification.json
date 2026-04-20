@@ -1,0 +1,234 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:{ulb_code}-{water_id}-{#####}",
+ "creation": "2024-08-18 19:13:26.905818",
+ "default_view": "List",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "consumer_details_tab",
+  "consumer_details_section",
+  "ulb_code",
+  "ward",
+  "column_break_pafv",
+  "water_id",
+  "zone",
+  "column_break_rhfh",
+  "consumer_name",
+  "colony",
+  "column_break_dwee",
+  "old_id",
+  "address",
+  "section_break_ppaa",
+  "add_credit",
+  "column_break_rdkg",
+  "delete_credit",
+  "column_break_tiqq",
+  "column_break_vnhx",
+  "column_break_kiuc",
+  "demand_list_section1",
+  "table_eovo",
+  "demand_list_section",
+  "remark_column",
+  "table_gqil",
+  "section_break_cyrc",
+  "column_break_koba",
+  "remark",
+  "choose_file",
+  "section_break_szhh",
+  "credit_button"
+ ],
+ "fields": [
+  {
+   "fieldname": "consumer_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Consumer Details"
+  },
+  {
+   "fieldname": "consumer_details_section",
+   "fieldtype": "Section Break",
+   "label": "Consumer Details"
+  },
+  {
+   "fieldname": "ulb_code",
+   "fieldtype": "Data",
+   "label": "ULB Code",
+   "reqd": 1
+  },
+  {
+   "fieldname": "zone",
+   "fieldtype": "Data",
+   "label": "Zone"
+  },
+  {
+   "fieldname": "column_break_pafv",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "ward",
+   "fieldtype": "Data",
+   "label": "Ward"
+  },
+  {
+   "fieldname": "column_break_rhfh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "water_id",
+   "fieldtype": "Data",
+   "label": "Water Connection ID",
+   "reqd": 1
+  },
+  {
+   "fieldname": "colony",
+   "fieldtype": "Data",
+   "label": "Colony"
+  },
+  {
+   "fieldname": "column_break_dwee",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "consumer_name",
+   "fieldtype": "Data",
+   "label": "Consumer Name"
+  },
+  {
+   "fieldname": "address",
+   "fieldtype": "Data",
+   "label": "Address"
+  },
+  {
+   "fieldname": "section_break_ppaa",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_rdkg",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_tiqq",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_vnhx",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_kiuc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "eval:doc.delete_credit && doc.ulb_code",
+   "fieldname": "demand_list_section",
+   "fieldtype": "Section Break",
+   "label": "Credit List"
+  },
+  {
+   "fieldname": "remark_column",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "delete_credit",
+   "description": "<h3>Note: The records in the table will be deleted.</h3>",
+   "fieldname": "table_gqil",
+   "fieldtype": "Table",
+   "options": "Delete Credit List"
+  },
+  {
+   "depends_on": "eval: (doc.add_credit || doc.delete_credit) && doc.ulb_code",
+   "fieldname": "remark",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Remark",
+   "reqd": 1
+  },
+  {
+   "depends_on": "eval: (doc.add_credit || doc.delete_credit) && doc.ulb_code",
+   "fieldname": "choose_file",
+   "fieldtype": "Attach",
+   "label": "Choose File",
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "add_credit",
+   "fieldtype": "Check",
+   "label": "Add Credit"
+  },
+  {
+   "default": "0",
+   "fieldname": "delete_credit",
+   "fieldtype": "Check",
+   "label": "Delete Credit"
+  },
+  {
+   "depends_on": "eval:doc.add_credit && doc.ulb_code",
+   "fieldname": "demand_list_section1",
+   "fieldtype": "Section Break",
+   "label": "Credit List"
+  },
+  {
+   "fieldname": "section_break_cyrc",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "old_id",
+   "fieldtype": "Data",
+   "label": "Old Water ID"
+  },
+  {
+   "fieldname": "table_eovo",
+   "fieldtype": "Table",
+   "options": "Water Credit Modification Add Details"
+  },
+  {
+   "fieldname": "column_break_koba",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_szhh",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "credit_button",
+   "fieldtype": "HTML",
+   "label": "Credit Button"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-08-13 12:35:20.448608",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Water Credit Modification",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "read": 1,
+   "role": "Water HOD",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "read": 1,
+   "role": "Water CMO",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "read": 1,
+   "role": "Water Administrator",
+   "select": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

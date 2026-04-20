@@ -1,0 +1,105 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "DWR-.YY.-.######.",
+ "creation": "2025-01-14 18:45:40.864341",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "filters_section",
+  "ulb",
+  "assessment_year",
+  "status",
+  "demand_report",
+  "column_break_fyuu",
+  "months",
+  "data_section",
+  "report_data"
+ ],
+ "fields": [
+  {
+   "fieldname": "filters_section",
+   "fieldtype": "Section Break",
+   "label": "Filters"
+  },
+  {
+   "fieldname": "ulb",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "ULB",
+   "options": "ULB",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "assessment_year",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Assessment Year",
+   "options": "Fiscal Year",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_fyuu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "months",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Months",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "demand_report",
+   "fieldtype": "Attach",
+   "label": "Demand Report"
+  },
+  {
+   "fieldname": "data_section",
+   "fieldtype": "Section Break",
+   "label": "Data"
+  },
+  {
+   "fieldname": "report_data",
+   "fieldtype": "JSON",
+   "label": "Report Data",
+   "read_only": 1
+  },
+  {
+   "default": "Not Generated",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Not Generated\nCompleted\nFailed",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-01-14 19:43:02.106691",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Download Water Report",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

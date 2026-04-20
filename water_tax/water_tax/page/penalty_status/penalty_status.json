@@ -1,0 +1,23 @@
+{
+ "content": null,
+ "creation": "2024-11-12 13:18:01.877574",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2024-11-12 13:31:48.161408",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "penalty-status",
+ "owner": "Administrator",
+ "page_name": "penalty-status",
+ "roles": [
+  {
+   "role": "Water CMO"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Penalty Status"
+}

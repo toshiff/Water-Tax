@@ -1,0 +1,131 @@
+<html>
+<head>
+    <style>
+        @media print {
+            body {
+                font-family: Arial, sans-serif;
+                margin: 0;
+                padding: 20px;
+                font-size: 10px; /* Smaller font size */
+            }
+            #header {
+                background: #D8BFD8;
+                padding: 10px;
+                text-align: center;
+                margin-bottom: 20px;
+                font-size: 18px; /* Reduced header size */
+                border-radius: 5px;
+            }
+            .table {
+                width: 100%;
+                border-collapse: collapse;
+                margin-bottom: 20px;
+                table-layout: fixed; /* Ensures consistent column width */
+            }
+            .table th, .table td {
+                border: 1px solid #000;
+                text-align: center;
+                padding: 4px; /* Reduced padding */
+                font-size: 10px; /* Smaller font size */
+                word-wrap: break-word; /* Break long words */
+                white-space: normal; /* Allow wrapping */
+            }
+            .table th {
+                background-color: #f2f2f2;
+                font-weight: bold;
+            }
+            .highlight {
+                background-color: #FFB400;
+            }
+            .clearfix::after {
+                content: "";
+                display: table;
+                clear: both;
+            }
+        }
+    </style>
+</head>
+<body>
+    <p id="header">{{ _('Water Charges New Connection Report') }}</p>
+    {% if title == "connection_summary" %}
+    <table class="table">
+        <thead>
+            <tr>
+                <th>{{ _('S.No') }}</th>
+                <th>{{ _('Application Status') }}</th>
+                <th>{{ _('Total Connection') }}</th>
+                <th>{{ _('Applied By ULB') }}</th>
+                <th>{{ _('Applied By Citizen') }}</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for transaction in transactions %}
+            <tr>
+                <td>{{ loop.index }}</td>
+                <td>{{ transaction.workflow_state or '' }}</td>
+                <td>{{ transaction.total_count or '' }}</td>
+                <td>{{ transaction.ulb_count or 0 }}</td>
+                <td>{{ transaction.citizen_count or 0 }}</td>
+
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>  
+    {% elif title == "status_transactions" %}
+    <table class="table">
+        <thead>
+            <tr>
+                <th>{{ _('S.No') }}</th>
+                <th>{{ _('ULB') }}</th>
+                <th>{{ _('ULB Name') }}</th>
+                <th>{{ _('Application No.') }}</th>
+                <th>{{ _('Status') }}</th>
+                <th>{{ _('Applied By') }}</th>
+                <th>{{ _('Applied On') }}</th>
+                <th>{{ _('Water ID') }}</th>
+                <th>{{ _('Consumer Name') }}</th>
+                <th>{{ _('Address') }}</th>
+                <th>{{ _('Zone') }}</th>
+                <th>{{ _('Ward') }}</th>
+                <th>{{ _('Colony') }}</th>
+                <th>{{ _('Mobile No.') }}</th>
+                <th>{{ _('Connection Type') }}</th>
+                <th>{{ _('Connection Usage Type') }}</th>
+                <th>{{ _('Connection Usage Sub Type') }}</th>
+                <th>{{ _('Billing Type') }}</th>
+                <th>{{ _('Connection Size') }}</th>
+                <th>{{ _('Approved On') }}</th>
+                <th>{{ _('Approved By') }}</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for transaction in transactions %}
+            <tr>
+                <td>{{ loop.index }}</td>
+                <td>{{ transaction.ulb or '' }}</td>
+                <td>{{ transaction.ulb_name or '' }}</td>
+                <td>{{ transaction.name or '' }}</td>
+                <td>{{ transaction.workflow_state or '' }}</td>
+                <td>{{ transaction.applied_by or '' }}</td>
+                <td>{{ transaction.creation or '' }}</td>
+                <td>{{ transaction.application_number or '' }}</td>
+                <td>{{ transaction.applicant_name_english or '' }}</td>
+                <td>{{ transaction.address or '' }}</td>
+                <td>{{ transaction.zone or '' }}</td>
+                <td>{{ transaction.ward or '' }}</td>
+                <td>{{ transaction.colony or '' }}</td>
+                <td>{{ transaction.mobile_number or '' }}</td>
+                <td>{{ transaction.connection_type or '' }}</td>
+                <td>{{ transaction.water_usage_type or '' }}</td>
+                <td>{{ transaction.water_usage_sub_type or '' }}</td>
+                <td>{{ transaction.billing_type or '' }}</td>
+                <td>{{ transaction.connection_size or '' }}</td>
+                <td>{{ transaction.approval_date or '' }}</td>
+                <td>{{ transaction.approved_by or '' }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>  
+    {% endif %}
+</body>
+</html>

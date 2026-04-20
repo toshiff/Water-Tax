@@ -1,0 +1,23 @@
+{
+ "content": null,
+ "creation": "2024-11-12 10:11:57.731832",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2024-11-12 13:31:35.091572",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "billing-status",
+ "owner": "Administrator",
+ "page_name": "billing-status",
+ "roles": [
+  {
+   "role": "Water CMO"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Billing Status"
+}

@@ -1,0 +1,28 @@
+{
+ "content": null,
+ "creation": "2025-01-30 15:33:30.543015",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2025-01-30 15:33:30.543015",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "change-in-meter-read",
+ "owner": "Administrator",
+ "page_name": "change-in-meter-read",
+ "roles": [
+  {
+   "role": "Water HOD"
+  },
+  {
+   "role": "Water CMO"
+  },
+  {
+   "role": "Water Administrator"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0
+}

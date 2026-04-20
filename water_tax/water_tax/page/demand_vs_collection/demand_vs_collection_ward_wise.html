@@ -1,0 +1,157 @@
+<style>
+    * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        font-family: Arial, sans-serif;
+    }
+
+    body {
+        padding: 20px;
+        background-color: #f5f5f5;
+    }
+
+    .total-collection {
+        margin-bottom: 30px;
+    }
+
+    .collection-header {
+        margin-bottom: 15px;
+        font-size: 18px;
+        background-color: #f2f2f2;
+
+    }
+
+    .collection-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 15px;
+        margin-bottom: 30px;
+    }
+
+    .collection-input {
+        padding: 8px 12px;
+        border: 1px solid #ddd;
+        border-radius: 4px;
+        width: 100%;
+        font-size: 14px;
+    }
+
+    .cash-total-section {
+        margin-top: 20px;
+    }
+
+    .button-container {
+        display: flex;
+        justify-content: flex-end;
+        gap: 10px;
+        margin-bottom: 15px;
+    }
+
+    .download-btn {
+        padding: 6px 12px;
+        border-radius: 4px;
+        border: 1px solid #ddd;
+        background-color: #fff;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        gap: 5px;
+    }
+
+    .download-btn img {
+        width: 16px;
+        height: 16px;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        background-color: white;
+        box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+
+    th {
+        background-color: #f8f9fa;
+        padding: 12px;
+        text-align: left;
+        font-weight: bold;
+        border-bottom: 2px solid #dee2e6;
+    }
+
+    td {
+        padding: 12px;
+        border-bottom: 1px solid #dee2e6;
+        color: #666;
+    }
+
+    .view-btn {
+        color: #0066cc;
+        cursor: pointer;
+    }
+
+    .search-icon {
+        color: #0066cc;
+        text-align: center;
+    }.styled-table {
+    width: 70%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.styled-table th, .styled-table td {
+    padding: 12px;
+    border-bottom: 1px solid #e2e2e2;
+    color: #333;
+    text-align: center;
+}
+
+.styled-table th {
+    background-color: #f0f8ff;
+    font-weight: bold;
+}
+
+.styled-table tbody tr:hover {
+    background-color: #f9f9f9;
+}
+
+.styled-table tbody tr:last-child td {
+    border-bottom: none;
+}
+    </style>
+    <div class="total-collection">
+        <h2 class="collection-header">Demand vs Collection Report</h2>
+       
+    </div>
+    <div class="cash-total-section">
+        <div class="button-container">
+            <button class="downloadExcel btn btn-sm btn-primary"><i class="fa fa-file-excel-o" aria-hidden="true"></i> Excel</button>
+            <button class="downloadPDF btn btn-sm btn-primary"><i class="fa fa-file-pdf-o" aria-hidden="true"></i> PDF</button>
+ 
+        </div>
+        <table class="styled-table">
+            <thead style="background-color: #f2f2f2">
+                <tr style="background-color: #f2f2f2">
+                    <th style="background-color: #f2f2f2">Ward</th>
+                    <th style="background-color: #f2f2f2">Zone</th>
+                    <th style="background-color: #f2f2f2">Demand</th>
+                    <th style="background-color: #f2f2f2">Collection</th>
+                    <th style="background-color: #f2f2f2";>Collection %</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for item in table_data.data %}
+                
+                <tr class="zone-row" data-id="{{ item.ward }}">
+                    <td>{{ item.ward }}</td>
+                    <td>{{ item.zone }}</td>
+                    <td>{{ item.demand }}</td>
+                    <td>{{ item.collection }}</td>
+                    <td> {{item.collection_percentage}}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+        
+    </div>
+    

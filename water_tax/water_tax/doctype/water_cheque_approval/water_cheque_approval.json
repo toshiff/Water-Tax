@@ -1,0 +1,152 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-08-18 17:55:46.463799",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "search_criteria_section",
+  "cheque_collection_date",
+  "column_break_kwto",
+  "user_id",
+  "column_break_kuqg",
+  "cheque_number",
+  "clear",
+  "column_break_tybn",
+  "water_connection_id",
+  "get_connection_details",
+  "section_break_zobp",
+  "cheque_details",
+  "section_break_fdgt",
+  "column_break_glpj",
+  "column_break_hwpu",
+  "column_break_auzi",
+  "confirm_cheque",
+  "column_break_yvwm",
+  "reject_cheque"
+ ],
+ "fields": [
+  {
+   "fieldname": "search_criteria_section",
+   "fieldtype": "Section Break",
+   "label": "Search Criteria"
+  },
+  {
+   "fieldname": "cheque_collection_date",
+   "fieldtype": "Date",
+   "label": "Cheque Collection Date"
+  },
+  {
+   "fieldname": "column_break_kwto",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "user_id",
+   "fieldtype": "Link",
+   "label": "User ID",
+   "options": "User"
+  },
+  {
+   "fieldname": "column_break_kuqg",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "cheque_number",
+   "fieldtype": "Data",
+   "label": "Cheque Number"
+  },
+  {
+   "fieldname": "clear",
+   "fieldtype": "Button",
+   "label": "Clear"
+  },
+  {
+   "fieldname": "column_break_tybn",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "water_connection_id",
+   "fieldtype": "Link",
+   "label": "Water Connection ID",
+   "options": "Water Connection"
+  },
+  {
+   "fieldname": "get_connection_details",
+   "fieldtype": "Button",
+   "label": "Get Connection Details"
+  },
+  {
+   "fieldname": "section_break_zobp",
+   "fieldtype": "Section Break",
+   "label": "Cheque Details Found"
+  },
+  {
+   "fieldname": "cheque_details",
+   "fieldtype": "Table",
+   "options": "Cheque Approval Consumers"
+  },
+  {
+   "fieldname": "section_break_fdgt",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_glpj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_hwpu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_auzi",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "confirm_cheque",
+   "fieldtype": "Button",
+   "label": "Confirm Cheque"
+  },
+  {
+   "fieldname": "column_break_yvwm",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "reject_cheque",
+   "fieldtype": "Button",
+   "label": "Reject Cheque"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-10-30 17:31:49.759205",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Water Cheque Approval",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "read": 1,
+   "role": "Water CMO",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "read": 1,
+   "role": "Water Accountant",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "read": 1,
+   "role": "Water Administrator",
+   "select": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

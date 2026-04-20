@@ -1,0 +1,103 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-01-21 13:02:14.360109",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "correction_details_section",
+  "ulb",
+  "posting_date",
+  "mode_of_collection",
+  "column_break_spti",
+  "correction_type",
+  "repost_status",
+  "status_section",
+  "correction_item"
+ ],
+ "fields": [
+  {
+   "fieldname": "correction_details_section",
+   "fieldtype": "Section Break",
+   "label": "Correction Details"
+  },
+  {
+   "fieldname": "ulb",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "ULB",
+   "options": "ULB"
+  },
+  {
+   "default": "Today",
+   "fieldname": "posting_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Posting Date"
+  },
+  {
+   "fieldname": "column_break_spti",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Water Tax Cash Desk",
+   "fieldname": "correction_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Correction Type",
+   "options": "Water Credit\nWater Tax Cash Desk",
+   "read_only": 1
+  },
+  {
+   "fieldname": "status_section",
+   "fieldtype": "Section Break",
+   "label": "Correction Items (Missing Credit/Missing Cash Desk Entry)"
+  },
+  {
+   "default": "Pending",
+   "fieldname": "repost_status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Repost Status",
+   "options": "\nPending\nQueued\nFailed\nCompleted",
+   "read_only": 1
+  },
+  {
+   "fieldname": "correction_item",
+   "fieldtype": "Table",
+   "label": "Correction Item",
+   "options": "Payment Correction Items"
+  },
+  {
+   "fieldname": "mode_of_collection",
+   "fieldtype": "Select",
+   "label": "Mode of Collection",
+   "options": "\nULB\nCitizen Web\nCitizen Mobile\nPOS"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-03-12 12:18:26.971864",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Payment Correction Tool",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

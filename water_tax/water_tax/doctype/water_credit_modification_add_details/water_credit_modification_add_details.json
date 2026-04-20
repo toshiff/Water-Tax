@@ -1,0 +1,111 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-10-02 19:32:08.111701",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "year",
+  "month",
+  "credit_modification",
+  "lok_adalat_discount",
+  "rebate",
+  "receipt_date",
+  "book_number",
+  "receipt_no",
+  "amount"
+ ],
+ "fields": [
+  {
+   "columns": 1,
+   "fieldname": "year",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Year",
+   "options": "Fiscal Year",
+   "reqd": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "month",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Month",
+   "options": "1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12",
+   "reqd": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "receipt_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Receipt Date",
+   "reqd": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "book_number",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Book Number",
+   "reqd": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "receipt_no",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Receipt No.",
+   "reqd": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Total Amount",
+   "non_negative": 1,
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "credit_modification",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Credit Modification",
+   "non_negative": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "lok_adalat_discount",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Lok Adalat Discount",
+   "non_negative": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "rebate",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Rebate",
+   "non_negative": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-05-12 15:24:06.241909",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Water Credit Modification Add Details",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

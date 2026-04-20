@@ -1,0 +1,29 @@
+{
+ "content": null,
+ "creation": "2025-01-07 15:09:17.832581",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2025-05-05 17:02:22.951220",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "wt_arrear_consumer_m",
+ "owner": "Administrator",
+ "page_name": "wt_arrear_consumer_m",
+ "roles": [
+  {
+   "role": "Water CMO"
+  },
+  {
+   "role": "Water Administrator"
+  },
+  {
+   "role": "Water HOD"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 1,
+ "title": "Consumer list with arrears"
+}

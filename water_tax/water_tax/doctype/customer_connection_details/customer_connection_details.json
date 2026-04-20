@@ -1,0 +1,254 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-08-07 17:32:09.676778",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "application_number",
+  "column_break_wmel",
+  "receipt_number",
+  "column_break_aupt",
+  "name1",
+  "column_break_afkc",
+  "address",
+  "section_break_dhnv",
+  "zone",
+  "column_break_ubwk",
+  "ward",
+  "column_break_hjyi",
+  "colony",
+  "column_break_mszl",
+  "mobile_number",
+  "section_break_kntm",
+  "connection_type",
+  "column_break_hdqw",
+  "security_deposit",
+  "column_break_bqnr",
+  "new_connection_charge",
+  "column_break_wljn",
+  "meter_charges",
+  "section_break_ztsj",
+  "installation_charges",
+  "column_break_gkwd",
+  "material_charges",
+  "column_break_jxlz",
+  "road_cutting_charges",
+  "column_break_effa",
+  "labour_charges",
+  "section_break_jrfy",
+  "illegal_colony_development_chagres",
+  "column_break_ndqu",
+  "other_charges",
+  "column_break_fmzn",
+  "total_charges"
+ ],
+ "fields": [
+  {
+   "fieldname": "application_number",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Application No",
+   "read_only": 1
+  },
+  {
+   "fieldname": "receipt_number",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Receipt No",
+   "read_only": 1
+  },
+  {
+   "fieldname": "name1",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "address",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Address",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_wmel",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_aupt",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_afkc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_dhnv",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "zone",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Zone",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_ubwk",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "ward",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Ward",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_hjyi",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "colony",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Colony",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_mszl",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "mobile_number",
+   "fieldtype": "Data",
+   "label": "Mobile Number",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_kntm",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "connection_type",
+   "fieldtype": "Data",
+   "label": "Connection Type",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_hdqw",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "security_deposit",
+   "fieldtype": "Data",
+   "label": "Security Deposit",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_bqnr",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "new_connection_charge",
+   "fieldtype": "Data",
+   "label": "New Connection Charge",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_wljn",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "meter_charges",
+   "fieldtype": "Data",
+   "label": "Meter Charges",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_ztsj",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "installation_charges",
+   "fieldtype": "Data",
+   "label": "Installation Charges",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_gkwd",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "material_charges",
+   "fieldtype": "Data",
+   "label": "Material Charges",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_jxlz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "road_cutting_charges",
+   "fieldtype": "Data",
+   "label": "Road Cutting Charges",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_effa",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "illegal_colony_development_chagres",
+   "fieldtype": "Data",
+   "label": "Illegal Colony Development Chagres",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_jrfy",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "labour_charges",
+   "fieldtype": "Data",
+   "label": "Labour Charges",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_ndqu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "other_charges",
+   "fieldtype": "Data",
+   "label": "Other Charges",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_fmzn",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "total_charges",
+   "fieldtype": "Data",
+   "label": "Total Charges",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2024-08-07 18:53:10.246233",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Customer Connection Details",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

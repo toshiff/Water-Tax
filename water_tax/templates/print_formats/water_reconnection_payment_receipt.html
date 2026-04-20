@@ -1,0 +1,283 @@
+{% set obj = frappe.db.get_value("Water Applicant Details", {'parent': doc.name}, ['mobile_number', 'applicant_name_english','father_husband_name_english'], as_dict=True) %}
+{% set ulb = frappe.db.get_value("ULB", {'name': doc.ulb}, ['ulb_name'], as_dict=True) %}
+{% set colony_name = frappe.db.get_value("Colony", {'name': doc.colony}, ['colony'], as_dict=True) %}
+{% set attachment_remark = frappe.get_all("Approval Attachment",
+	filters={
+		"parent": doc.name,
+		"verification_type": "Document Verified"
+	},
+	fields=["remark"],
+	order_by="idx desc",
+	limit=1
+) %}
+
+<style>
+	.receipt-box {
+		border: 1px solid black;
+		/* Outer box */
+		padding: 10px;
+		margin: 10px;
+	}
+
+	.inner-box {
+		border: 2px solid black;
+		/* Inner box around tables */
+		padding: 5px;
+	}
+
+	.watermark-container {
+		position: relative;
+		background-image: url('/files/logo.png');
+		/* Adjust the path as needed */
+		background-size: 500px;
+		background-repeat: no-repeat;
+		background-position: center;
+		opacity: 1;
+		z-index: 1;
+	}
+
+	.watermark-overlay {
+		position: relative;
+		z-index: 2;
+		background-color: rgba(255, 255, 255, 0.8);
+		/* Semi-transparent white background */
+		padding: 10px;
+	}
+
+	table {
+		width: 100%;
+		border-collapse: collapse;
+		font-size: 12px;
+
+	}
+
+	.table {
+		width: 100%;
+		border-collapse: collapse;
+		margin-bottom: 20px;
+		table-layout: fixed;
+		/* Ensures consistent column width */
+	}
+
+	.table th,
+	.table td {
+		border: 1px solid #000;
+		text-align: center;
+		padding: 4px;
+		/* Reduced padding */
+		font-size: 12px;
+		/* Smaller font size */
+		word-wrap: break-word;
+		/* Break long words */
+		white-space: normal;
+		/* Allow wrapping */
+	}
+
+	.table th {
+		font-weight: bold;
+	}
+
+	td {
+		padding: 5px;
+		border: 1px solid black;
+		text-align: left;
+	}
+
+	tr td {
+		border: 1px solid black;
+	}
+</style>
+
+ <div class="watermark-container">
+   <div class="watermark-overlay">
+		<div style="border:1px solid black;">
+			<div style="text-align:center; font-size: 16px; margin: 0; padding: 2px;">
+				<b>{{ _(ulb.ulb_name) }}</b>
+			</div>
+			<div style="text-align:center; font-size: 15px; margin: 0; padding: 2px;">
+				<b>{{ _("Water Charges Reconnection Payment Receipt") }}</b>
+			</div>
+			<table style="width:100%; border-collapse: collapse;">
+				<tr>
+					<td><strong>{{ _("Transaction Number") }}:</strong></td>
+					<td>{{ doc.name }}</td>
+					<td><strong>{{ _("Date") }}:</strong></td>
+					<td>{{ frappe.utils.formatdate(doc.billing_date, "dd-mm-yyyy") if doc.billing_date else "N/A" }}</td>
+				</tr>
+				<tr>
+					<td><strong>{{ _("Application Number") }}:</strong></td>
+					<td>{{ doc.name }}</td>
+					<td><strong>{{ _("Mobile Number") }}:</strong></td>
+					<td>{{ '******' + obj.mobile_number[-4:] if obj.mobile_number else "N/A" }}</td>
+				</tr>
+				<tr>
+					<td><strong>{{ _("Water Connection ID") }}:</strong></td>
+					<td>{{ doc.water_connection }}</td>
+					<td><strong>{{ _("Connection Size") }}:</strong></td>
+					<td>{{ doc.connection_size }}</td>
+				</tr>
+				<tr>
+					<td><strong>{{ _("Connection Type") }}:</strong></td>
+					<td>{{ doc.connetion_type }}</td>
+					<td><strong>{{ _("Connection Usage Type") }}:</strong></td>
+					<td>{{ doc.usage_type }}</td>
+				</tr>
+				<tr>
+					<td><strong>{{ _("Billing Type") }}:</strong></td>
+					<td>{{ doc.billing_type if doc.billing_type else "NA" }}</td>
+					<td><strong>{{ _("Connection Usage Sub Type") }}:</strong></td>
+					<td>{{ doc.usage_sub_type }}</td>
+				</tr>
+				<tr>
+					<td><strong>{{ _("Zone") }}:</strong></td>
+					<td>{{ doc.zone if doc.zone else "" }}</td>
+					<td><strong>{{ _("Ward") }}:</strong></td>
+					<td>{{ doc.ward if doc.ward else "" }}</td>
+				</tr>
+				<tr>
+					<td><strong>{{ _("Consumer Name") }}:</strong></td>
+					<td colspan="3">{{ obj.applicant_name_english if obj.applicant_name_english else "N/A"}}</td>
+				</tr>
+				<tr>
+					<td><strong>{{ _("Father/Husband Name") }}:</strong></td>
+					<td colspan="3">{{ obj.father_husband_name_english if obj.father_husband_name_english else "N/A"}}</td>
+				</tr>
+				<tr>
+					<td><strong>{{ _("Address") }}:</strong></td>
+					<td colspan="3">{{ _("H.No.")}} {{ doc.house_no if doc.house_no else "" }}, {{ _("Colony-")}} {{ colony_name.colony if colony_name else "" }},
+						{{ _("City-")}} {{ doc.city if doc.city else ""}}, {{ _("Pincode-")}} {{ doc.postal_code if doc.postal_code else ""}}</td>
+				</tr>
+			</table>
+			<table class="table" style="margin: 0; padding: 0; border-collapse: collapse;">
+				<thead>
+					<tr>
+						<th>{{ _('Reconnection Charges') }}</th>
+						<th>{{ _('Other Charge') }}</th>
+						<th>{{ _('Total Amount') }}</th>
+					</tr>
+				</thead>
+				<tbody>
+					<tr>
+						<td>{{ "%.2f"|format(doc.reconnection_charges) }}</td>
+						<td>{{ "%.2f"|format(doc.other_charges) }}</td>
+						<td>{{ "%.2f"|format(doc.total_charges) }}</td>
+					</tr>
+				</tbody>
+			</table>
+			<table style="width: 100%; font-size: 12px; border-collapse: collapse; border: 1px solid black;">
+				<tr>
+					<td colspan="2" style="border: 1px solid black; padding: 4px;">
+						<b>{{ _("Total in words") }}:</b>
+						{{ frappe.utils.money_in_words("%.2f"|format(doc.total_charges)) }}
+					</td>
+				</tr>
+				<tr>
+					<td colspan="2" style="border: 1px solid black; padding: 4px;">
+						<b>{{ _("Remarks") }}:</b>
+						{{ attachment_remark[0].remark if attachment_remark else "N/A" }}
+					</td>
+				</tr>
+				<tr>
+					<td colspan="2" style="border: 1px solid black; padding: 4px;">
+						<b>{{ _("User Name") }}:</b> {{ frappe.get_fullname(doc.payment_collected_by) }}
+					</td>
+				</tr>
+			</table>
+		</div>
+		<p style="text-align:center; font-size: 13px;"><b>Note:{{ _('this is a system generated receipt/certificate and
+				does not need a signature...') }}</b></p>
+
+		<p style="text-align: center; font-size: 10px;"><strong>.........................{{ _("Office Copy")
+				}}............................</strong></p>
+		<div style="border:1px solid black;">
+			<table style="width:100%; border-collapse: collapse;">
+				<tr>
+					<td><strong>{{ _("Transaction Number") }}:</strong></td>
+					<td>{{ doc.name }}</td>
+					<td><strong>{{ _("Date") }}:</strong></td>
+					<td>{{ frappe.utils.formatdate(doc.billing_date, "dd-mm-yyyy") if doc.billing_date else "N/A" }}</td>
+				</tr>
+				<tr>
+					<td><strong>{{ _("Application Number") }}:</strong></td>
+					<td>{{ doc.name }}</td>
+					<td><strong>{{ _("Mobile Number") }}:</strong></td>
+					<td>{{ '******' + obj.mobile_number[-4:] if obj.mobile_number else "N/A" }}</td>
+				</tr>
+				<tr>
+					<td><strong>{{ _("Water Connection ID") }}:</strong></td>
+					<td>{{ doc.water_connection }}</td>
+					<td><strong>{{ _("Connection Size") }}:</strong></td>
+					<td>{{ doc.connection_size }}</td>
+				</tr>
+				<tr>
+					<td><strong>{{ _("Connection Type") }}:</strong></td>
+					<td>{{ doc.connetion_type }}</td>
+					<td><strong>{{ _("Connection Usage Type") }}:</strong></td>
+					<td>{{ doc.usage_type }}</td>
+				</tr>
+				<tr>
+					<td><strong>{{ _("Billing Type") }}:</strong></td>
+					<td>{{ doc.billing_type if doc.billing_type else "NA" }}</td>
+					<td><strong>{{ _("Connection Usage Sub Type") }}:</strong></td>
+					<td>{{ doc.usage_sub_type }}</td>
+				</tr>
+				<tr>
+					<td><strong>{{ _("Zone") }}:</strong></td>
+					<td>{{ doc.zone if doc.zone else "" }}</td>
+					<td><strong>{{ _("Ward") }}:</strong></td>
+					<td>{{ doc.ward if doc.ward else "" }}</td>
+				</tr>
+				<tr>
+					<td><strong>{{ _("Consumer Name") }}:</strong></td>
+					<td colspan="3">{{ obj.applicant_name_english if obj.applicant_name_english else "N/A"}}</td>
+				</tr>
+				<tr>
+					<td><strong>{{ _("Father/Husband Name") }}:</strong></td>
+					<td colspan="3">{{ obj.father_husband_name_english if obj.father_husband_name_english else "N/A"}}</td>
+				</tr>
+				<tr>
+					<td><strong>{{ _("Address") }}:</strong></td>
+					<td colspan="3">{{ _("H.No.")}} {{ doc.house_no if doc.house_no else "" }}, {{ _("Colony-")}} {{ colony_name.colony if colony_name else "" }},
+						{{ _("City-")}} {{ doc.city if doc.city else ""}}, {{ _("Pincode-")}} {{ doc.postal_code if doc.postal_code else ""}}</td>
+				</tr>
+			</table>
+			<table class="table" style="margin: 0; padding: 0; border-collapse: collapse;">
+				<thead>
+					<tr>
+						<th>{{ _('Reconnection Charges') }}</th>
+						<th>{{ _('Other Charge') }}</th>
+						<th>{{ _('Total Amount') }}</th>
+					</tr>
+				</thead>
+				<tbody>
+					<tr>
+						<td>{{ "%.2f"|format(doc.reconnection_charges) }}</td>
+						<td>{{ "%.2f"|format(doc.other_charges) }}</td>
+						<td>{{ "%.2f"|format(doc.total_charges) }}</td>
+					</tr>
+				</tbody>
+			</table>
+			<table style="width: 100%; font-size: 12px; border-collapse: collapse; border: 1px solid black;">
+				<tr>
+					<td colspan="2" style="border: 1px solid black; padding: 4px;">
+						<b>{{ _("Total in words") }}:</b>
+						{{ frappe.utils.money_in_words("%.2f"|format(doc.total_charges)) }}
+					</td>
+				</tr>
+				<tr>
+					<td colspan="2" style="border: 1px solid black; padding: 4px;">
+						<b>{{ _("Remarks") }}:</b>
+						{{ attachment_remark[0].remark if attachment_remark else "N/A" }}
+					</td>
+				</tr>
+				<tr>
+					<td colspan="2" style="border: 1px solid black; padding: 4px;">
+						<b>{{ _("User Name") }}:</b> {{ frappe.get_fullname(doc.payment_collected_by) }}
+					</td>
+				</tr>
+			</table>
+		</div>
+	</div>
+</div> 
+
+

@@ -1,0 +1,59 @@
+{
+ "add_total_row": 0,
+ "columns": [],
+ "creation": "2024-08-19 12:30:17.373797",
+ "disabled": 0,
+ "docstatus": 0,
+ "doctype": "Report",
+ "filters": [
+  {
+   "fieldname": "from_date",
+   "fieldtype": "Date",
+   "label": "From Date",
+   "mandatory": 1,
+   "wildcard_filter": 0
+  },
+  {
+   "fieldname": "to_date",
+   "fieldtype": "Date",
+   "label": "To Date",
+   "mandatory": 1,
+   "wildcard_filter": 0
+  },
+  {
+   "fieldname": "zone",
+   "fieldtype": "Link",
+   "label": "Zone",
+   "mandatory": 0,
+   "options": "Zone",
+   "wildcard_filter": 0
+  },
+  {
+   "fieldname": "ward",
+   "fieldtype": "Link",
+   "label": "Ward",
+   "mandatory": 0,
+   "options": "Ward",
+   "wildcard_filter": 0
+  }
+ ],
+ "idx": 12,
+ "is_standard": "Yes",
+ "letterhead": null,
+ "modified": "2024-12-30 14:40:49.490469",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Consumer list with Arrears",
+ "owner": "Administrator",
+ "prepared_report": 0,
+ "query": "select wc.ulb as \"ULB Code\",\nwc.name as \"Connection ID\",\nwad.applicant_name_english as \"Consumer Name\",\nsi.outstanding_amount as \"Amount\",\nwc.zone as \"Zone\",\nwc.ward as \"Ward\",\nwc.colony as \"Colony\",\nwc.house_no_english as \"Address\",\nwad.mobile_number as \"Mobile Number\",\n'' as \"Old ID\",\nwc.property as \"Property ID\"\nfrom \n`tabWater Connection` wc, `tabSales Invoice` si, `tabWater Applicant Details` wad\nwhere wc.name = si.customer\nand wc.name = wad.parent\nand si.outstanding_amount > 0\ngroup by wad.parent",
+ "ref_doctype": "Sales Invoice",
+ "report_name": "Consumer list with Arrears",
+ "report_type": "Query Report",
+ "roles": [
+  {
+   "role": "System Manager"
+  }
+ ],
+ "timeout": 0
+}

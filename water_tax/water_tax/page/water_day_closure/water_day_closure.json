@@ -1,0 +1,29 @@
+{
+ "content": null,
+ "creation": "2024-11-04 12:47:27.805253",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 2,
+ "modified": "2024-11-12 11:52:56.661791",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "water_day_closure",
+ "owner": "Administrator",
+ "page_name": "water_day_closure",
+ "roles": [
+  {
+   "role": "Water CMO"
+  },
+  {
+   "role": "Water Accountant"
+  },
+  {
+   "role": "Water Administrator"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Day Closure"
+}

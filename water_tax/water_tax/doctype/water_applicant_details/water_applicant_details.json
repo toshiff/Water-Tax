@@ -1,0 +1,109 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-07-22 07:49:56.715709",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "water_id",
+  "applicant_name_english",
+  "applicant_name_hindi",
+  "father_husband_name_english",
+  "father_husband_name_hindi",
+  "relation",
+  "mobile_number",
+  "email_id",
+  "samagra_id",
+  "aadhar_number"
+ ],
+ "fields": [
+  {
+   "columns": 2,
+   "fieldname": "applicant_name_english",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Applicant Name",
+   "reqd": 1
+  },
+  {
+   "columns": 1,
+   "depends_on": "eval: parent.search_by!=\"Without Property ID/Rental ID\"",
+   "fieldname": "applicant_name_hindi",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "\u0906\u0935\u0947\u0926\u0915 \u0915\u093e \u0928\u093e\u092e"
+  },
+  {
+   "columns": 2,
+   "fieldname": "father_husband_name_english",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Father / Husband Name"
+  },
+  {
+   "columns": 1,
+   "depends_on": "eval: parent.search_by!=\"Without Property ID/Rental ID\"",
+   "fieldname": "father_husband_name_hindi",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "\u092a\u093f\u0924\u093e/\u092a\u0924\u093f \u0915\u093e \u0928\u093e\u092e"
+  },
+  {
+   "columns": 1,
+   "fieldname": "mobile_number",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Mobile Number"
+  },
+  {
+   "columns": 1,
+   "fieldname": "email_id",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Email ID"
+  },
+  {
+   "columns": 1,
+   "fieldname": "samagra_id",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Samagra ID"
+  },
+  {
+   "columns": 1,
+   "fieldname": "aadhar_number",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Aadhar Number"
+  },
+  {
+   "fieldname": "water_id",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "in_list_view": 1,
+   "label": "Water ID",
+   "read_only": 1
+  },
+  {
+   "columns": 1,
+   "default": "Son of",
+   "fieldname": "relation",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Relation"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2024-12-19 13:05:04.655398",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Water Applicant Details",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

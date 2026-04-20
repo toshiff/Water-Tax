@@ -1,0 +1,169 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-08-18 17:06:36.550428",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "search_criteria_section",
+  "ulb_code",
+  "zone",
+  "column_break_sqpn",
+  "billing_type",
+  "ward",
+  "column_break_myaj",
+  "year",
+  "water_connection_id",
+  "clear",
+  "column_break_crtg",
+  "month",
+  "mobile_number",
+  "search",
+  "log_detail_section",
+  "total_billing_done",
+  "bill_reversed",
+  "column_break_rbfd",
+  "bill_reverse",
+  "errors",
+  "column_break_jlob",
+  "column_break_rhql"
+ ],
+ "fields": [
+  {
+   "fieldname": "search_criteria_section",
+   "fieldtype": "Section Break",
+   "label": "Search Criteria"
+  },
+  {
+   "fieldname": "ulb_code",
+   "fieldtype": "Link",
+   "label": "ULB Code",
+   "options": "ULB"
+  },
+  {
+   "fieldname": "column_break_sqpn",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "billing_type",
+   "fieldtype": "Link",
+   "label": "Billing Type",
+   "options": "Water Billing Type"
+  },
+  {
+   "fieldname": "column_break_myaj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "year",
+   "fieldtype": "Date",
+   "label": "Year"
+  },
+  {
+   "fieldname": "column_break_crtg",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "month",
+   "fieldtype": "Select",
+   "label": "Month",
+   "options": "\nJanuary\nFebruary\nMarch\nApril\nMay\nJune\nJuly\nAugust\nSeptember\nOctober\nNovember\nDecember"
+  },
+  {
+   "fieldname": "zone",
+   "fieldtype": "Link",
+   "label": "Zone",
+   "options": "Zone"
+  },
+  {
+   "fieldname": "ward",
+   "fieldtype": "Link",
+   "label": "Ward",
+   "options": "Ward"
+  },
+  {
+   "fieldname": "water_connection_id",
+   "fieldtype": "Link",
+   "label": "Water Connection ID",
+   "options": "Water Connection"
+  },
+  {
+   "fieldname": "mobile_number",
+   "fieldtype": "Data",
+   "label": "Mobile Number"
+  },
+  {
+   "fieldname": "clear",
+   "fieldtype": "Button",
+   "label": "Clear"
+  },
+  {
+   "fieldname": "search",
+   "fieldtype": "Button",
+   "label": "Search"
+  },
+  {
+   "fieldname": "log_detail_section",
+   "fieldtype": "Section Break",
+   "label": "Log Detail"
+  },
+  {
+   "fieldname": "total_billing_done",
+   "fieldtype": "Currency",
+   "label": "Total Billing Done"
+  },
+  {
+   "fieldname": "bill_reversed",
+   "fieldtype": "Currency",
+   "label": "Bill Reversed"
+  },
+  {
+   "fieldname": "column_break_rbfd",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "bill_reverse",
+   "fieldtype": "Button",
+   "label": "Bill Reverse"
+  },
+  {
+   "fieldname": "errors",
+   "fieldtype": "Data",
+   "label": "Errors"
+  },
+  {
+   "fieldname": "column_break_jlob",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_rhql",
+   "fieldtype": "Column Break"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-10-30 17:24:40.130629",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Water Bill Reverse",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "read": 1,
+   "role": "Water CMO",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "read": 1,
+   "role": "Water Administrator",
+   "select": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

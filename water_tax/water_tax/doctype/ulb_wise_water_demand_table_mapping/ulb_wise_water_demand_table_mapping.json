@@ -1,0 +1,99 @@
+{
+ "actions": [],
+ "autoname": "field:ulb_city_code",
+ "creation": "2025-04-30 13:53:12.922369",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "ulb_city_code",
+  "ulb_name",
+  "ulb_type",
+  "column_break_uwtw",
+  "division",
+  "division_name",
+  "demand_table_key"
+ ],
+ "fields": [
+  {
+   "fieldname": "ulb_city_code",
+   "fieldtype": "Link",
+   "in_standard_filter": 1,
+   "label": "ULB",
+   "options": "ULB",
+   "read_only": 1,
+   "unique": 1
+  },
+  {
+   "fetch_from": "ulb.ulb_name",
+   "fieldname": "ulb_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "ULB Name",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "ulb_city_code.ulb_type",
+   "fieldname": "ulb_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "ULB Type",
+   "options": "\nParishad\nPalika\nNigam",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_uwtw",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "ulb.division",
+   "fieldname": "division",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Division",
+   "options": "Division",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "division.division_name",
+   "fieldname": "division_name",
+   "fieldtype": "Data",
+   "label": "Division Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "demand_table_key",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Demand Table Key",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-04-30 13:53:12.922369",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "ULB Wise Water Demand Table Mapping",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Water Administrator",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

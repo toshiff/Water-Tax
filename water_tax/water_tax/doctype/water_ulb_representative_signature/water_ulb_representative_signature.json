@@ -1,0 +1,63 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:ulb",
+ "creation": "2025-04-22 14:16:57.340591",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "ulb",
+  "ulb_name",
+  "signature_173",
+  "signature_174"
+ ],
+ "fields": [
+  {
+   "fieldname": "ulb",
+   "fieldtype": "Link",
+   "label": "ULB",
+   "options": "ULB",
+   "unique": 1
+  },
+  {
+   "fieldname": "ulb_name",
+   "fieldtype": "Data",
+   "label": "ULB Name"
+  },
+  {
+   "fieldname": "signature_173",
+   "fieldtype": "Attach",
+   "label": "173 PDF Signature"
+  },
+  {
+   "fieldname": "signature_174",
+   "fieldtype": "Attach",
+   "label": "174 PDF Signature"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-04-25 18:36:46.759969",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Water ULB Representative Signature",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

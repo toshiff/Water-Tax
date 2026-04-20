@@ -1,0 +1,211 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-06-20 18:53:30.909688",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "search_consumer_section",
+  "old_consumer_id",
+  "consumer_name",
+  "ward",
+  "telephone",
+  "ulb_code",
+  "search",
+  "column_break_fvbz",
+  "enagarpalika_id",
+  "address",
+  "zone",
+  "email_address",
+  "cash_desk_for_consumer_section",
+  "consumer_cash_desk_details",
+  "update_personal_detail_section",
+  "consumer",
+  "first_name",
+  "house_number",
+  "city",
+  "ward_new",
+  "city_postal_code",
+  "update",
+  "column_break_krym",
+  "last_name",
+  "street",
+  "district",
+  "zone_new",
+  "property_id"
+ ],
+ "fields": [
+  {
+   "description": "Searching Consumer",
+   "fieldname": "search_consumer_section",
+   "fieldtype": "Section Break",
+   "label": "Search Connection"
+  },
+  {
+   "fieldname": "old_consumer_id",
+   "fieldtype": "Data",
+   "label": "Old Consumer ID"
+  },
+  {
+   "fieldname": "consumer_name",
+   "fieldtype": "Data",
+   "label": "Consumer Name"
+  },
+  {
+   "fieldname": "ward",
+   "fieldtype": "Link",
+   "label": "Ward",
+   "options": "Ward"
+  },
+  {
+   "fieldname": "telephone",
+   "fieldtype": "Data",
+   "label": "Telephone"
+  },
+  {
+   "fieldname": "ulb_code",
+   "fieldtype": "Link",
+   "label": "ULB Code",
+   "options": "Company"
+  },
+  {
+   "fieldname": "search",
+   "fieldtype": "Button",
+   "label": "Search"
+  },
+  {
+   "fieldname": "column_break_fvbz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "enagarpalika_id",
+   "fieldtype": "Data",
+   "label": "E-NagarPalika ID"
+  },
+  {
+   "fieldname": "address",
+   "fieldtype": "Data",
+   "label": "Address"
+  },
+  {
+   "fieldname": "zone",
+   "fieldtype": "Link",
+   "label": "Zone",
+   "options": "Zone"
+  },
+  {
+   "fieldname": "email_address",
+   "fieldtype": "Data",
+   "label": "E-Mail Address"
+  },
+  {
+   "description": "Name Address Details",
+   "fieldname": "update_personal_detail_section",
+   "fieldtype": "Section Break",
+   "label": "Update Personal Detail"
+  },
+  {
+   "fieldname": "consumer",
+   "fieldtype": "Data",
+   "label": "Consumer"
+  },
+  {
+   "fieldname": "first_name",
+   "fieldtype": "Data",
+   "label": "First Name"
+  },
+  {
+   "fieldname": "house_number",
+   "fieldtype": "Data",
+   "label": "House Number"
+  },
+  {
+   "fieldname": "city",
+   "fieldtype": "Link",
+   "label": "City",
+   "options": "City"
+  },
+  {
+   "fieldname": "ward_new",
+   "fieldtype": "Link",
+   "label": "Ward",
+   "options": "Ward"
+  },
+  {
+   "fieldname": "city_postal_code",
+   "fieldtype": "Link",
+   "label": "City Postal Code",
+   "options": "Postal Code"
+  },
+  {
+   "fieldname": "update",
+   "fieldtype": "Button",
+   "label": "Update"
+  },
+  {
+   "fieldname": "column_break_krym",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "last_name",
+   "fieldtype": "Data",
+   "label": "Last Name(Sur Name)"
+  },
+  {
+   "fieldname": "street",
+   "fieldtype": "Data",
+   "label": "Street"
+  },
+  {
+   "fieldname": "district",
+   "fieldtype": "Data",
+   "label": "District"
+  },
+  {
+   "fieldname": "zone_new",
+   "fieldtype": "Link",
+   "label": "Zone",
+   "options": "Zone"
+  },
+  {
+   "fieldname": "property_id",
+   "fieldtype": "Data",
+   "label": "Property ID"
+  },
+  {
+   "fieldname": "cash_desk_for_consumer_section",
+   "fieldtype": "Section Break",
+   "label": "Cash Desk For Consumer"
+  },
+  {
+   "fieldname": "consumer_cash_desk_details",
+   "fieldtype": "Table",
+   "label": "Consumer Cash Desk Details",
+   "options": "Consumer Cash Desk Details"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-06-20 19:20:49.957396",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Change in Consumer Personal Detail",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

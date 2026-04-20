@@ -1,0 +1,85 @@
+<html>
+<head>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari&display=swap');
+        body {
+            font-family: 'Noto Sans Devanagari', Arial, sans-serif;
+        } 
+        @media print {
+            body {
+                font-family: 'Noto Sans Devanagari', Arial, sans-serif;
+                margin: 0;
+                padding: 20px;
+                font-size: 12px;
+            }
+            #header {
+                background: #D8BFD8;
+                padding: 10px;
+                text-align: center;
+                margin-bottom: 20px;
+                font-size: 24px;
+                border-radius: 5px;
+            }
+            .table {
+                width: 100%;
+                border-collapse: collapse;
+                margin-bottom: 20px;
+            }
+            .table th, .table td {
+                border: 1px solid #000;
+                text-align: center;
+                padding: 8px;
+                font-size: 12px;
+            }
+            .table th {
+                background-color: #f2f2f2;
+                font-weight: bold;
+            }
+        }
+        .highlight {
+            background-color: #FFB400;
+        }
+        .clearfix::after {
+            content: "";
+            display: table;
+            clear: both;
+        }
+    </style>
+</head>
+<body>
+    <p id="header">{{ _('Water Charges Ward Wise Collection Report') }}</p>
+    <div class="clearfix" style="margin-bottom:20px;">
+        <div class="highlight" style="width:20%; float: left;">
+            <p><b>{{ _('Collection Date') }}</b></p>
+        </div>
+        <div style="float: left; width:30%;">
+            <p>{{ from_date }} {{ _('to') }} {{ to_date }}</p>
+        </div>
+    </div>
+    <table class="table">
+        <thead>
+            <tr>
+                <th>{{ _('S.No') }}</th>
+                <th>{{ _('Zone') }}</th>
+                <th>{{ _('Ward') }}</th>
+                <th>{{ _('No. of Receipts') }}</th>
+                <th>{{ _('Collection Amount (in Rs)') }}</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for transaction in transactions %}
+            <tr>
+                <td>{% if loop.last %}{% else %}{{ loop.index }}{% endif %}</td>
+                <td>{{ transaction.zone or '' }}</td>
+                <td>{{ transaction.ward_no or '' }}</td>
+                <td>{{ transaction.no_of_receipts or 0 }}</td>
+                <td>{{ "{:.2f}".format(transaction.payment_to_received or 0) }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>  
+
+        </tbody>
+    </table>  
+</body>
+</html>

@@ -1,0 +1,45 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-10-29 13:00:26.410159",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "from_rate",
+  "to_rate",
+  "discount"
+ ],
+ "fields": [
+  {
+   "fieldname": "from_rate",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "From Rate"
+  },
+  {
+   "fieldname": "to_rate",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "To Rate"
+  },
+  {
+   "fieldname": "discount",
+   "fieldtype": "Percent",
+   "in_list_view": 1,
+   "label": "Discount"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2024-10-29 13:01:57.437621",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Lok Adalat Config Details",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

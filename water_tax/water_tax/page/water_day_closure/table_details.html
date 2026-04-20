@@ -1,0 +1,123 @@
+<style>
+.cash-total-container {
+    padding: 20px;
+    max-width: 100%;
+    font-family: Arial, sans-serif;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.title {
+    color: #0066cc;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.close-btn {
+    padding: 6px 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background-color: #fff;
+    cursor: pointer;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-label {
+    font-size: 14px;
+    color: #333;
+}
+
+.form-input {
+    padding: 8px 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background-color: #f9f9f9;
+    color: #666;
+    cursor: not-allowed;
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+    .form-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+
+<div class="cash-total-container">
+    <div class="header">
+        <h2 class="title">Details</h2>
+        <button class="close-btn">Close</button>
+    </div>
+
+    <div class="form-grid">
+        <!-- Row 1 -->
+        <div class="form-group">
+            <label class="form-label">Transaction ID</label>
+            <input type="text" class="form-input" value="{{data.name}}" readonly>
+        </div>
+        <div class="form-group">
+            <label class="form-label">Connection ID</label>
+            <input type="text" class="form-input" value="{{data.waterConnection}}" readonly>
+        </div>
+        <div class="form-group">
+            <label class="form-label">Owner Name</label>
+            <input type="text" class="form-input" value="{{data.consumerName}}" readonly>
+        </div>
+        <div class="form-group">
+            <label class="form-label">Mobile No.</label>
+            <input type="text" class="form-input" value="{{data.mobileNumber}}" readonly>
+        </div>
+
+        <!-- Row 2 -->
+        <div class="form-group">
+            <label class="form-label">Total Amount</label>
+            <input type="text" class="form-input" value="{{data.arrearAmount}}" readonly>
+        </div>
+        <div class="form-group">
+            <label class="form-label">Transaction Date</label>
+            <input type="text" class="form-input" value="{{data.transaction_date}}" readonly>
+        </div>
+
+        <!-- Row 3 -->
+        <div class="form-group">
+            <label class="form-label">Transaction Time</label>
+            <input type="text" class="form-input" value="{{data.transaction_time}}" readonly>
+        </div>
+        <div class="form-group">
+            <label class="form-label">Day Closure Status</label>
+            <input type="text" class="form-input" value="{{data.day_closure_status}}" readonly>
+        </div>
+        <div class="form-group">
+            <label class="form-label">Day closure Date</label>
+            <input type="text" class="form-input" value="{{data.closure_date}}" readonly>
+        </div>
+        <div class="form-group">
+            <label class="form-label">Day closure By</label>
+            <input type="text" class="form-input" value="{{ data.owner }}" readonly>
+        </div>
+    </div>
+</div>

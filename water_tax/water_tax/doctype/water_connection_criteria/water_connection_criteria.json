@@ -1,0 +1,231 @@
+{
+ "actions": [],
+ "creation": "2024-08-05 15:53:14.568374",
+ "default_view": "List",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "basic_details_tab",
+  "ulb",
+  "search_options_section",
+  "property_tax_id",
+  "column_break_eznr",
+  "rental_id",
+  "column_break_shiw",
+  "without_property_rental",
+  "search_criteria_section",
+  "enp_property_tax_id_search",
+  "enp_rental_id",
+  "colony_search",
+  "column_break_emcw",
+  "old_id_search",
+  "mobile_number_search",
+  "column_break_qlzk",
+  "ward_search",
+  "samagra_id_search",
+  "column_break_mqrs",
+  "zone_search",
+  "section_break_rrhb",
+  "column_break_nwfz",
+  "column_break_cxnt",
+  "column_break_gyrq",
+  "clear",
+  "column_break_sufd",
+  "search",
+  "section_break_piya",
+  "property_details_list",
+  "section_break_fvxg",
+  "rental_details_list"
+ ],
+ "fields": [
+  {
+   "fieldname": "basic_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Search Criteria"
+  },
+  {
+   "fieldname": "search_options_section",
+   "fieldtype": "Section Break",
+   "label": "Search By"
+  },
+  {
+   "default": "0",
+   "fieldname": "property_tax_id",
+   "fieldtype": "Check",
+   "label": "Property Tax ID"
+  },
+  {
+   "fieldname": "column_break_eznr",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "rental_id",
+   "fieldtype": "Check",
+   "label": "Rental ID"
+  },
+  {
+   "fieldname": "column_break_shiw",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "without_property_rental",
+   "fieldtype": "Check",
+   "label": "Without Property ID / Rental ID"
+  },
+  {
+   "fieldname": "search_criteria_section",
+   "fieldtype": "Section Break",
+   "label": "Search Criteria"
+  },
+  {
+   "depends_on": "eval:doc.property_tax_id === 1",
+   "fieldname": "enp_property_tax_id_search",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "ENP Property Tax ID",
+   "options": "Property"
+  },
+  {
+   "fieldname": "colony_search",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Colony",
+   "options": "Colony"
+  },
+  {
+   "fieldname": "column_break_emcw",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "old_id_search",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Old ID"
+  },
+  {
+   "fieldname": "mobile_number_search",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Mobile Number"
+  },
+  {
+   "fieldname": "column_break_qlzk",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "zone_search",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Zone",
+   "options": "Zone"
+  },
+  {
+   "fieldname": "samagra_id_search",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Samagra ID"
+  },
+  {
+   "fieldname": "column_break_mqrs",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "ward_search",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Ward",
+   "options": "Ward"
+  },
+  {
+   "fieldname": "section_break_rrhb",
+   "fieldtype": "Section Break"
+  },
+  {
+   "columns": 1,
+   "fieldname": "clear",
+   "fieldtype": "Button",
+   "label": "Clear"
+  },
+  {
+   "fieldname": "column_break_sufd",
+   "fieldtype": "Column Break"
+  },
+  {
+   "columns": 1,
+   "fieldname": "search",
+   "fieldtype": "Button",
+   "label": "Search"
+  },
+  {
+   "fieldname": "section_break_piya",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "property_details_list",
+   "fieldtype": "Table",
+   "options": "Water Property Details",
+   "read_only": 1
+  },
+  {
+   "fieldname": "ulb",
+   "fieldtype": "Link",
+   "label": "ULB",
+   "options": "ULB",
+   "reqd": 1
+  },
+  {
+   "depends_on": "eval:doc.rental_id == 1",
+   "fieldname": "enp_rental_id",
+   "fieldtype": "Link",
+   "label": "ENP Rental ID",
+   "options": "Rental"
+  },
+  {
+   "fieldname": "section_break_fvxg",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "rental_details_list",
+   "fieldtype": "Table",
+   "options": "Water Rental Details",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_nwfz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_cxnt",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_gyrq",
+   "fieldtype": "Column Break"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2024-10-11 12:49:44.181520",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Water Connection Criteria",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

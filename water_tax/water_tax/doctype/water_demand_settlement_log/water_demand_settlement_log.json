@@ -1,0 +1,107 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-11-10 11:21:53.414276",
+ "default_view": "List",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "water_id",
+  "ulb_city_code",
+  "old_water_id",
+  "column_break_xcpu",
+  "total_collection",
+  "remaining_payable",
+  "ignore_mis_summary_update",
+  "section_break_swho",
+  "water_demands",
+  "cleared_water_demands"
+ ],
+ "fields": [
+  {
+   "fetch_from": "water_id.ulb",
+   "fieldname": "ulb_city_code",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "ULB City Code",
+   "options": "ULB",
+   "search_index": 1
+  },
+  {
+   "fieldname": "column_break_xcpu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "total_collection",
+   "fieldtype": "Currency",
+   "label": "Total Collection",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_swho",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "water_id",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Water ID",
+   "options": "Water",
+   "search_index": 1
+  },
+  {
+   "fetch_from": "property_id.old_property_id",
+   "fieldname": "old_water_id",
+   "fieldtype": "Data",
+   "label": "Old Water ID"
+  },
+  {
+   "fieldname": "water_demands",
+   "fieldtype": "JSON",
+   "label": "Water Demands",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cleared_water_demands",
+   "fieldtype": "JSON",
+   "label": "Cleared Water Demands",
+   "read_only": 1
+  },
+  {
+   "fieldname": "remaining_payable",
+   "fieldtype": "Currency",
+   "label": "Remaining Payable"
+  },
+  {
+   "default": "0",
+   "fieldname": "ignore_mis_summary_update",
+   "fieldtype": "Check",
+   "label": "Ignore MIS Summary Update"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-07-14 18:45:40.809093",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Water Demand Settlement Log",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

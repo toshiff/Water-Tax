@@ -1,0 +1,158 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-09-23 17:35:10.160738",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "search_criteria_section",
+  "ulb_code_search",
+  "ward_search",
+  "consumer_name_search",
+  "column_break_iitj",
+  "water_connection_id_search",
+  "colony_search",
+  "property_id_search",
+  "column_break_bbou",
+  "old_water_id_search",
+  "address_search",
+  "column_break_kvzj",
+  "zone_search",
+  "mobile_no_search",
+  "section_break_xzmn",
+  "clear_btn",
+  "column_break_bjcz",
+  "search_btn",
+  "section_break_xufi",
+  "table_bntq"
+ ],
+ "fields": [
+  {
+   "fieldname": "search_criteria_section",
+   "fieldtype": "Section Break",
+   "label": "Search Criteria"
+  },
+  {
+   "fieldname": "column_break_iitj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_bbou",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_kvzj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "ulb_code_search",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "ULB Code",
+   "options": "ULB",
+   "reqd": 1
+  },
+  {
+   "fieldname": "ward_search",
+   "fieldtype": "Link",
+   "label": "Ward",
+   "options": "Ward"
+  },
+  {
+   "fieldname": "water_connection_id_search",
+   "fieldtype": "Link",
+   "label": "Water ID",
+   "options": "Water"
+  },
+  {
+   "fieldname": "colony_search",
+   "fieldtype": "Link",
+   "label": "Colony",
+   "options": "Colony"
+  },
+  {
+   "fieldname": "old_water_id_search",
+   "fieldtype": "Data",
+   "label": "Old Water ID"
+  },
+  {
+   "fieldname": "address_search",
+   "fieldtype": "Link",
+   "label": "Address",
+   "options": "Address"
+  },
+  {
+   "fieldname": "zone_search",
+   "fieldtype": "Link",
+   "label": "Zone",
+   "options": "Zone"
+  },
+  {
+   "fieldname": "mobile_no_search",
+   "fieldtype": "Phone",
+   "label": "Mobile Number"
+  },
+  {
+   "fieldname": "consumer_name_search",
+   "fieldtype": "Data",
+   "label": "Consumer Name"
+  },
+  {
+   "fieldname": "property_id_search",
+   "fieldtype": "Link",
+   "label": "Property ID",
+   "options": "Property"
+  },
+  {
+   "fieldname": "section_break_xzmn",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "clear_btn",
+   "fieldtype": "Button",
+   "label": "Clear"
+  },
+  {
+   "fieldname": "column_break_bjcz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "search_btn",
+   "fieldtype": "Button",
+   "label": "Search"
+  },
+  {
+   "fieldname": "section_break_xufi",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "table_bntq",
+   "fieldtype": "Table",
+   "options": "Water Credit Modification Criteria Table",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2024-09-30 10:47:55.908253",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Water Credit Modification Criteria",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

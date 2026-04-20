@@ -1,0 +1,45 @@
+{
+ "add_total_row": 0,
+ "columns": [],
+ "creation": "2024-08-18 20:39:15.906357",
+ "disabled": 0,
+ "docstatus": 0,
+ "doctype": "Report",
+ "filters": [
+  {
+   "fieldname": "ulb",
+   "fieldtype": "Link",
+   "label": "ULB Code",
+   "mandatory": 1,
+   "options": "ULB",
+   "wildcard_filter": 0
+  },
+  {
+   "fieldname": "ward",
+   "fieldtype": "Link",
+   "label": "Ward",
+   "mandatory": 0,
+   "options": "Ward",
+   "wildcard_filter": 0
+  }
+ ],
+ "idx": 12,
+ "is_standard": "Yes",
+ "letterhead": null,
+ "modified": "2024-12-30 14:52:11.025281",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Water Reconnection Report",
+ "owner": "Administrator",
+ "prepared_report": 0,
+ "query": "select * \nfrom \n`tabWater Reconnection` wr",
+ "ref_doctype": "Water Reconnection",
+ "report_name": "Water Reconnection Report",
+ "report_type": "Query Report",
+ "roles": [
+  {
+   "role": "System Manager"
+  }
+ ],
+ "timeout": 0
+}

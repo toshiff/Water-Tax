@@ -1,0 +1,134 @@
+<style>
+   .billing_container {
+    width: 100%;
+    max-width: 981px;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    margin-bottom: 10px;
+    font-size: 1.5em;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+table thead {
+    background-color: #e3f2fd;
+}
+
+table th,
+table td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+table th {
+    color: #555;
+    font-weight: 600;
+}
+
+table tbody tr:hover {
+    background-color: #f5f5f5;
+}
+
+.pagination {
+    display: flex;
+    justify-content: flex-start;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.pagination button {
+    padding: 5px 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background-color: #f0f0f0;
+    cursor: pointer;
+}
+
+.pagination button.active {
+    background-color: #1976d2;
+    color: white;
+}
+
+.pagination button:hover {
+    background-color: #e0e0e0;
+}
+
+.buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+button.download,
+button.ok {
+    padding: 8px 20px;
+    border: none;
+    border-radius: 4px;
+    color: white;
+    cursor: pointer;
+    font-size: 1em;
+}
+
+button.download {
+    background-color: #1976d2;
+}
+
+button.ok {
+    background-color: #1976d2;
+}
+
+button.download:hover,
+button.ok:hover {
+    background-color: #1565c0;
+}
+
+.no-data {
+    text-align: center;
+    color: #888;
+    font-style: italic;
+    padding: 20px;
+}
+
+    </style>
+    
+    <div class="billing_container">
+        <h2>Log Detail</h2>
+        
+        <!-- Table for displaying logs -->
+        <table>
+            <thead>
+                <tr>
+                    <th>Water Connection ID</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody id="logTableBody">
+                <!-- Dynamic content will be injected here by JavaScript -->
+            </tbody>
+        </table>
+    
+        <!-- Pagination -->
+        <div class="pagination" id="pagination">
+            <button class="pagination-btn" data-limit="50">50</button>
+            <button class="pagination-btn" data-limit="100">100</button>
+            <button class="pagination-btn" data-limit="150">150</button>
+            <button class="pagination-btn" data-limit="250">250</button>
+        </div>
+    
+        <!-- Action buttons -->
+        <div class="buttons">
+            <button class="download" id="downloadBtn">Download</button>
+            <button class="ok" id="okBtn">Ok</button>
+        </div>
+    </div>
+    

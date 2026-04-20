@@ -1,0 +1,240 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-03-21 14:19:32.950810",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "water_details_section",
+  "ulb",
+  "water_id",
+  "ward",
+  "zone",
+  "colony",
+  "connection_type",
+  "column_break_kttg",
+  "application_number",
+  "old_water_id",
+  "connection_size",
+  "usage_type",
+  "usage_sub_type",
+  "applicant_details_section",
+  "consumer_name",
+  "mobile_number",
+  "property",
+  "rental",
+  "column_break_rwcd",
+  "samagra_id",
+  "address",
+  "security_deposit_details_section",
+  "deposit_amount",
+  "reference",
+  "payment_method",
+  "column_break_sfrk",
+  "returned",
+  "deposit_returned"
+ ],
+ "fields": [
+  {
+   "fieldname": "water_details_section",
+   "fieldtype": "Section Break",
+   "label": "Water Details"
+  },
+  {
+   "fieldname": "water_id",
+   "fieldtype": "Data",
+   "label": "Water Id"
+  },
+  {
+   "fieldname": "ulb",
+   "fieldtype": "Link",
+   "label": "ULB",
+   "options": "ULB"
+  },
+  {
+   "fieldname": "application_number",
+   "fieldtype": "Data",
+   "label": "Application Number"
+  },
+  {
+   "fieldname": "old_water_id",
+   "fieldtype": "Data",
+   "label": "Old Water ID"
+  },
+  {
+   "fieldname": "address",
+   "fieldtype": "Small Text",
+   "label": "Address"
+  },
+  {
+   "fieldname": "consumer_name",
+   "fieldtype": "Data",
+   "label": "Consumer Name"
+  },
+  {
+   "fieldname": "ward",
+   "fieldtype": "Data",
+   "label": "Ward"
+  },
+  {
+   "fieldname": "zone",
+   "fieldtype": "Data",
+   "label": "Zone"
+  },
+  {
+   "fieldname": "colony",
+   "fieldtype": "Data",
+   "label": "Colony"
+  },
+  {
+   "fieldname": "connection_type",
+   "fieldtype": "Data",
+   "label": "Connection Type"
+  },
+  {
+   "fieldname": "usage_type",
+   "fieldtype": "Data",
+   "label": "Usage Type"
+  },
+  {
+   "fieldname": "usage_sub_type",
+   "fieldtype": "Data",
+   "label": "Usage Sub Type"
+  },
+  {
+   "fieldname": "connection_size",
+   "fieldtype": "Data",
+   "label": "Connection Size"
+  },
+  {
+   "fieldname": "mobile_number",
+   "fieldtype": "Data",
+   "label": "Mobile Number"
+  },
+  {
+   "fieldname": "property",
+   "fieldtype": "Data",
+   "label": "Property"
+  },
+  {
+   "fieldname": "rental",
+   "fieldtype": "Data",
+   "label": "Rental"
+  },
+  {
+   "fieldname": "samagra_id",
+   "fieldtype": "Data",
+   "label": "Samagra ID"
+  },
+  {
+   "fieldname": "column_break_kttg",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "applicant_details_section",
+   "fieldtype": "Section Break",
+   "label": "Applicant Details"
+  },
+  {
+   "fieldname": "column_break_rwcd",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "security_deposit_details_section",
+   "fieldtype": "Section Break",
+   "label": "Security Deposit Details"
+  },
+  {
+   "fieldname": "deposit_amount",
+   "fieldtype": "Currency",
+   "label": "Deposit Amount"
+  },
+  {
+   "fieldname": "reference",
+   "fieldtype": "Data",
+   "label": "Reference"
+  },
+  {
+   "fieldname": "payment_method",
+   "fieldtype": "Data",
+   "label": "Payment Method"
+  },
+  {
+   "fieldname": "column_break_sfrk",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "returned",
+   "fieldtype": "Check",
+   "label": "Returned"
+  },
+  {
+   "fieldname": "deposit_returned",
+   "fieldtype": "Currency",
+   "label": "Deposit Returned"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-05-16 17:32:56.162794",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Security Deposit Log",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Water Administrator",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Water HOD",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Water CMO",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "read_only": 1,
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

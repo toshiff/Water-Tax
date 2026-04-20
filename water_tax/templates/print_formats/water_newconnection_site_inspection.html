@@ -1,0 +1,92 @@
+<style>
+    .print-format table {
+        border-collapse: collapse;
+        width: 100%;
+        table-layout: fixed;
+    }
+
+    .print-format th, .print-format td {
+        border: 1px solid black;
+        padding: 6px;
+        word-wrap: break-word;
+    }
+
+    .print-format th {
+        background-color: #f0f0f0;
+        text-align: center;
+    }
+
+    @page {
+        margin: 5px;
+    }
+
+    .print-format {
+        zoom: 0.85;
+        font-size: 12px;
+    }
+
+    .watermark-container {
+        position: relative;
+        background-image: url('/files/logo.png');
+        background-size: 500px;
+        background-repeat: no-repeat;
+        background-position: center;
+        z-index: 1;
+    }
+
+    .watermark-overlay {
+        background-color: rgba(255, 255, 255, 0.94);
+        padding: 10px;
+        z-index: 2;
+    }
+</style>
+
+{% set ulb = frappe.get_doc("ULB", doc.ulb) %}
+
+<div class="watermark-container">
+    <div class="watermark-overlay">
+        <div style="border: 2px solid black; padding: 10px;">
+            <h2 style="text-align: center;"><b>{{ _("Water Inspection Report") }}</b></h2>
+            <h3 style="text-align: center;"><b>{{ ulb.ulb_name }}</b></h3>
+            <p style="text-align: right;"><b>{{ frappe.utils.format_date(frappe.utils.today(), "dd/mm/yyyy") }}</b></p>
+
+            <!-- Inspection Detail Table -->
+            <table class="print-format">
+                <tr><th colspan="2">Inspection Detail</th></tr>
+                <tr><td style="width: 50%;">Pipe line from where the connection will be made</td><td>{{ doc.si1 or "" }}</td></tr>
+                <tr><td>Number of houses already connected to this line</td><td>{{ doc.si2 or "" }}</td></tr>
+                <tr><td>Other public taps</td><td>{{ doc.si3 or "" }}</td></tr>
+                <tr><td>Any other requirement</td><td>{{ doc.si4 or "" }}</td></tr>
+                <tr><td>Distribution details and bar pressure</td><td>{{ doc.si5 or "" }}</td></tr>
+                <tr><td>Requirement of usage</td><td>{{ doc.si6 or "" }}</td></tr>
+                <tr><td>Water measuring device</td><td>{{ doc.si7 or "" }}</td></tr>
+                <tr><td>Water house or full tap requirement: If children or calves are there, their number and age</td><td>{{ doc.si8 or "" }}</td></tr>
+                <tr><td>Whether there is proper distribution relationship or not</td><td>{{ doc.si9 or "" }}</td></tr>
+                <tr><td>Whether water is used for bathing or other purposes</td><td>{{ doc.si10 or "" }}</td></tr>
+                <tr><td>Height where water will be supplied through the tap</td><td>{{ doc.si11 or "" }}</td></tr>
+                <tr><td>How much road needs to be dug</td><td>{{ doc.si12 or "" }}</td></tr>
+            </table>
+
+            <br>
+
+            <!-- Demand Estimate Table -->
+            <table>
+                <tr><th colspan="2">Demand Estimate</th></tr>
+                <tr><td style="width: 50%;">Security Deposit</td><td>{{ doc.security_deposit or "0.0" }}</td></tr>
+                <tr><td>New Connection Charges</td><td>{{ doc.new_connection_charges or "0.0" }}</td></tr>
+                <tr><td>Meter Charges</td><td>{{ doc.meter_charges or "0.0" }}</td></tr>
+                <tr><td>Installation Charges</td><td>{{ doc.installation_charges or "0.0" }}</td></tr>
+                <tr><td>Material Charges</td><td>{{ doc.meterial_charges or "0.0" }}</td></tr>
+                <tr><td>Road Cutting Charges</td><td>{{ doc.road_cutting_charges or "0.0" }}</td></tr>
+                <tr><td>Illegal Colony Development Charges</td><td>{{ doc.illegal_colony_development_charges or "0.0" }}</td></tr>
+                <tr><td>Labour Charges</td><td>{{ doc.labor_charges or "0.0" }}</td></tr>
+                <tr><td>Other Charges</td><td>{{ doc.other_charges or "0.0" }}</td></tr>
+                <tr><td><b>Total Charges</b></td><td><b>{{ doc.total_charges or "0.0" }}</b></td></tr>
+            </table>
+
+            <p style="text-align: center; font-size: 12px; margin-top: 10px;">
+                <b>** Note: {{ _("This is a system-generated receipt/certificate; hence, the signature is not required.") }}</b>
+            </p>
+        </div>
+    </div>
+</div>

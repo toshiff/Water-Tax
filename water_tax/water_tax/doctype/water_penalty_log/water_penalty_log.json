@@ -1,0 +1,120 @@
+{
+ "actions": [],
+ "creation": "2024-11-20 18:01:42.211970",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "water_id",
+  "posting_date",
+  "month",
+  "ulb",
+  "column_break_zlbc",
+  "fiscal_year",
+  "month_from_date",
+  "status",
+  "demand_id",
+  "ref_document",
+  "section_break_cuzg",
+  "error",
+  "traceback"
+ ],
+ "fields": [
+  {
+   "fieldname": "water_id",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Water Connection",
+   "options": "Water"
+  },
+  {
+   "fieldname": "posting_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Posting Date"
+  },
+  {
+   "fieldname": "month",
+   "fieldtype": "Int",
+   "label": "Month"
+  },
+  {
+   "fieldname": "column_break_zlbc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Pending\nFailed\nSuccess"
+  },
+  {
+   "fieldname": "demand_id",
+   "fieldtype": "Data",
+   "label": "Demand"
+  },
+  {
+   "fieldname": "section_break_cuzg",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "error",
+   "fieldtype": "Small Text",
+   "label": "Error"
+  },
+  {
+   "fieldname": "traceback",
+   "fieldtype": "Code",
+   "label": "Traceback"
+  },
+  {
+   "fieldname": "fiscal_year",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Fiscal Year",
+   "options": "Fiscal Year"
+  },
+  {
+   "fieldname": "month_from_date",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Month from Date"
+  },
+  {
+   "fetch_from": "water_id.ulb",
+   "fieldname": "ulb",
+   "fieldtype": "Link",
+   "label": "ULB",
+   "options": "ULB"
+  },
+  {
+   "fieldname": "ref_document",
+   "fieldtype": "Read Only",
+   "label": "Ref Document"
+  }
+ ],
+ "in_create": 1,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-02-21 16:55:56.836804",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Water Penalty Log",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,23 @@
+{
+ "content": null,
+ "creation": "2024-12-23 12:13:17.092695",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2024-12-23 12:13:17.092695",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "return_security_depo",
+ "owner": "Administrator",
+ "page_name": "return_security_depo",
+ "roles": [
+  {
+   "role": "Water CMO"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Return Security Deposit"
+}

@@ -1,0 +1,102 @@
+
+<html>
+<head>
+    <style>
+        @media print {
+            body {
+                font-family: Arial, sans-serif;
+                margin: 0;
+                padding: 20px;
+                font-size: 10px; 
+            }
+            #header {
+                background: #D8BFD8;
+                padding: 10px;
+                text-align: center;
+                margin-bottom: 20px;
+                font-size: 18px; 
+                border-radius: 5px;
+            }
+            .table {
+                width: 100%;
+                border-collapse: collapse;
+                margin-bottom: 20px;
+                table-layout: fixed; 
+            }
+            .table th, .table td {
+                border: 1px solid #000;
+                text-align: center;
+                padding: 4px; 
+                font-size: 10px; 
+                word-wrap: break-word; 
+                white-space: normal; 
+            }
+            .table th {
+                background-color: #f2f2f2;
+                font-weight: bold;
+            }
+            .highlight {
+                background-color: #fcfbfa;
+            }
+            .clearfix::after {
+                content: "";
+                display: table;
+                clear: both;
+            }
+        }
+    </style>
+    
+</head>
+<body>
+    <p id="header">{{_('Water Charges New Connection Payment Report')}}</p>
+    <div class="clearfix" style="margin-bottom:20px;">
+        <div class="highlight" style="width:20%; float: left;">
+            <p><b>{{_('ULB: ')}}  {{transactions[0].ulb if transactions[0].ulb  else ""}}</b></p>
+        </div>
+    </div>
+    <table class="table">
+        <thead>
+            <tr>
+                <th>{{_('S. No')}}</th>
+                <th>{{_('ULB Code')}}</th>
+                <th>{{_('ULB Name')}}</th>
+                <th>{{_('Receipt No.')}}</th>
+                <th>{{_('Water ID/Application Number')}}</th>
+                <th>{{_('Consumer Name')}}</th>
+                <th>{{_('Mobile Number')}}</th>
+                <th>{{_('Collected Amount')}}</th>
+                <th>{{_('Mode of Collection')}}</th>
+                <th>{{_('Collection Date')}}</th>
+                <th>{{_('Billing  Type')}}</th>
+                <th>{{_('Collected By')}}</th>
+                <th>{{_('Ward')}}</th>
+                <th>{{_('Zone')}}</th>
+                <th>{{_('Address')}}</th>
+                <th>{{_('Remarks')}}</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for transaction in transactions %}
+            <tr>
+                <td>{{ loop.index }}</td>
+                <td>{{ (transaction.ulb) or '' }}</td>
+                <td>{{ (transaction.ulb_name) or '' }}</td>
+                <td>{{ (transaction.name) or '' }}</td>
+                <td>{{ (transaction.water_id) or '' }}</td>
+                <td>{{ (transaction.consumer_name) or 0}}</td>
+                <td>{{ (transaction.mobile_number) or '' }}</td>
+                <td>{{ "%.2f"|format(transaction.amount if transaction and transaction.amount else 0.00) }}</td>
+                <td>{{ (transaction.credit_type) or '' }}</td>
+                <td>{{ (transaction.posting_date) or '' }}</td>
+                <td>{{ (transaction.billing_type) or '' }}</td>
+                <td>{{ (transaction.created_by) or '' }}</td>
+                <td>{{ (transaction.ward) or '' }}</td>
+                <td>{{ (transaction.zone)}}</td>
+                <td>{{ (transaction.address) or '' }}</td>
+                <td>{{ (transaction.remark) or '' }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</body>
+</html>

@@ -1,0 +1,446 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "WUCD-.YY.-.######.",
+ "creation": "2024-10-29 11:13:33.009823",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "details_of_applicant_tab",
+  "ulb",
+  "water_connection",
+  "section_break_fges",
+  "details_of_applicant",
+  "address_details_tab",
+  "connection_address_section",
+  "house_no_english",
+  "colony",
+  "column_break_hfsa",
+  "locality_english",
+  "city",
+  "house_no_hindi",
+  "column_break_tksd",
+  "ward",
+  "postal_code",
+  "column_break_jufp",
+  "zone",
+  "locality_hindi",
+  "correspondence_address_section",
+  "same_as_connection_address",
+  "section_break_gtix",
+  "house_no_english_corres",
+  "colony_corres",
+  "colony_corres_name",
+  "column_break_zhvk",
+  "locality_english_corres",
+  "city_corres",
+  "column_break_yfal",
+  "ward_corres",
+  "postal_code_corres",
+  "column_break_xpyr",
+  "zone_corres",
+  "locality_hindi_corres",
+  "house_no_hindi_corres",
+  "usage_and_attachment_tab",
+  "water_connection_and_usage_details_section",
+  "property_type",
+  "property_type_name",
+  "column_break_qdtx",
+  "old_water_id",
+  "column_break_yzwt",
+  "column_break_kfjn",
+  "section_break_dveu",
+  "connection_type",
+  "connection_size",
+  "column_break_mmdy",
+  "water_usage_type",
+  "rate",
+  "column_break_sswl",
+  "water_usage_sub_type",
+  "column_break_vxps",
+  "billing_type",
+  "comments_section",
+  "remark",
+  "column_break_wzla",
+  "attachment_section",
+  "attach_document",
+  "section_break_geqj",
+  "html_term",
+  "section_break_cwtg",
+  "update_button"
+ ],
+ "fields": [
+  {
+   "fieldname": "address_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Address Details"
+  },
+  {
+   "fieldname": "usage_and_attachment_tab",
+   "fieldtype": "Tab Break",
+   "label": "Usage and Attachment"
+  },
+  {
+   "fieldname": "details_of_applicant_tab",
+   "fieldtype": "Tab Break",
+   "label": "Details of Applicant"
+  },
+  {
+   "fieldname": "connection_address_section",
+   "fieldtype": "Section Break",
+   "label": "Connection Address"
+  },
+  {
+   "fieldname": "house_no_english",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "House No ",
+   "reqd": 1
+  },
+  {
+   "fieldname": "ward",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Ward",
+   "options": "Ward",
+   "reqd": 1
+  },
+  {
+   "fieldname": "postal_code",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Postal Code",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_hfsa",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "house_no_hindi",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "in_list_view": 1,
+   "label": "House No (Hindi)"
+  },
+  {
+   "fieldname": "colony",
+   "fieldtype": "Link",
+   "label": "Colony",
+   "options": "Colony",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_tksd",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "locality_english",
+   "fieldtype": "Data",
+   "label": "Locality ",
+   "reqd": 1
+  },
+  {
+   "fieldname": "zone",
+   "fieldtype": "Link",
+   "label": "Zone",
+   "options": "Zone",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_jufp",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "locality_hindi",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Locality (Hindi)"
+  },
+  {
+   "fieldname": "city",
+   "fieldtype": "Data",
+   "label": "City",
+   "reqd": 1
+  },
+  {
+   "fieldname": "correspondence_address_section",
+   "fieldtype": "Section Break",
+   "label": "Correspondence Address"
+  },
+  {
+   "default": "0",
+   "fieldname": "same_as_connection_address",
+   "fieldtype": "Check",
+   "label": "Same as Connection Address"
+  },
+  {
+   "fieldname": "section_break_gtix",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_zhvk",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_yfal",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_xpyr",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "water_connection",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Water Connection",
+   "options": "Water"
+  },
+  {
+   "fieldname": "section_break_fges",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "details_of_applicant",
+   "fieldtype": "Table",
+   "label": "Details of Applicant",
+   "options": "Water Applicant Details"
+  },
+  {
+   "fieldname": "water_connection_and_usage_details_section",
+   "fieldtype": "Section Break",
+   "label": "Water Connection & Usage Details"
+  },
+  {
+   "depends_on": "eval: doc.__islocal",
+   "fieldname": "property_type",
+   "fieldtype": "Link",
+   "label": "Property Type",
+   "options": "Usage Type"
+  },
+  {
+   "fieldname": "column_break_qdtx",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_yzwt",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_kfjn",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "water_usage_type",
+   "fieldtype": "Link",
+   "label": "Water Usage Type",
+   "options": "Water Usage Type",
+   "reqd": 1
+  },
+  {
+   "fieldname": "water_usage_sub_type",
+   "fieldtype": "Link",
+   "label": "Water Usage Sub Type",
+   "options": "Water Usage Sub Type",
+   "reqd": 1
+  },
+  {
+   "fieldname": "connection_size",
+   "fieldtype": "Link",
+   "label": "Connection Size",
+   "options": "Water Connection Size",
+   "reqd": 1
+  },
+  {
+   "fieldname": "rate",
+   "fieldtype": "Float",
+   "label": "Rate",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "billing_type",
+   "fieldtype": "Link",
+   "label": "Billing Type",
+   "options": "Water Billing Type"
+  },
+  {
+   "fieldname": "comments_section",
+   "fieldtype": "Section Break",
+   "label": "Comments"
+  },
+  {
+   "fieldname": "remark",
+   "fieldtype": "Small Text",
+   "label": "Remark",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_wzla",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "Supported Formats: .jpg, .png, .svg, .pdf | Max File Size: 10MB",
+   "fieldname": "attachment_section",
+   "fieldtype": "Section Break",
+   "label": "Attachment"
+  },
+  {
+   "fieldname": "attach_document",
+   "fieldtype": "Attach",
+   "label": "Attach Document",
+   "reqd": 1
+  },
+  {
+   "fieldname": "section_break_geqj",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "html_term",
+   "fieldtype": "HTML",
+   "label": "HTML Term"
+  },
+  {
+   "fieldname": "section_break_cwtg",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "update_button",
+   "fieldtype": "HTML",
+   "label": "Update Button"
+  },
+  {
+   "fieldname": "house_no_english_corres",
+   "fieldtype": "Data",
+   "label": "House No ",
+   "reqd": 1
+  },
+  {
+   "fieldname": "ward_corres",
+   "fieldtype": "Data",
+   "label": "Ward",
+   "reqd": 1
+  },
+  {
+   "fieldname": "postal_code_corres",
+   "fieldtype": "Data",
+   "label": "Postal Code",
+   "reqd": 1
+  },
+  {
+   "fieldname": "house_no_hindi_corres",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "House No (Hindi)"
+  },
+  {
+   "depends_on": "eval:!doc.same_as_connection_address\n",
+   "fieldname": "colony_corres",
+   "fieldtype": "Data",
+   "label": "Colony",
+   "reqd": 1
+  },
+  {
+   "fieldname": "locality_english_corres",
+   "fieldtype": "Data",
+   "label": "Locality ",
+   "reqd": 1
+  },
+  {
+   "fieldname": "zone_corres",
+   "fieldtype": "Data",
+   "label": "Zone",
+   "reqd": 1
+  },
+  {
+   "fieldname": "locality_hindi_corres",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Locality (Hindi)"
+  },
+  {
+   "fieldname": "city_corres",
+   "fieldtype": "Data",
+   "label": "City",
+   "reqd": 1
+  },
+  {
+   "fieldname": "ulb",
+   "fieldtype": "Link",
+   "label": "ULB",
+   "options": "ULB",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval: !doc.__islocal",
+   "fetch_from": "property_type.usage_type_name",
+   "fieldname": "property_type_name",
+   "fieldtype": "Data",
+   "label": "Property Type"
+  },
+  {
+   "fieldname": "connection_type",
+   "fieldtype": "Link",
+   "label": "Connection Type",
+   "options": "Water Connection Type",
+   "reqd": 1
+  },
+  {
+   "depends_on": "eval:doc.same_as_connection_address==1",
+   "fetch_from": "colony.colony",
+   "fieldname": "colony_corres_name",
+   "fieldtype": "Data",
+   "label": "Colony",
+   "reqd": 1
+  },
+  {
+   "fieldname": "section_break_dveu",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_mmdy",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_sswl",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_vxps",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "old_water_id",
+   "fieldtype": "Data",
+   "label": "Old Water ID"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-05-20 14:45:00.958959",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Update Consumer Details",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

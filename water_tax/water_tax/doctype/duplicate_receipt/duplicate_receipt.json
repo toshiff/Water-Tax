@@ -1,0 +1,147 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-08-07 13:49:37.924250",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "receipt_type",
+  "search_criteria_section",
+  "ulb",
+  "receipt_no",
+  "column_break_efyw",
+  "water_connection_id",
+  "year",
+  "column_break_pudw",
+  "application_number",
+  "month",
+  "column_break_qley",
+  "mobile_no",
+  "section_break_znxp",
+  "buttons_html",
+  "section_break_sxdy",
+  "consumer_details",
+  "section_break_gxtn",
+  "download_button"
+ ],
+ "fields": [
+  {
+   "fieldname": "search_criteria_section",
+   "fieldtype": "Section Break",
+   "label": "Search Criteria"
+  },
+  {
+   "fieldname": "ulb",
+   "fieldtype": "Link",
+   "label": "ULB",
+   "options": "ULB"
+  },
+  {
+   "fieldname": "column_break_efyw",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_pudw",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "receipt_no",
+   "fieldtype": "Data",
+   "label": "Receipt No."
+  },
+  {
+   "fieldname": "column_break_qley",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "mobile_no",
+   "fieldtype": "Data",
+   "label": "Mobile No"
+  },
+  {
+   "fieldname": "section_break_znxp",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "section_break_sxdy",
+   "fieldtype": "Section Break",
+   "label": "Search Result"
+  },
+  {
+   "fieldname": "receipt_type",
+   "fieldtype": "Select",
+   "label": "Receipt Type",
+   "options": "Water Connection\nNew Charges"
+  },
+  {
+   "fieldname": "water_connection_id",
+   "fieldtype": "Link",
+   "label": "Water Connection ID",
+   "options": "Water Connection"
+  },
+  {
+   "fieldname": "year",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Year",
+   "options": "2024-2025\n2023-2024",
+   "reqd": 1
+  },
+  {
+   "fieldname": "application_number",
+   "fieldtype": "Data",
+   "label": "Application Number"
+  },
+  {
+   "fieldname": "month",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Month",
+   "options": "January\nFebruary\nMarch\nApril\nMay\nJune\nJuly\nAugust\nSeptember\nOctober\nNovember\nDecember",
+   "reqd": 1
+  },
+  {
+   "fieldname": "buttons_html",
+   "fieldtype": "HTML",
+   "label": "Buttons HTML"
+  },
+  {
+   "fieldname": "consumer_details",
+   "fieldtype": "Table",
+   "label": "Consumer Details",
+   "options": "Duplicate Receipt Consumer Details"
+  },
+  {
+   "fieldname": "section_break_gxtn",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "download_button",
+   "fieldtype": "HTML",
+   "label": "Download Button"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2024-08-20 15:13:08.543347",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Duplicate Receipt",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

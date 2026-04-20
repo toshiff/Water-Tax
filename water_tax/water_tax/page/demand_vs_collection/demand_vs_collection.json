@@ -1,0 +1,29 @@
+{
+ "content": null,
+ "creation": "2024-11-08 15:26:19.743698",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2025-05-05 17:03:01.926879",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "demand-vs-collection",
+ "owner": "Administrator",
+ "page_name": "demand-vs-collection",
+ "roles": [
+  {
+   "role": "Water CMO"
+  },
+  {
+   "role": "Water Accountant"
+  },
+  {
+   "role": "Water HOD"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Demand vs Collection"
+}

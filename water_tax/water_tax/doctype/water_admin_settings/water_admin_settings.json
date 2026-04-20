@@ -1,0 +1,83 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-01-07 15:05:13.935905",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "enable_finance_impact",
+  "bill_print_from_mis_summary",
+  "update_mis_log",
+  "create_water_bill_in_demand_job",
+  "column_break_igcm",
+  "enable_katta_posting_for_all_ulb",
+  "enable_katta_posting_for_specific_ulb"
+ ],
+ "fields": [
+  {
+   "default": "0",
+   "fieldname": "enable_finance_impact",
+   "fieldtype": "Check",
+   "label": "Enable Finance Impact"
+  },
+  {
+   "default": "0",
+   "fieldname": "bill_print_from_mis_summary",
+   "fieldtype": "Check",
+   "label": "Bill Print From MIS Summary"
+  },
+  {
+   "default": "0",
+   "fieldname": "update_mis_log",
+   "fieldtype": "Check",
+   "label": "Update MIS Log"
+  },
+  {
+   "fieldname": "column_break_igcm",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "description": "If enabled, Katta posting will apply to all ULBs, overriding individual configurations.",
+   "fieldname": "enable_katta_posting_for_all_ulb",
+   "fieldtype": "Check",
+   "label": "Enable Katta Posting for all ULB"
+  },
+  {
+   "default": "0",
+   "description": "If enabled, activate Katta posting from <b>'ULB Wise Water Charges Configuration'.</b>",
+   "fieldname": "enable_katta_posting_for_specific_ulb",
+   "fieldtype": "Check",
+   "label": "Enable Katta Posting for specific ULB"
+  },
+  {
+   "default": "0",
+   "fieldname": "create_water_bill_in_demand_job",
+   "fieldtype": "Check",
+   "label": "Create Water Bill In Demand Job"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2025-05-09 22:31:01.097484",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Water Admin Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

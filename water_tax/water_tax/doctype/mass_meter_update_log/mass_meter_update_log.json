@@ -1,0 +1,123 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "MMU-.######",
+ "creation": "2025-02-07 19:03:54.840548",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "meter_reading_details_section",
+  "ulb",
+  "column_break_lknd",
+  "month",
+  "column_break_gpnk",
+  "bill_year",
+  "column_break_wjwc",
+  "status",
+  "section_break_jqeu",
+  "processed_water_id",
+  "column_break_wcnb",
+  "failed_water_id"
+ ],
+ "fields": [
+  {
+   "fieldname": "meter_reading_details_section",
+   "fieldtype": "Section Break",
+   "label": "Billing Details"
+  },
+  {
+   "fieldname": "bill_year",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Bill Year",
+   "options": "Fiscal Year",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_lknd",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "month",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Month",
+   "options": "\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n12",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_gpnk",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_wjwc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_jqeu",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "processed_water_id",
+   "fieldtype": "JSON",
+   "label": "Processed Water ID",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_wcnb",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "failed_water_id",
+   "fieldtype": "JSON",
+   "label": "Failed Water ID",
+   "read_only": 1
+  },
+  {
+   "fieldname": "ulb",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Ulb",
+   "options": "ULB",
+   "read_only": 1
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Status",
+   "options": "Pending\nCompleted",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-02-11 17:08:33.837638",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Mass Meter Update Log",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,186 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-07-11 17:46:57.831136",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "column_break_eite",
+  "usage_type",
+  "water_sub_usage_type",
+  "connection_size",
+  "penalty_type",
+  "start_date",
+  "serial_number",
+  "is_fixed",
+  "description",
+  "column_break_tdvb",
+  "connection_type",
+  "billing_type",
+  "type",
+  "end_date",
+  "fixed_value",
+  "percentage_value",
+  "minimum_amount_metered",
+  "meter_unit"
+ ],
+ "fields": [
+  {
+   "columns": 1,
+   "fieldname": "connection_type",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Connection Type",
+   "options": "Water Connection Type",
+   "search_index": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "connection_size",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Connection Size",
+   "options": "Water Connection Size",
+   "search_index": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "billing_type",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Billing Type",
+   "options": "Water Billing Type",
+   "search_index": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Type",
+   "options": "Fee\nPenalty\nCharge",
+   "search_index": 1
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Small Text",
+   "label": "Description"
+  },
+  {
+   "columns": 1,
+   "fieldname": "start_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Start Date",
+   "search_index": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "end_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "End Date",
+   "search_index": 1
+  },
+  {
+   "columns": 1,
+   "default": "1",
+   "fieldname": "is_fixed",
+   "fieldtype": "Check",
+   "in_standard_filter": 1,
+   "label": "Is Fixed"
+  },
+  {
+   "columns": 1,
+   "fieldname": "fixed_value",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Fixed Value",
+   "search_index": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "percentage_value",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Percentage Value",
+   "search_index": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "column_break_eite",
+   "fieldtype": "Column Break"
+  },
+  {
+   "columns": 1,
+   "fieldname": "usage_type",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Usage Type",
+   "options": "Water Usage Type",
+   "search_index": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "water_sub_usage_type",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Usage Sub Type",
+   "options": "Water Usage Sub Type",
+   "search_index": 1
+  },
+  {
+   "depends_on": "eval:doc.type === \"Penalty\"",
+   "fieldname": "penalty_type",
+   "fieldtype": "Select",
+   "label": "Penalty Type",
+   "options": "Simple\nRepeat\nCumulative\nPer Day",
+   "search_index": 1
+  },
+  {
+   "fieldname": "serial_number",
+   "fieldtype": "Data",
+   "label": "Serial Number.",
+   "search_index": 1
+  },
+  {
+   "fieldname": "column_break_tdvb",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0.00",
+   "depends_on": "eval: doc.billing_type == \"Metered\"",
+   "description": "Minimum Amount will be added to the Amount calculated based on meter unit. ",
+   "fieldname": "minimum_amount_metered",
+   "fieldtype": "Float",
+   "label": "Minimum Amount (Metered)",
+   "mandatory_depends_on": "eval: doc.billing_type == \"Metered\"",
+   "precision": "2",
+   "read_only_depends_on": "eval: doc.billing_type != \"Metered\""
+  },
+  {
+   "default": "liter(L)",
+   "depends_on": "eval: doc.billing_type == \"Metered\"",
+   "description": "Single Unit of meter will be counted as selected, Please enter Meter rate in fixed value",
+   "fieldname": "meter_unit",
+   "fieldtype": "Select",
+   "label": "Meter Unit",
+   "mandatory_depends_on": "eval: doc.billing_type == \"Metered\"",
+   "options": "kiloliter(KL)\nliter(L)",
+   "read_only_depends_on": "eval: doc.billing_type != \"Metered\""
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-06-11 16:18:33.699540",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Water Tax Rate",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

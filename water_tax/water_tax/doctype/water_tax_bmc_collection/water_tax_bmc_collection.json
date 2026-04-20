@@ -1,0 +1,245 @@
+{
+ "actions": [],
+ "creation": "2025-05-23 15:18:28.130257",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_vrfl",
+  "ward",
+  "column_break_wneu",
+  "zone",
+  "section_break_qpyc",
+  "cp_amt",
+  "op_amt",
+  "ps_amt",
+  "pb_amt",
+  "pq_amt",
+  "wp_amt",
+  "mp_amt",
+  "bk_cnt",
+  "bc_cnt",
+  "pc_cnt",
+  "qr_cnt",
+  "bs_cnt",
+  "mp_cnt",
+  "column_break_ntah",
+  "bk_amt",
+  "bc_amt",
+  "qr_amt",
+  "pc_amt",
+  "bs_amt",
+  "ep_amt",
+  "cp_cnt",
+  "op_cnt",
+  "ps_cnt",
+  "pb_cnt",
+  "pq_cnt",
+  "wp_cnt",
+  "ep_cnt"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_vrfl",
+   "fieldtype": "Section Break",
+   "read_only": 1
+  },
+  {
+   "fieldname": "ward",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Ward",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_wneu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "zone",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Zone",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_qpyc",
+   "fieldtype": "Section Break",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cp_amt",
+   "fieldtype": "Currency",
+   "label": "CP_Amt",
+   "read_only": 1
+  },
+  {
+   "fieldname": "op_amt",
+   "fieldtype": "Currency",
+   "label": "OP_Amt",
+   "read_only": 1
+  },
+  {
+   "fieldname": "ps_amt",
+   "fieldtype": "Currency",
+   "label": "PS_Amt",
+   "read_only": 1
+  },
+  {
+   "fieldname": "pb_amt",
+   "fieldtype": "Currency",
+   "label": "PB_Amt",
+   "read_only": 1
+  },
+  {
+   "fieldname": "pq_amt",
+   "fieldtype": "Currency",
+   "label": "PQ_Amt",
+   "read_only": 1
+  },
+  {
+   "fieldname": "wp_amt",
+   "fieldtype": "Currency",
+   "label": "WP_Amt",
+   "read_only": 1
+  },
+  {
+   "fieldname": "mp_amt",
+   "fieldtype": "Currency",
+   "label": "MP_Amt",
+   "read_only": 1
+  },
+  {
+   "fieldname": "bk_cnt",
+   "fieldtype": "Int",
+   "label": "BK_Cnt",
+   "read_only": 1
+  },
+  {
+   "fieldname": "bc_cnt",
+   "fieldtype": "Int",
+   "label": "BC_Cnt",
+   "read_only": 1
+  },
+  {
+   "fieldname": "pc_cnt",
+   "fieldtype": "Int",
+   "label": "PC_Cnt",
+   "read_only": 1
+  },
+  {
+   "fieldname": "qr_cnt",
+   "fieldtype": "Int",
+   "label": "QR_Cnt",
+   "read_only": 1
+  },
+  {
+   "fieldname": "bs_cnt",
+   "fieldtype": "Int",
+   "label": "BS_Cnt",
+   "read_only": 1
+  },
+  {
+   "fieldname": "mp_cnt",
+   "fieldtype": "Int",
+   "label": "MP_Cnt",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_ntah",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "bk_amt",
+   "fieldtype": "Currency",
+   "label": "BK_Amt",
+   "read_only": 1
+  },
+  {
+   "fieldname": "bc_amt",
+   "fieldtype": "Currency",
+   "label": "BC_Amt",
+   "read_only": 1
+  },
+  {
+   "fieldname": "qr_amt",
+   "fieldtype": "Currency",
+   "label": "QR_Amt",
+   "read_only": 1
+  },
+  {
+   "fieldname": "pc_amt",
+   "fieldtype": "Currency",
+   "label": "PC_Amt",
+   "read_only": 1
+  },
+  {
+   "fieldname": "bs_amt",
+   "fieldtype": "Currency",
+   "label": "BS_Amt",
+   "read_only": 1
+  },
+  {
+   "fieldname": "ep_amt",
+   "fieldtype": "Currency",
+   "label": "EP_Amt",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cp_cnt",
+   "fieldtype": "Int",
+   "label": "CP_Cnt",
+   "read_only": 1
+  },
+  {
+   "fieldname": "op_cnt",
+   "fieldtype": "Int",
+   "label": "OP_Cnt",
+   "read_only": 1
+  },
+  {
+   "fieldname": "ps_cnt",
+   "fieldtype": "Int",
+   "label": "PS_Cnt",
+   "read_only": 1
+  },
+  {
+   "fieldname": "pb_cnt",
+   "fieldtype": "Int",
+   "label": "PB_Cnt",
+   "read_only": 1
+  },
+  {
+   "fieldname": "pq_cnt",
+   "fieldtype": "Int",
+   "label": "PQ_Cnt",
+   "read_only": 1
+  },
+  {
+   "fieldname": "wp_cnt",
+   "fieldtype": "Int",
+   "label": "WP_Cnt",
+   "read_only": 1
+  },
+  {
+   "fieldname": "ep_cnt",
+   "fieldtype": "Int",
+   "label": "EP_Cnt",
+   "read_only": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-05-23 15:18:28.130257",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Water Tax BMC Collection",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

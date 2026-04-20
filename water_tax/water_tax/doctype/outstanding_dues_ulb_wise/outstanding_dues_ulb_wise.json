@@ -1,0 +1,83 @@
+{
+ "actions": [],
+ "creation": "2025-01-08 17:26:50.408621",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "ulb_details_section",
+  "ulb",
+  "mis_file_generation_status",
+  "column_break_yafa",
+  "posting_date",
+  "demand_report"
+ ],
+ "fields": [
+  {
+   "fieldname": "ulb_details_section",
+   "fieldtype": "Section Break",
+   "label": "ULB Details"
+  },
+  {
+   "fieldname": "ulb",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "ULB",
+   "options": "ULB"
+  },
+  {
+   "fieldname": "column_break_yafa",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "posting_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Posting Date"
+  },
+  {
+   "default": "Not Generated",
+   "fieldname": "mis_file_generation_status",
+   "fieldtype": "Select",
+   "label": "MIS File Generation Status",
+   "options": "Not Generated\nCompleted\nFailed",
+   "read_only": 1
+  },
+  {
+   "depends_on": "demand_report",
+   "fieldname": "demand_report",
+   "fieldtype": "Attach",
+   "label": "Demand Report"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [
+  {
+   "link_doctype": "Water Tax Error Log",
+   "link_fieldname": "reference_name"
+  }
+ ],
+ "modified": "2025-07-02 15:57:18.442308",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Outstanding Dues ULB Wise",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

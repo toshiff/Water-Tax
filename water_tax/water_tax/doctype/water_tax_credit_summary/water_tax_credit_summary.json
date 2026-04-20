@@ -1,0 +1,151 @@
+{
+ "actions": [],
+ "creation": "2025-08-01 18:04:49.906909",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "general_information_section",
+  "enable",
+  "ulb",
+  "ulb_name",
+  "division",
+  "division_name",
+  "column_break_shws",
+  "assessment_year",
+  "collection_date",
+  "district",
+  "district_name",
+  "section_break_cexb",
+  "credit_type",
+  "amount",
+  "column_break_quvb",
+  "cashdesk_collection"
+ ],
+ "fields": [
+  {
+   "fieldname": "ulb",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "ULB",
+   "options": "ULB",
+   "search_index": 1
+  },
+  {
+   "fieldname": "column_break_shws",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "ulb.ulb_name",
+   "fieldname": "ulb_name",
+   "fieldtype": "Data",
+   "label": "ULB Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "credit_type",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Credit Type "
+  },
+  {
+   "fieldname": "assessment_year",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Assessment Year ",
+   "options": "Fiscal Year"
+  },
+  {
+   "fieldname": "amount",
+   "fieldtype": "Currency",
+   "label": "Amount"
+  },
+  {
+   "default": "0",
+   "fieldname": "enable",
+   "fieldtype": "Check",
+   "label": "Enable"
+  },
+  {
+   "fieldname": "collection_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Collection Date"
+  },
+  {
+   "fieldname": "cashdesk_collection",
+   "fieldtype": "Currency",
+   "label": "Cashdesk Collection"
+  },
+  {
+   "fieldname": "section_break_cexb",
+   "fieldtype": "Section Break",
+   "label": "Collection Details"
+  },
+  {
+   "fieldname": "column_break_quvb",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "ulb.division",
+   "fieldname": "division",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Division",
+   "options": "Division"
+  },
+  {
+   "fetch_from": "ulb.district",
+   "fieldname": "district",
+   "fieldtype": "Link",
+   "label": "District",
+   "options": "District"
+  },
+  {
+   "fieldname": "general_information_section",
+   "fieldtype": "Section Break",
+   "label": "General Information"
+  },
+  {
+   "fetch_from": "division.division_name",
+   "fieldname": "division_name",
+   "fieldtype": "Data",
+   "label": "Division Name",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "district.district_name",
+   "fieldname": "district_name",
+   "fieldtype": "Data",
+   "label": "District Name",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-08-05 14:38:04.769256",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Water Tax Credit Summary",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Water Administrator",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

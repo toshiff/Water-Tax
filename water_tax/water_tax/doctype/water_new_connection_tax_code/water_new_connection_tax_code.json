@@ -1,0 +1,56 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-12-17 16:39:57.804891",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "water_charges_component_code",
+  "gl_code_credit",
+  "water_charges_code_description",
+  "water_charges_code_description_hindi"
+ ],
+ "fields": [
+  {
+   "fieldname": "water_charges_component_code",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Water Charges Component Code",
+   "options": "\nSecurity Deposit\nNew Connection Charges\nMeter Charges\nInstallation Charges\nMaterial Charges\nRoad Cutting Charges\nIllegal Colony Development Charges\nLabor Charges\nOther Charges",
+   "reqd": 1
+  },
+  {
+   "fieldname": "water_charges_code_description",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Water Charges Code Description",
+   "reqd": 1
+  },
+  {
+   "fieldname": "water_charges_code_description_hindi",
+   "fieldtype": "Data",
+   "label": "Water Charges Code Description Hindi"
+  },
+  {
+   "fieldname": "gl_code_credit",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "GL Code Credit",
+   "options": "Account",
+   "reqd": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2024-12-17 19:16:08.253455",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Water New Connection Tax Code",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

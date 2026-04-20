@@ -1,0 +1,145 @@
+{
+ "actions": [],
+ "creation": "2024-12-04 12:48:41.847107",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "ulb",
+  "create_penalty",
+  "column_break_azyy",
+  "month",
+  "column_break_nctu",
+  "posting_date",
+  "column_break_qewc",
+  "assessment_year",
+  "section_break_uoyn",
+  "total_consumer",
+  "column_break_xmqh",
+  "total_penalty_done",
+  "column_break_ennr",
+  "total_penalty_pending"
+ ],
+ "fields": [
+  {
+   "fieldname": "ulb",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "ULB",
+   "options": "ULB",
+   "reqd": 1
+  },
+  {
+   "fieldname": "posting_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Posting Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_azyy",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "month",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Month",
+   "options": "\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_nctu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_uoyn",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "total_consumer",
+   "fieldtype": "Float",
+   "label": "Total Consumer",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_xmqh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "total_penalty_done",
+   "fieldtype": "Float",
+   "hidden": 1,
+   "label": "Total Penalty Done",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_ennr",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "total_penalty_pending",
+   "fieldtype": "Float",
+   "hidden": 1,
+   "label": "Total Penalty Pending",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "create_penalty",
+   "fieldtype": "Button",
+   "label": "Create Penalty"
+  },
+  {
+   "fieldname": "column_break_qewc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "assessment_year",
+   "fieldtype": "Link",
+   "label": "Assessment Year",
+   "options": "Fiscal Year",
+   "reqd": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [
+  {
+   "link_doctype": "Water Tax Error Log",
+   "link_fieldname": "reference_name"
+  },
+  {
+   "link_doctype": "Water Penalty Log",
+   "link_fieldname": "ref_document"
+  },
+  {
+   "group": "Job Logs",
+   "link_doctype": "Water Penalty Job Log",
+   "link_fieldname": "demand_billing_document"
+  }
+ ],
+ "modified": "2025-05-06 12:10:41.313426",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Demand Penalty ULB Wise",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

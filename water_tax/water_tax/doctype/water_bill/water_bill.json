@@ -1,0 +1,326 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-02-14 15:50:37.975121",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "water_details_section",
+  "bill_no",
+  "ulb",
+  "water_id",
+  "old_water_id",
+  "reversed",
+  "column_break_geng",
+  "month",
+  "assessment_year",
+  "active",
+  "to_rename",
+  "use_deferred_autoname",
+  "section_break_tuxz",
+  "bill_date",
+  "consumer_name",
+  "aadhar_number",
+  "mobile_number",
+  "billing_type",
+  "connection_size",
+  "connection_type",
+  "colony",
+  "surcharge_note",
+  "surcharge_percentage",
+  "surcharge_fixed",
+  "column_break_xqvz",
+  "due_date",
+  "address",
+  "meter_consumption",
+  "meter_number",
+  "current_reading",
+  "previous_reading",
+  "ward",
+  "zone",
+  "water_usage_type",
+  "water_usage_sub_type",
+  "section_break_dhgp",
+  "current_fees",
+  "arrear_fees",
+  "current_fees_paid",
+  "column_break_uhoc",
+  "current_penalty",
+  "arrear_penalty",
+  "current_penalty_paid",
+  "advance"
+ ],
+ "fields": [
+  {
+   "fieldname": "water_details_section",
+   "fieldtype": "Section Break",
+   "label": "Water Details"
+  },
+  {
+   "fieldname": "ulb",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "ULB",
+   "options": "ULB",
+   "search_index": 1
+  },
+  {
+   "fieldname": "water_id",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Water ID",
+   "options": "Water",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "column_break_geng",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "reversed",
+   "fieldtype": "Check",
+   "label": "reversed",
+   "search_index": 1
+  },
+  {
+   "fieldname": "month",
+   "fieldtype": "Select",
+   "label": "Month",
+   "options": "1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12",
+   "search_index": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "active",
+   "fieldtype": "Check",
+   "label": "Active",
+   "search_index": 1
+  },
+  {
+   "fieldname": "section_break_dhgp",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "current_fees",
+   "fieldtype": "Currency",
+   "label": "Current Fees",
+   "search_index": 1
+  },
+  {
+   "fieldname": "arrear_fees",
+   "fieldtype": "Currency",
+   "label": "Arrear Fees",
+   "search_index": 1
+  },
+  {
+   "fieldname": "column_break_uhoc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "current_penalty",
+   "fieldtype": "Currency",
+   "label": "Current Penalty",
+   "search_index": 1
+  },
+  {
+   "fieldname": "arrear_penalty",
+   "fieldtype": "Currency",
+   "label": "Arrear Penalty",
+   "search_index": 1
+  },
+  {
+   "fieldname": "current_fees_paid",
+   "fieldtype": "Currency",
+   "label": "Current Fees Paid",
+   "search_index": 1
+  },
+  {
+   "fieldname": "current_penalty_paid",
+   "fieldtype": "Currency",
+   "label": "Current Penalty Paid",
+   "search_index": 1
+  },
+  {
+   "fieldname": "section_break_tuxz",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "bill_date",
+   "fieldtype": "Date",
+   "label": "Bill Date"
+  },
+  {
+   "fieldname": "consumer_name",
+   "fieldtype": "Data",
+   "label": "Consumer Name"
+  },
+  {
+   "fieldname": "aadhar_number",
+   "fieldtype": "Data",
+   "label": "Aadhar Number"
+  },
+  {
+   "fieldname": "mobile_number",
+   "fieldtype": "Data",
+   "label": "Mobile Number"
+  },
+  {
+   "fieldname": "billing_type",
+   "fieldtype": "Data",
+   "label": "Billing Type"
+  },
+  {
+   "fieldname": "column_break_xqvz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "due_date",
+   "fieldtype": "Date",
+   "label": "Due Date"
+  },
+  {
+   "fieldname": "address",
+   "fieldtype": "Small Text",
+   "label": "Address"
+  },
+  {
+   "fieldname": "meter_consumption",
+   "fieldtype": "Data",
+   "label": "Meter Consumption"
+  },
+  {
+   "fieldname": "connection_size",
+   "fieldtype": "Data",
+   "label": "Connection Size"
+  },
+  {
+   "fieldname": "connection_type",
+   "fieldtype": "Data",
+   "label": "Connection Type"
+  },
+  {
+   "fieldname": "ward",
+   "fieldtype": "Data",
+   "label": "Ward"
+  },
+  {
+   "fieldname": "zone",
+   "fieldtype": "Data",
+   "label": "Zone"
+  },
+  {
+   "fieldname": "colony",
+   "fieldtype": "Data",
+   "label": "Colony"
+  },
+  {
+   "fieldname": "assessment_year",
+   "fieldtype": "Link",
+   "label": "Assessment Year",
+   "options": "Fiscal Year",
+   "search_index": 1
+  },
+  {
+   "fetch_from": "water_id.water_usage_type",
+   "fieldname": "water_usage_type",
+   "fieldtype": "Read Only",
+   "label": "Water Usage Type"
+  },
+  {
+   "fetch_from": "water_id.water_usage_sub_type",
+   "fieldname": "water_usage_sub_type",
+   "fieldtype": "Read Only",
+   "label": "Water Usage Sub Type"
+  },
+  {
+   "fieldname": "meter_number",
+   "fieldtype": "Data",
+   "label": "Meter Number"
+  },
+  {
+   "fieldname": "current_reading",
+   "fieldtype": "Data",
+   "label": "Current Reading"
+  },
+  {
+   "fieldname": "previous_reading",
+   "fieldtype": "Data",
+   "label": "Previous Reading"
+  },
+  {
+   "default": "0",
+   "fieldname": "to_rename",
+   "fieldtype": "Check",
+   "label": "To rename"
+  },
+  {
+   "default": "0",
+   "fieldname": "use_deferred_autoname",
+   "fieldtype": "Check",
+   "label": "Use Deferred Autoname"
+  },
+  {
+   "fieldname": "bill_no",
+   "fieldtype": "Data",
+   "label": "Bill number"
+  },
+  {
+   "fieldname": "old_water_id",
+   "fieldtype": "Data",
+   "label": "Old Water Id"
+  },
+  {
+   "fieldname": "surcharge_note",
+   "fieldtype": "Data",
+   "label": "Surcharge Note"
+  },
+  {
+   "fieldname": "advance",
+   "fieldtype": "Currency",
+   "label": "Advance Paid"
+  },
+  {
+   "default": "0",
+   "fieldname": "surcharge_percentage",
+   "fieldtype": "Check",
+   "label": "Surcharge Percentage",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "surcharge_fixed",
+   "fieldtype": "Check",
+   "label": "Surcharge Fixed",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-06-11 14:58:21.957666",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Water Bill",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

@@ -1,0 +1,96 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-03-25 17:24:05.737114",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "correction_details_section",
+  "ulb",
+  "posting_date",
+  "column_break_spti",
+  "correction_type",
+  "repost_status",
+  "status_section",
+  "correction_item"
+ ],
+ "fields": [
+  {
+   "fieldname": "correction_details_section",
+   "fieldtype": "Section Break",
+   "label": "Correction Details"
+  },
+  {
+   "fieldname": "ulb",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "ULB",
+   "options": "ULB"
+  },
+  {
+   "default": "Today",
+   "fieldname": "posting_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Posting Date"
+  },
+  {
+   "fieldname": "column_break_spti",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Missing Connection Correction",
+   "fieldname": "correction_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Correction Type",
+   "options": "Missing Connection Correction",
+   "read_only": 1
+  },
+  {
+   "default": "Pending",
+   "fieldname": "repost_status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Repost Status",
+   "options": "\nPending\nQueued\nFailed\nCompleted",
+   "read_only": 1
+  },
+  {
+   "fieldname": "status_section",
+   "fieldtype": "Section Break",
+   "label": "Correction Items"
+  },
+  {
+   "fieldname": "correction_item",
+   "fieldtype": "Table",
+   "label": "Correction Item",
+   "options": "Missing Connection Correction Items"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-03-25 17:28:57.530486",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Missing Connection Correction Tool",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

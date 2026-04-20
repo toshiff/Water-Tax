@@ -1,0 +1,127 @@
+<style>
+    .certificate {
+    max-width: 100%;
+    max-height:100%;
+    margin: 0 auto;
+    padding: 20px;
+    border: 1px solid #000;
+    font-size:12;
+}
+.certificate-header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+.certificate-header h1 {
+    font-size: 1.5em;
+    margin: 0;
+}
+.certificate-header .date {
+    text-align: right;
+    font-size: 1em;
+    margin-top: 5px;
+}
+.certificate-title {
+    text-align: center;
+    margin: 20px 0;
+    font-size: 1.3em;
+    text-decoration: underline;
+}
+.certificate-content {
+    margin-bottom: 20px;
+    font-size: 13px;
+}
+.certificate-content strong {
+    font-weight: bold;
+}
+.highlight {
+    font-weight: bold;
+    color: #201b1b; /* Highlight text in red */
+}
+.footer {
+    margin-top: 20px;
+    font-size: 0.9em;
+    text-align: center;
+    color: #0e0d0d
+}
+.watermark-container {
+    position: relative;
+    background-image: url('/files/logo.png'); /* Adjust the path as needed */
+    background-size: 510px;
+    background-repeat: no-repeat;
+    background-position: center;
+    opacity: 1;
+    z-index: 1;
+}
+
+.watermark-overlay {
+    position: relative;
+    z-index: 2;
+    background-color: rgba(255, 255, 255, 0.8); /* Semi-transparent white background */
+    padding: 10px;
+}
+
+
+</style>
+
+
+
+{% set obj = frappe.get_doc("Water Applicant Details", {'parent': doc.name}) if frappe.db.exists("Water Applicant Details", {'parent': doc.name}) else None %}
+{% set ulb_name = frappe.db.get_value("ULB", doc.ulb, "ulb_name") %}
+{% set colony = frappe.db.get_value("Colony", doc.colony, "colony") %}
+
+
+<div class="watermark-container">
+    <div class="watermark-overlay">
+        
+  <div class="certificate" style="border: 2px solid black; padding: 20px; border-radius: 10px; margin: 20px;">
+    <div class="certificate-header">
+        <br>
+        <h1><strong>{{ ulb_name if ulb_name else "N/A" }}</strong></h1><br><br>
+    <div style="display: flex; justify-content: space-between; align-items: center; margin: 0 10px;">
+        <table style="width: 100%; margin-bottom: 10px; font-size: 13px;">
+            <tr>
+                <td style="text-align: left;">
+                    <strong>{{ _("Certificate No.") }}</strong> {{ _("NOC") }}{{ doc.name }}
+                </td>
+                <td style="text-align: right;">
+                    <strong>{{ _("Date:") }}</strong> {{ frappe.utils.formatdate(frappe.utils.today(), "dd.MM.yyyy") }}
+                </td>
+            </tr>
+        </table>        
+    
+</div>
+
+    </div>
+    <div class="certificate-title"><strong>{{ _("No Dues Certificate")}}</strong></div>
+
+    <div class="certificate-content">
+        <p>This certifies that  <strong>{{ obj.applicant_name_english if obj else "" }}</strong> is registered on the <strong>e-nagar palika</strong> portal with the address <span class="highlight">
+            {{_("Zone-")}}{{doc.zone if doc.zone else ""}}, {{_("Ward-")}} {{doc.ward if doc.ward else ""}}, {{_("H/No.")}} {{doc.house_no_english if doc.house_no_english else ""}}, {{_("Locality")}} {{doc.locality_english if doc.locality_english else ""}}, 
+            {{_("Colony-")}} {{colony if colony else ""}}, {{_("City-")}} {{doc.city if doc.city else ""}}, {{_("Pincode-")}} {{doc.postal_code if doc.postal_code else ""}}</span></p>
+        
+        <p>Water Connection ID <strong> {{doc.name}} </strong>with the following Usage Details:</p>
+         <ul>
+            <li><strong>Connection Type:</strong> {{doc.connection_type}}</li>
+            <li><strong>Usage Type:</strong> {{doc.water_usage_type }}</li>
+            <li><strong>Usage Sub Type:</strong> {{ doc.water_usage_sub_type}}</li>
+            <li><strong>Billing Type:</strong> {{doc.billing_type}}</li>
+            <li><strong>Connection Size:</strong> {{doc.connection_size}}</li>
+        </ul>
+
+
+        <p>There are no pending charges or other dues registered for the said consumer on the <strong>e-nagar palika</strong> portal.</p><br>
+
+        <p style="    text-align: center;">This No Dues Certificate is issued in accordance with the applicant’s request.</p>
+    </div>
+   <br><br>
+    <div class="footer">
+            <p style="text-align: right; font-size: 15px; margin-right: 100px; margin-top: 150px;">
+            {{ _("E-sign") }}
+            </p>
+            <p style="text-align:right;font-size:15px; margin-right:10px;">{{ _('Water Charges / Revenue Officer') }}</p>
+            <p style="text-align:right;font-size:15px; margin-right:20px;">{{ ulb_name if ulb_name else "N/A" }}</p>
+    </div>
+    <br><br><br><br>
+       <p style="text-align:center; font-size: 13px;"> <b>Note: {{ _('this is a system generated receipt/certificate and does not need a signature...') }}</b></p>
+
+</div>

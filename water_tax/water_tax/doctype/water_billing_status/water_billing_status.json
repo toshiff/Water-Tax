@@ -1,0 +1,132 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-08-18 16:15:25.302996",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "search_criteria_section",
+  "ulb_code",
+  "clear",
+  "column_break_cmjo",
+  "year",
+  "search",
+  "column_break_wbhh",
+  "billing_type",
+  "column_break_yzeg",
+  "month",
+  "log_detail_section",
+  "total_consumer",
+  "billing_done",
+  "billing_not_done",
+  "error",
+  "column_break_sect"
+ ],
+ "fields": [
+  {
+   "fieldname": "search_criteria_section",
+   "fieldtype": "Section Break",
+   "label": "Search Criteria"
+  },
+  {
+   "fieldname": "ulb_code",
+   "fieldtype": "Link",
+   "label": "Ulb Code",
+   "options": "ULB"
+  },
+  {
+   "fieldname": "clear",
+   "fieldtype": "Button",
+   "label": "Clear"
+  },
+  {
+   "fieldname": "column_break_cmjo",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "year",
+   "fieldtype": "Date",
+   "label": "Year"
+  },
+  {
+   "fieldname": "search",
+   "fieldtype": "Button",
+   "label": "Search"
+  },
+  {
+   "fieldname": "column_break_wbhh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "billing_type",
+   "fieldtype": "Link",
+   "label": "Billing Type",
+   "options": "Water Billing Type"
+  },
+  {
+   "fieldname": "column_break_yzeg",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "month",
+   "fieldtype": "Select",
+   "label": "Month",
+   "options": "\nJanuary\nFebruary\nMarch\nApril\nMay\nJune\nJuly\nAugust\nSeptember\nOctober\nNovember\nDecember"
+  },
+  {
+   "fieldname": "log_detail_section",
+   "fieldtype": "Section Break",
+   "label": "Log Detail"
+  },
+  {
+   "fieldname": "total_consumer",
+   "fieldtype": "Float",
+   "label": "Total Consumer"
+  },
+  {
+   "fieldname": "billing_done",
+   "fieldtype": "Currency",
+   "label": "Billing Done"
+  },
+  {
+   "fieldname": "billing_not_done",
+   "fieldtype": "Currency",
+   "label": "Billing Not Done"
+  },
+  {
+   "fieldname": "error",
+   "fieldtype": "Data",
+   "label": "Error"
+  },
+  {
+   "fieldname": "column_break_sect",
+   "fieldtype": "Column Break"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2024-10-30 16:19:33.144766",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Water Billing Status",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "read": 1,
+   "role": "Water CMO",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "read": 1,
+   "role": "Water Administrator",
+   "select": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

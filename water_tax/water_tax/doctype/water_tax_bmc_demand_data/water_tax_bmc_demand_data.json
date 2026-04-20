@@ -1,0 +1,58 @@
+{
+ "actions": [],
+ "autoname": "format:WT-BMC-D{date}",
+ "creation": "2025-05-23 15:16:07.336370",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "date",
+  "water_demand_section",
+  "w_demand"
+ ],
+ "fields": [
+  {
+   "fieldname": "date",
+   "fieldtype": "Date",
+   "label": "Date",
+   "read_only": 1
+  },
+  {
+   "fieldname": "water_demand_section",
+   "fieldtype": "Section Break",
+   "label": "Water Demand"
+  },
+  {
+   "fieldname": "w_demand",
+   "fieldtype": "Table",
+   "options": "Water Tax BMC Demand",
+   "read_only": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-05-30 15:46:56.808592",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Water Tax BMC Demand Data",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Water Administrator",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

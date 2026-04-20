@@ -1,0 +1,87 @@
+<html>
+<head>
+    <style>
+        @media print {
+            body {
+                font-family: Arial, sans-serif;
+                margin: 0;
+                padding: 20px;
+                font-size: 10px; /* Smaller font size */
+            }
+            #header {
+                background: #D8BFD8;
+                padding: 10px;
+                text-align: center;
+                margin-bottom: 20px;
+                font-size: 18px; /* Reduced header size */
+                border-radius: 5px;
+            }
+            .table {
+                width: 100%;
+                border-collapse: collapse;
+                margin-bottom: 20px;
+                table-layout: fixed; /* Ensures consistent column width */
+            }
+            .table th, .table td {
+                border: 1px solid #000;
+                text-align: center;
+                padding: 4px; /* Reduced padding */
+                font-size: 10px; /* Smaller font size */
+                word-wrap: break-word; /* Break long words */
+                white-space: normal; /* Allow wrapping */
+            }
+            .table th {
+                background-color: #f2f2f2;
+                font-weight: bold;
+            }
+            .highlight {
+                background-color: #FFB400;
+            }
+            .clearfix::after {
+                content: "";
+                display: table;
+                clear: both;
+            }
+        }
+    </style>
+</head>
+<body>
+    <p id="header">{{_('Water Charges Reverse Receipt MIS')}}</p>
+    <table class="table">
+        <thead>
+            <tr>
+                <th>{{_('S.No')}}</th>
+                <th>{{_('ULB Code')}}</th>
+                <th>{{_('ULB Name')}}</th>
+                <th>{{_('Receipt No.')}}</th>
+                <th>{{_('Connection ID')}}</th>
+                <th>{{_('Consumer Name')}}</th>
+                <th>{{_('Amount')}}</th>
+                <th>{{_('Reversed by')}}</th>
+                <th>{{_('User Name')}}</th>
+                <th>{{_('Reversed Date')}}</th>
+                <th>{{_('Billing Type')}}</th>
+                <th>{{_('Remarks')}}</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for transaction in transactions %}
+            <tr>
+                <td>{{ loop.index }}</td>
+                <td>{{ transaction.ulb }}</td>
+                <td>{{ transaction.ulb_name }}</td>
+                <td>{{ (transaction.name) or '' }}</td>
+                <td>{{ (transaction.water_connection) or '' }}</td>
+                <td>{{ (transaction.consumer_name) or '' }}</td>
+                <td>{{ '%.2f' | format(transaction.amount or 0.00) }}</td>
+                <td>{{ (transaction.modified_by) or '' }}</td>
+                <td>{{ (transaction.user_name) or '' }}</td>
+                <td>{{ (transaction.modified) or '' }}</td>
+                <td>{{ (transaction.billing_type) or '' }}</td>
+                <td>{{ (transaction.remarks) or '' }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</body>
+</html>

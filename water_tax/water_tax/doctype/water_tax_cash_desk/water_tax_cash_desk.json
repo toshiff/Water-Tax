@@ -1,0 +1,1308 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format: WCD-{YYYY}-{######}",
+ "creation": "2024-08-09 23:52:34.198843",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "buttons",
+  "customer_details_section",
+  "ulb",
+  "ward_name",
+  "ward",
+  "connection_usage_sub_type",
+  "address",
+  "column_break_rtpz",
+  "water_connection",
+  "zone",
+  "zone_name",
+  "connection_usage_type",
+  "meter_number",
+  "column_break_vefd",
+  "consumer_name",
+  "colony",
+  "colony_name",
+  "billing_type",
+  "connection_size",
+  "show_katta_posting",
+  "post_collection_as_katta_date",
+  "show_other_payments",
+  "column_break_wfkx",
+  "old_water_id",
+  "connection_type",
+  "rental_id",
+  "property_id",
+  "section_break_euzn",
+  "mobile_number",
+  "column_break_gazf",
+  "email_id",
+  "column_break_hdmh",
+  "samgra",
+  "samagra_unmasked",
+  "column_break_myxi",
+  "aadhar",
+  "aadhar_unmasked",
+  "section_break_jcak",
+  "column_break_npdc",
+  "column_break_wihz",
+  "column_break_ajnj",
+  "column_break_hdjn",
+  "update_mobile_number",
+  "column_break_efux",
+  "update_via_samagra",
+  "column_break_pxet",
+  "update_property_id",
+  "section_break_nzqv",
+  "joint_owner_detail",
+  "payment_type_section",
+  "partial_payment",
+  "column_break_ixmv",
+  "advance_payment",
+  "column_break_vpir",
+  "column_break_jfkb",
+  "current_month_amount_detail_section",
+  "fees_amount",
+  "fees_amount_paid",
+  "column_break_mros",
+  "penalty",
+  "penalty_paid",
+  "column_break_msyp",
+  "total_current_amount",
+  "current_year_amount",
+  "column_break_qqcr",
+  "seva_sulk",
+  "arrears_detail_section",
+  "fees_amount_arrear",
+  "fees_amount_paid_arear",
+  "column_break_kxli",
+  "penalty_arrear",
+  "penalty_paid_arrear",
+  "column_break_ohcd",
+  "total_current_amount_arrear",
+  "column_break_hyvp",
+  "section_break_zhms",
+  "dues_plus_advance",
+  "column_break_pphl",
+  "monthly_bill_amount",
+  "column_break_jqyo",
+  "half_year_bill_amount",
+  "column_break_dlhz",
+  "year_bill_amount",
+  "section_break_pmtn",
+  "calculate_annual_rebate",
+  "rebate_amount",
+  "column_break_avls",
+  "calculate_half_year_rebate",
+  "total_payable_advance",
+  "column_break_nukp",
+  "clear_rebate",
+  "column_break_uuqy",
+  "rebate_found",
+  "rebate_type",
+  "section_break_uqir",
+  "calculate_lok_adalat_discount",
+  "column_break_todp",
+  "clear_lok_adalat",
+  "column_break_edvp",
+  "column_break_xjox",
+  "lok_adalat_discount_section",
+  "total_penalty",
+  "total_payable_after_discount",
+  "total_dues",
+  "column_break_mwta",
+  "previous_year_penalty",
+  "column_break_zidm",
+  "discount_percentage_applicable",
+  "column_break_ouwy",
+  "discount_amount",
+  "advance_total_payable_section",
+  "total_current_dues",
+  "payment_received",
+  "column_break_phab",
+  "adv_paid",
+  "column_break_tkbx",
+  "advance",
+  "balance",
+  "total_settled_amount",
+  "column_break_ttan",
+  "total_payable",
+  "payment_method_section",
+  "cash",
+  "column_break_rlux",
+  "cheque",
+  "column_break_fpms",
+  "pos",
+  "column_break_bfvt",
+  "upi",
+  "column_break_vqsl",
+  "other",
+  "other_payment_type",
+  "other_payment_details_section",
+  "payment_transaction_id",
+  "column_break_wdpz",
+  "payment_date",
+  "column_break_igyr",
+  "bank_name_for_other_payment",
+  "column_break_gpuk",
+  "acc_holder_for_other_payment",
+  "katta_posting_details_section",
+  "katta_posting",
+  "katta_collection_user",
+  "column_break_dtuq",
+  "katta_no",
+  "column_break_xraq",
+  "katta_receipt_no",
+  "column_break_iobs",
+  "katta_receipt_date",
+  "section_break_dekn",
+  "epay_transaction_number",
+  "enp_payment_gateway",
+  "column_break_giwa",
+  "epay_bank_name",
+  "epay_mobile_number",
+  "column_break_rela",
+  "epay_bank_date",
+  "column_break_cppy",
+  "organization_name",
+  "section_break_xqbf",
+  "cheque_issue_date",
+  "cheque_status",
+  "column_break_mmzu",
+  "cheque_number",
+  "column_break_bscs",
+  "account_holder_name",
+  "column_break_tgdn",
+  "bank_name",
+  "section_break_cnku",
+  "pos_reference_number",
+  "column_break_vefx",
+  "pos_bank_name",
+  "column_break_wlet",
+  "transaction_date",
+  "column_break_tldd",
+  "last_4_digits_of_card",
+  "section_break_vgqe",
+  "remarks",
+  "column_break_tgax",
+  "pay",
+  "amended_from",
+  "is_garbage",
+  "is_day_closed",
+  "payment_details_section",
+  "payment_status",
+  "column_break_cibc",
+  "mode_of_collection",
+  "bill_canceled",
+  "reverse_attachment"
+ ],
+ "fields": [
+  {
+   "fieldname": "customer_details_section",
+   "fieldtype": "Section Break",
+   "label": "Consumer Details"
+  },
+  {
+   "fieldname": "consumer_name",
+   "fieldtype": "Data",
+   "label": "Consumer Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_rtpz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "email_id",
+   "fieldtype": "Data",
+   "label": "Email ID"
+  },
+  {
+   "fieldname": "column_break_vefd",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "mobile_number",
+   "fieldtype": "Data",
+   "label": "Mobile Number",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_wfkx",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "water_connection",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Water Connection ID",
+   "options": "Water",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "payment_type_section",
+   "fieldtype": "Section Break",
+   "label": "Payment Type"
+  },
+  {
+   "default": "0",
+   "fieldname": "partial_payment",
+   "fieldtype": "Check",
+   "label": "Partial Payment"
+  },
+  {
+   "fieldname": "column_break_ixmv",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "advance_payment",
+   "fieldtype": "Check",
+   "hidden": 1,
+   "label": "Advance Payment"
+  },
+  {
+   "fieldname": "column_break_vpir",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_jfkb",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "current_month_amount_detail_section",
+   "fieldtype": "Section Break",
+   "label": "Current Month Amount Detail"
+  },
+  {
+   "fieldname": "fees_amount",
+   "fieldtype": "Currency",
+   "label": "Fees Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_mros",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "penalty",
+   "fieldtype": "Currency",
+   "label": "Penalty",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_msyp",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "total_current_amount",
+   "fieldtype": "Currency",
+   "label": "Total Current Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_qqcr",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "arrears_detail_section",
+   "fieldtype": "Section Break",
+   "label": "Arrears Detail",
+   "read_only": 1
+  },
+  {
+   "fieldname": "fees_amount_arrear",
+   "fieldtype": "Currency",
+   "label": "Fees Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_kxli",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "penalty_arrear",
+   "fieldtype": "Currency",
+   "label": "Penalty",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_ohcd",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "total_current_amount_arrear",
+   "fieldtype": "Currency",
+   "label": "Total Arrear Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_hyvp",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "calculate_annual_rebate",
+   "fieldtype": "Button",
+   "label": "Calculate Annual Rebate"
+  },
+  {
+   "default": "0.00",
+   "fieldname": "rebate_amount",
+   "fieldtype": "Currency",
+   "label": "Rebate Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "calculate_half_year_rebate",
+   "fieldtype": "Button",
+   "label": "Calculate Half Year Rebate"
+  },
+  {
+   "default": "0.00",
+   "fieldname": "total_payable_advance",
+   "fieldtype": "Currency",
+   "label": "Total Pyable Advance Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "advance_total_payable_section",
+   "fieldtype": "Section Break",
+   "label": "Advance & Total Payable",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.partial_payment==0",
+   "fieldname": "advance",
+   "fieldtype": "Currency",
+   "label": "Advance"
+  },
+  {
+   "fieldname": "column_break_phab",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "total_payable",
+   "fieldtype": "Currency",
+   "label": "Total Payable",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_tkbx",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_ttan",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "payment_method_section",
+   "fieldtype": "Section Break",
+   "label": "Payment Method"
+  },
+  {
+   "default": "0",
+   "fieldname": "cash",
+   "fieldtype": "Check",
+   "label": "Cash"
+  },
+  {
+   "fieldname": "column_break_rlux",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "cheque",
+   "fieldtype": "Check",
+   "label": "Cheque"
+  },
+  {
+   "fieldname": "column_break_fpms",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "pos",
+   "fieldtype": "Check",
+   "label": "POS"
+  },
+  {
+   "fieldname": "column_break_bfvt",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "upi",
+   "fieldtype": "Check",
+   "label": "UPI"
+  },
+  {
+   "fieldname": "section_break_vgqe",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_tgax",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "water_connection.ulb",
+   "fieldname": "ulb",
+   "fieldtype": "Link",
+   "label": "ULB Code",
+   "options": "ULB",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "depends_on": "eval:doc.pos ==1",
+   "fieldname": "section_break_cnku",
+   "fieldtype": "Section Break",
+   "label": "POS Details"
+  },
+  {
+   "fieldname": "pos_reference_number",
+   "fieldtype": "Data",
+   "label": "POS Reference Number",
+   "mandatory_depends_on": "eval:doc.pos ==1"
+  },
+  {
+   "fieldname": "column_break_vefx",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "bank_name",
+   "fieldtype": "Data",
+   "label": "Bank Name",
+   "mandatory_depends_on": "eval:doc.cheque == 1"
+  },
+  {
+   "fieldname": "column_break_wlet",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "transaction_date",
+   "fieldtype": "Date",
+   "label": "Transaction Date",
+   "mandatory_depends_on": "eval:doc.pos ==1"
+  },
+  {
+   "fieldname": "column_break_tldd",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "last_4_digits_of_card",
+   "fieldtype": "Data",
+   "label": "Last 4 digits of card",
+   "mandatory_depends_on": "eval:doc.pos ==1"
+  },
+  {
+   "depends_on": "eval:doc.upi==1",
+   "fieldname": "section_break_dekn",
+   "fieldtype": "Section Break",
+   "label": "Epay Details"
+  },
+  {
+   "fieldname": "column_break_giwa",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "eval:doc.cheque == 1",
+   "fieldname": "section_break_xqbf",
+   "fieldtype": "Section Break",
+   "label": "Cheque Details"
+  },
+  {
+   "fieldname": "cheque_issue_date",
+   "fieldtype": "Date",
+   "label": "Cheque Issue date",
+   "mandatory_depends_on": "eval:doc.cheque == 1"
+  },
+  {
+   "fieldname": "column_break_mmzu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "cheque_number",
+   "fieldtype": "Data",
+   "label": "Cheque Number",
+   "mandatory_depends_on": "eval:doc.cheque == 1"
+  },
+  {
+   "fieldname": "column_break_bscs",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "account_holder_name",
+   "fieldtype": "Data",
+   "label": "Account Holder Name",
+   "mandatory_depends_on": "eval:doc.cheque == 1"
+  },
+  {
+   "fieldname": "column_break_tgdn",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "pos_bank_name",
+   "fieldtype": "Data",
+   "label": "Bank Name",
+   "mandatory_depends_on": "eval:doc.pos ==1"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Water Tax Cash Desk",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "rental_id",
+   "fieldtype": "Data",
+   "label": "Rental ID",
+   "read_only": 1
+  },
+  {
+   "fieldname": "ward",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Ward",
+   "length": 30,
+   "read_only": 1
+  },
+  {
+   "fieldname": "connection_usage_sub_type",
+   "fieldtype": "Link",
+   "label": "Connection Usage Sub Type",
+   "options": "Water Usage Sub Type",
+   "read_only": 1
+  },
+  {
+   "fieldname": "meter_number",
+   "fieldtype": "Data",
+   "label": "Meter Number",
+   "read_only": 1
+  },
+  {
+   "fieldname": "colony",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Colony",
+   "length": 30,
+   "read_only": 1
+  },
+  {
+   "fieldname": "connection_size",
+   "fieldtype": "Data",
+   "label": "Connection SIze",
+   "read_only": 1
+  },
+  {
+   "fieldname": "old_water_id",
+   "fieldtype": "Data",
+   "label": "Old Water ID",
+   "read_only": 1
+  },
+  {
+   "fieldname": "address",
+   "fieldtype": "Small Text",
+   "label": "Address",
+   "read_only": 1
+  },
+  {
+   "fieldname": "connection_type",
+   "fieldtype": "Link",
+   "label": "Connection Type",
+   "options": "Water Connection Type",
+   "read_only": 1
+  },
+  {
+   "fieldname": "samgra",
+   "fieldtype": "Data",
+   "label": "Samagra",
+   "read_only": 1
+  },
+  {
+   "fieldname": "property_id",
+   "fieldtype": "Data",
+   "label": "Property ID",
+   "read_only": 1
+  },
+  {
+   "fieldname": "zone",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Zone",
+   "length": 30,
+   "read_only": 1
+  },
+  {
+   "fieldname": "connection_usage_type",
+   "fieldtype": "Link",
+   "label": "Connection Usage Type",
+   "options": "Water Usage Type",
+   "read_only": 1
+  },
+  {
+   "fieldname": "aadhar",
+   "fieldtype": "Data",
+   "label": "Aadhar",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_nzqv",
+   "fieldtype": "Section Break",
+   "label": "Joint Owner Details"
+  },
+  {
+   "fieldname": "joint_owner_detail",
+   "fieldtype": "Table",
+   "options": "Water Desk Joint Owner",
+   "read_only": 1
+  },
+  {
+   "fieldname": "pay",
+   "fieldtype": "Button",
+   "label": "Pay"
+  },
+  {
+   "fieldname": "total_settled_amount",
+   "fieldtype": "Currency",
+   "hidden": 1,
+   "label": "Total Settled Amount",
+   "read_only": 1
+  },
+  {
+   "depends_on": "partial_payment",
+   "fieldname": "payment_received",
+   "fieldtype": "Currency",
+   "label": "Amount to be paid"
+  },
+  {
+   "depends_on": "partial_payment",
+   "fieldname": "fees_amount_paid",
+   "fieldtype": "Currency",
+   "hidden": 1,
+   "label": "Fees Amount paid"
+  },
+  {
+   "depends_on": "partial_payment",
+   "fieldname": "penalty_paid",
+   "fieldtype": "Currency",
+   "hidden": 1,
+   "label": "Penalty paid"
+  },
+  {
+   "depends_on": "partial_payment",
+   "fieldname": "fees_amount_paid_arear",
+   "fieldtype": "Currency",
+   "hidden": 1,
+   "label": "Fees Amount Paid"
+  },
+  {
+   "depends_on": "partial_payment",
+   "fieldname": "penalty_paid_arrear",
+   "fieldtype": "Currency",
+   "hidden": 1,
+   "label": "Penalty Paid"
+  },
+  {
+   "fieldname": "total_current_dues",
+   "fieldtype": "Currency",
+   "label": "Total Current Dues",
+   "read_only": 1
+  },
+  {
+   "fieldname": "dues_plus_advance",
+   "fieldtype": "Currency",
+   "label": "Current Dues + 12 Month Advance",
+   "read_only": 1
+  },
+  {
+   "fieldname": "monthly_bill_amount",
+   "fieldtype": "Currency",
+   "label": "Monthly Bill Amount ",
+   "read_only": 1
+  },
+  {
+   "fieldname": "half_year_bill_amount",
+   "fieldtype": "Currency",
+   "label": "Half Year Bill Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "year_bill_amount",
+   "fieldtype": "Currency",
+   "label": "Year Bill Amount",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval: doc.partial_payment == 0",
+   "fieldname": "section_break_zhms",
+   "fieldtype": "Section Break",
+   "label": "Advance Rebate",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_pphl",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_jqyo",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_dlhz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "eval: doc.partial_payment == 0",
+   "fieldname": "section_break_pmtn",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_avls",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_nukp",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_uuqy",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "total_payable_advance",
+   "fieldname": "clear_rebate",
+   "fieldtype": "Button",
+   "hidden": 1,
+   "label": "Clear Rebate"
+  },
+  {
+   "fieldname": "lok_adalat_discount_section",
+   "fieldtype": "Section Break",
+   "hidden": 1,
+   "label": "Lok Adalat Discount"
+  },
+  {
+   "fieldname": "total_penalty",
+   "fieldtype": "Currency",
+   "label": "Total Penalty",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_mwta",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "previous_year_penalty",
+   "fieldtype": "Currency",
+   "label": "Previous Year Penalty",
+   "read_only": 1
+  },
+  {
+   "fieldname": "total_dues",
+   "fieldtype": "Currency",
+   "hidden": 1,
+   "label": "Total Dues",
+   "read_only": 1
+  },
+  {
+   "fieldname": "calculate_lok_adalat_discount",
+   "fieldtype": "Button",
+   "label": "Calculate Lok Adalat Discount"
+  },
+  {
+   "fieldname": "section_break_uqir",
+   "fieldtype": "Section Break",
+   "hidden": 1
+  },
+  {
+   "fieldname": "discount_amount",
+   "fieldtype": "Currency",
+   "label": "Discount Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_todp",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "total_payable_after_discount",
+   "fieldtype": "Currency",
+   "label": "Total Payable After Discount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "discount_percentage_applicable",
+   "fieldtype": "Float",
+   "label": "Discount Percentage Applicable",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_zidm",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_edvp",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "discount_amount",
+   "fieldname": "clear_lok_adalat",
+   "fieldtype": "Button",
+   "label": "Clear Lok Adalat"
+  },
+  {
+   "fieldname": "column_break_ouwy",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_xjox",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "buttons",
+   "fieldtype": "HTML",
+   "label": " "
+  },
+  {
+   "fieldname": "section_break_jcak",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_npdc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_hdjn",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_efux",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_pxet",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "balance",
+   "fieldtype": "Currency",
+   "hidden": 1,
+   "label": "Balance"
+  },
+  {
+   "fieldname": "epay_transaction_number",
+   "fieldtype": "Read Only",
+   "label": "Epay Transaction Number",
+   "print_hide": 1
+  },
+  {
+   "fieldname": "epay_bank_name",
+   "fieldtype": "Read Only",
+   "label": "Epay Bank Name",
+   "print_hide": 1
+  },
+  {
+   "fieldname": "column_break_rela",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_cppy",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "epay_bank_date",
+   "fieldtype": "Read Only",
+   "label": "Epay Bank Date"
+  },
+  {
+   "fieldname": "organization_name",
+   "fieldtype": "Read Only",
+   "label": "Organization Name",
+   "print_hide": 1
+  },
+  {
+   "depends_on": "eval:doc.cheque == 1",
+   "fieldname": "cheque_status",
+   "fieldtype": "Data",
+   "label": "Cheque Status",
+   "read_only": 1
+  },
+  {
+   "fieldname": "is_garbage",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Is Garbage"
+  },
+  {
+   "fieldname": "colony_name",
+   "fieldtype": "Data",
+   "label": "Colony Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "adv_paid",
+   "fieldtype": "Currency",
+   "label": "Advance Paid",
+   "read_only": 1
+  },
+  {
+   "fieldname": "payment_details_section",
+   "fieldtype": "Section Break",
+   "label": "Payment Details"
+  },
+  {
+   "default": "Pending",
+   "fieldname": "payment_status",
+   "fieldtype": "Select",
+   "label": "Payment Status",
+   "options": "\nPending\nCompleted\nFailed",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_cibc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "ULB",
+   "fieldname": "mode_of_collection",
+   "fieldtype": "Select",
+   "label": "Mode of Collection",
+   "options": "ULB\nCitizen Web\nCitizen Mobile\nPOS",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "bill_canceled",
+   "fieldtype": "Check",
+   "hidden": 1,
+   "label": "Payment Bill Cancel"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_day_closed",
+   "fieldtype": "Check",
+   "hidden": 1,
+   "label": "Is Day Closed"
+  },
+  {
+   "fieldname": "enp_payment_gateway",
+   "fieldtype": "Link",
+   "label": "ENP Payment Gateway",
+   "options": "ENP Payment Gateway",
+   "read_only": 1
+  },
+  {
+   "fieldname": "epay_mobile_number",
+   "fieldtype": "Data",
+   "label": "Epay Mobile Number",
+   "read_only": 1
+  },
+  {
+   "fieldname": "ward_name",
+   "fieldtype": "Data",
+   "label": "Ward",
+   "read_only": 1
+  },
+  {
+   "fieldname": "zone_name",
+   "fieldtype": "Data",
+   "label": "Zone",
+   "read_only": 1
+  },
+  {
+   "depends_on": "show_katta_posting",
+   "fieldname": "katta_posting_details_section",
+   "fieldtype": "Section Break",
+   "label": "Katta Posting details"
+  },
+  {
+   "default": "0",
+   "depends_on": "eval:doc.advance_payment == 0",
+   "fieldname": "katta_posting",
+   "fieldtype": "Check",
+   "label": "Katta Posting",
+   "no_copy": 1
+  },
+  {
+   "depends_on": "katta_posting",
+   "fieldname": "katta_collection_user",
+   "fieldtype": "Data",
+   "label": "Katta Collection User",
+   "mandatory_depends_on": "katta_posting",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_dtuq",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "katta_posting",
+   "fieldname": "katta_no",
+   "fieldtype": "Data",
+   "label": "Katta No",
+   "mandatory_depends_on": "katta_posting",
+   "no_copy": 1
+  },
+  {
+   "fieldname": "column_break_xraq",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "katta_posting",
+   "fieldname": "katta_receipt_no",
+   "fieldtype": "Data",
+   "label": "Katta Receipt No",
+   "mandatory_depends_on": "katta_posting",
+   "no_copy": 1
+  },
+  {
+   "fieldname": "column_break_iobs",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "katta_posting",
+   "fieldname": "katta_receipt_date",
+   "fieldtype": "Date",
+   "label": "Katta Receipt Date",
+   "mandatory_depends_on": "katta_posting",
+   "no_copy": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "show_katta_posting",
+   "fieldtype": "Check",
+   "hidden": 1,
+   "label": "Show Katta Posting",
+   "no_copy": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "post_collection_as_katta_date",
+   "fieldtype": "Check",
+   "hidden": 1,
+   "label": "Post Collection As Katta Date",
+   "no_copy": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "rebate_found",
+   "fieldtype": "Check",
+   "hidden": 1,
+   "label": "Rebate Found",
+   "read_only": 1
+  },
+  {
+   "fieldname": "rebate_type",
+   "fieldtype": "Select",
+   "hidden": 1,
+   "label": "Applicable Rebate Type",
+   "options": "\nYearly\nHalf Yearly",
+   "read_only": 1
+  },
+  {
+   "depends_on": "seva_sulk",
+   "fieldname": "seva_sulk",
+   "fieldtype": "Currency",
+   "label": "Seva Sulk",
+   "read_only": 1
+  },
+  {
+   "fieldname": "billing_type",
+   "fieldtype": "Data",
+   "label": "Billing Type",
+   "read_only": 1
+  },
+  {
+   "fieldname": "reverse_attachment",
+   "fieldtype": "Attach",
+   "hidden": 1,
+   "label": "Reverse Attachment"
+  },
+  {
+   "fieldname": "column_break_vqsl",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "depends_on": "eval: doc.show_other_payments",
+   "fieldname": "other",
+   "fieldtype": "Check",
+   "label": "Other"
+  },
+  {
+   "depends_on": "eval: doc.other == 1",
+   "fieldname": "other_payment_type",
+   "fieldtype": "Link",
+   "label": "Other Payment Type",
+   "mandatory_depends_on": "eval: doc.other == 1",
+   "options": "Payment Method"
+  },
+  {
+   "default": "0",
+   "fieldname": "show_other_payments",
+   "fieldtype": "Check",
+   "hidden": 1,
+   "label": "Show Other Payments"
+  },
+  {
+   "depends_on": "eval: doc.other == 1",
+   "fieldname": "other_payment_details_section",
+   "fieldtype": "Section Break",
+   "label": "Other Payment Details"
+  },
+  {
+   "fieldname": "payment_transaction_id",
+   "fieldtype": "Data",
+   "label": "Payment Transaction ID"
+  },
+  {
+   "fieldname": "column_break_wdpz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "payment_date",
+   "fieldtype": "Date",
+   "label": "Payment Date"
+  },
+  {
+   "fieldname": "column_break_igyr",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "bank_name_for_other_payment",
+   "fieldtype": "Data",
+   "label": "Bank Name"
+  },
+  {
+   "fieldname": "column_break_gpuk",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "acc_holder_for_other_payment",
+   "fieldtype": "Data",
+   "label": "Account Holder Name"
+  },
+  {
+   "description": "Update connection details via Samagra",
+   "fieldname": "update_via_samagra",
+   "fieldtype": "Button",
+   "label": "Update Via Samagra"
+  },
+  {
+   "description": "\n",
+   "fieldname": "update_property_id",
+   "fieldtype": "Button",
+   "label": "Update Property ID"
+  },
+  {
+   "description": "Update Mobile Number Via Otp ",
+   "fieldname": "update_mobile_number",
+   "fieldtype": "Button",
+   "label": "Update Mobile Number"
+  },
+  {
+   "fieldname": "column_break_ajnj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_wihz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_euzn",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_gazf",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_hdmh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_myxi",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "current_year_amount",
+   "fieldtype": "Currency",
+   "hidden": 1,
+   "label": "Current Year Amount"
+  },
+  {
+   "fieldname": "samagra_unmasked",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Samagra unmasked"
+  },
+  {
+   "fieldname": "aadhar_unmasked",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Aadhar Unmasked"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-07-29 15:02:16.025101",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Water Tax Cash Desk",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "read": 1,
+   "role": "Water Clerk",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "read": 1,
+   "role": "Water Administrator",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Water CMO",
+   "select": 1,
+   "share": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Water Accountant",
+   "select": 1,
+   "share": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

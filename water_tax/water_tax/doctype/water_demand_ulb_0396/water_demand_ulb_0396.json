@@ -1,0 +1,335 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-04-30 17:49:41.083490",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "ulb",
+  "water_id",
+  "type",
+  "tax_type",
+  "amount",
+  "remark",
+  "column_break_kinb",
+  "old_id",
+  "zone",
+  "ward",
+  "assessment_year",
+  "month",
+  "posting_date",
+  "due_date",
+  "section_break_txga",
+  "cleared",
+  "cancelled",
+  "deletion_remark",
+  "select_ck",
+  "ptax_omitted",
+  "reference_document_type",
+  "column_break_lizr",
+  "transaction_id",
+  "clearing_date",
+  "clearing_time",
+  "ptax_rev",
+  "reference_document",
+  "reason",
+  "to_rename",
+  "is_system_generated",
+  "security_deposit_details_section",
+  "is_security_collected",
+  "is_security_deposit_returned",
+  "deposit_collected",
+  "column_break_toso",
+  "return_security_deposit_reference",
+  "security_deposit_payment_method",
+  "deposit_returned"
+ ],
+ "fields": [
+  {
+   "fieldname": "ulb",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "ULB",
+   "options": "ULB",
+   "search_index": 1
+  },
+  {
+   "fieldname": "water_id",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Water ID",
+   "search_index": 1
+  },
+  {
+   "fieldname": "type",
+   "fieldtype": "Select",
+   "label": "Type",
+   "options": "Fees\nPenalty",
+   "search_index": 1
+  },
+  {
+   "fieldname": "tax_type",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Tax Type"
+  },
+  {
+   "fieldname": "amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Amount",
+   "search_index": 1
+  },
+  {
+   "fieldname": "remark",
+   "fieldtype": "Data",
+   "label": "Remark"
+  },
+  {
+   "fieldname": "column_break_kinb",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "old_id",
+   "fieldtype": "Data",
+   "label": "Old ID"
+  },
+  {
+   "fieldname": "zone",
+   "fieldtype": "Read Only",
+   "label": "Zone",
+   "search_index": 1
+  },
+  {
+   "fieldname": "ward",
+   "fieldtype": "Read Only",
+   "label": "Ward",
+   "search_index": 1
+  },
+  {
+   "fieldname": "assessment_year",
+   "fieldtype": "Link",
+   "label": "Assessment Year",
+   "options": "Fiscal Year",
+   "search_index": 1
+  },
+  {
+   "fieldname": "month",
+   "fieldtype": "Select",
+   "label": "Month",
+   "options": "1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12",
+   "search_index": 1
+  },
+  {
+   "fieldname": "posting_date",
+   "fieldtype": "Date",
+   "label": "Posting Date",
+   "search_index": 1
+  },
+  {
+   "fieldname": "due_date",
+   "fieldtype": "Date",
+   "label": "Due Date",
+   "search_index": 1
+  },
+  {
+   "fieldname": "section_break_txga",
+   "fieldtype": "Section Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "cleared",
+   "fieldtype": "Check",
+   "label": "Cleared",
+   "search_index": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "cancelled",
+   "fieldtype": "Check",
+   "label": "Cancelled",
+   "search_index": 1
+  },
+  {
+   "fieldname": "deletion_remark",
+   "fieldtype": "Small Text",
+   "label": " Deletion Remark ",
+   "read_only": 1
+  },
+  {
+   "fieldname": "select_ck",
+   "fieldtype": "Data",
+   "label": "Select CK"
+  },
+  {
+   "fieldname": "ptax_omitted",
+   "fieldtype": "Data",
+   "label": "PTax Omitted"
+  },
+  {
+   "fieldname": "reference_document_type",
+   "fieldtype": "Link",
+   "label": "Reference Document Type",
+   "options": "DocType",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_lizr",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "transaction_id",
+   "fieldtype": "Data",
+   "label": "Transaction ID"
+  },
+  {
+   "fieldname": "clearing_date",
+   "fieldtype": "Date",
+   "label": "Clearing Date"
+  },
+  {
+   "fieldname": "clearing_time",
+   "fieldtype": "Time",
+   "label": "Clearing Time"
+  },
+  {
+   "fieldname": "ptax_rev",
+   "fieldtype": "Data",
+   "label": "PTax Rev"
+  },
+  {
+   "fieldname": "reference_document",
+   "fieldtype": "Dynamic Link",
+   "label": "Reference Document",
+   "options": "reference_document_type",
+   "read_only": 1
+  },
+  {
+   "fieldname": "reason",
+   "fieldtype": "Select",
+   "label": "Reason",
+   "options": "\nSettlement split\nAutomated\nVia Modification\nWater Disconnection\nWater Reconnection"
+  },
+  {
+   "default": "1",
+   "fieldname": "to_rename",
+   "fieldtype": "Check",
+   "label": "To Rename"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_system_generated",
+   "fieldtype": "Check",
+   "label": "Is System Generated",
+   "read_only": 1
+  },
+  {
+   "fieldname": "security_deposit_details_section",
+   "fieldtype": "Section Break",
+   "label": "Security Deposit Details"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_security_collected",
+   "fieldtype": "Check",
+   "label": "Is Security Collected"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_security_deposit_returned",
+   "fieldtype": "Check",
+   "label": "Is Security Deposit Returned"
+  },
+  {
+   "fieldname": "deposit_collected",
+   "fieldtype": "Float",
+   "label": "Deposit Collected"
+  },
+  {
+   "fieldname": "column_break_toso",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "return_security_deposit_reference",
+   "fieldtype": "Link",
+   "label": "Return Security Deposit Reference",
+   "options": "Water Return Security Deposit"
+  },
+  {
+   "fieldname": "security_deposit_payment_method",
+   "fieldtype": "Select",
+   "label": "Security Deposit Payment Method",
+   "options": "\nCheque\nNEFT\nRTGS"
+  },
+  {
+   "fieldname": "deposit_returned",
+   "fieldtype": "Currency",
+   "label": "Deposit Returned"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-04-30 17:49:41.083490",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Water Demand ULB 0396",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Water Administrator",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Water CMO",
+   "select": 1,
+   "share": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Water HOD",
+   "select": 1,
+   "share": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Water Clerk",
+   "select": 1,
+   "share": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Water Accountant",
+   "select": 1,
+   "share": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

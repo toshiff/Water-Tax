@@ -1,0 +1,82 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "allow_rename": 1,
+ "autoname": "field:connection_type_desc",
+ "creation": "2024-07-11 12:08:47.688969",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "connection_type",
+  "connection_type_desc",
+  "connection_type_desc_hi"
+ ],
+ "fields": [
+  {
+   "fieldname": "connection_type",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Connection Type",
+   "length": 4,
+   "unique": 1
+  },
+  {
+   "fieldname": "connection_type_desc",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Connection Type Description",
+   "length": 100,
+   "unique": 1
+  },
+  {
+   "fieldname": "connection_type_desc_hi",
+   "fieldtype": "Data",
+   "label": "Connection Type Description in Hindi",
+   "length": 100
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-11-04 12:16:27.602879",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Water Connection Type",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "import": 1,
+   "read": 1,
+   "role": "Water Administrator",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "read": 1,
+   "role": "Water CMO",
+   "select": 1
+  },
+  {
+   "read": 1,
+   "role": "Water HOD",
+   "select": 1
+  },
+  {
+   "read": 1,
+   "role": "Water Clerk",
+   "select": 1
+  },
+  {
+   "read": 1,
+   "role": "Water Accountant",
+   "select": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "connection_type_desc"
+}

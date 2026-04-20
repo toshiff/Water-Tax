@@ -1,0 +1,149 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format: WDL-{YYYY}-{####}",
+ "creation": "2025-04-03 15:14:26.404044",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "status",
+  "ulb",
+  "ward",
+  "from_amount",
+  "water_id",
+  "owners",
+  "column_break_eaxt",
+  "total_records",
+  "name_ulb",
+  "zone",
+  "to_amount",
+  "due_from",
+  "excel_generate",
+  "pdf_generate"
+ ],
+ "fields": [
+  {
+   "fieldname": "ulb",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "ULB",
+   "options": "ULB",
+   "reqd": 1
+  },
+  {
+   "fieldname": "ward",
+   "fieldtype": "Data",
+   "label": "Ward"
+  },
+  {
+   "default": "Pending",
+   "fieldname": "status",
+   "fieldtype": "Data",
+   "label": "Status"
+  },
+  {
+   "fieldname": "zone",
+   "fieldtype": "Data",
+   "label": "Zone"
+  },
+  {
+   "fieldname": "excel_generate",
+   "fieldtype": "Data",
+   "label": "Excel Generate"
+  },
+  {
+   "fieldname": "pdf_generate",
+   "fieldtype": "Attach",
+   "label": "Pdf Generate"
+  },
+  {
+   "fieldname": "water_id",
+   "fieldtype": "Data",
+   "label": "Water ID"
+  },
+  {
+   "fieldname": "from_amount",
+   "fieldtype": "Float",
+   "label": "From Amount"
+  },
+  {
+   "fieldname": "to_amount",
+   "fieldtype": "Float",
+   "label": "To Amount"
+  },
+  {
+   "fieldname": "due_from",
+   "fieldtype": "Data",
+   "label": "Due From"
+  },
+  {
+   "fieldname": "owners",
+   "fieldtype": "Data",
+   "label": "Owners"
+  },
+  {
+   "fieldname": "name_ulb",
+   "fieldtype": "Data",
+   "label": "ULB Name"
+  },
+  {
+   "fieldname": "column_break_eaxt",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "total_records",
+   "fieldtype": "Int",
+   "label": "Total Records"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-07-23 13:12:38.429988",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Defaulter List Download",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Water Administrator",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Water CMO",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

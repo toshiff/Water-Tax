@@ -1,0 +1,31 @@
+{
+ "add_total_row": 0,
+ "columns": [],
+ "creation": "2024-10-25 07:47:33.238767",
+ "disabled": 0,
+ "docstatus": 0,
+ "doctype": "Report",
+ "filters": [],
+ "idx": 0,
+ "is_standard": "Yes",
+ "letterhead": null,
+ "modified": "2024-10-25 07:47:33.238767",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Day Closure",
+ "owner": "Administrator",
+ "prepared_report": 0,
+ "query": "select wc.ulb as \"ULB\", pe.name as \"Receipt Number\", pe.posting_date as \"Receipt Date\", pe.paid_amount as \"Amount\",  \nwc.name as \"Water Connection ID\" , \nwad.applicant_name_english as \"Consumer Name\", pe.mode_of_payment as \"Mode Of Payment\"\nfrom `tabWater Connection` wc,\n`tabPayment Entry` pe, `tabWater Applicant Details` wad\nwhere pe.party_type = 'Customer'\nand pe.party=wc.name\nand wc.workflow_state = \"Approved\" and wad.parent = wc.name\ngroup by wad.parent",
+ "ref_doctype": "Payment Entry",
+ "report_name": "Day Closure",
+ "report_type": "Script Report",
+ "roles": [
+  {
+   "role": "Accounts User"
+  },
+  {
+   "role": "Accounts Manager"
+  }
+ ],
+ "timeout": 0
+}

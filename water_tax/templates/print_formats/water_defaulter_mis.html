@@ -1,0 +1,100 @@
+<html>
+<head>
+    <style>
+        @media print {
+            body {
+                font-family: Arial, sans-serif;
+                margin: 0;
+                padding: 20px;
+                font-size: 10px; /* Smaller font size */
+            }
+            #header {
+                background: #D8BFD8;
+                padding: 10px;
+                text-align: center;
+                margin-bottom: 20px;
+                font-size: 18px; /* Reduced header size */
+                border-radius: 5px;
+            }
+            .table {
+                width: 100%;
+                border-collapse: collapse;
+                margin-bottom: 20px;
+                table-layout: fixed; /* Ensures consistent column width */
+            }
+            .table th, .table td {
+                border: 1px solid #000;
+                text-align: center;
+                padding: 4px; /* Reduced padding */
+                font-size: 10px; /* Smaller font size */
+                word-wrap: break-word; /* Break long words */
+                white-space: normal; /* Allow wrapping */
+            }
+            .table th {
+                background-color: #f2f2f2;
+                font-weight: bold;
+            }
+            .highlight {
+                background-color: #FFB400;
+            }
+            .clearfix::after {
+                content: "";
+                display: table;
+                clear: both;
+            }
+        }
+    </style>
+</head>
+<body>
+    <p id="header">{{_('Water Charges Defaulter Consumer MIS')}}</p>
+    <table class="table">
+        <thead>
+            <tr>
+                <th>{{_('S.No')}}</th>
+                <th>{{_('ULB Code')}}</th>
+                <th>{{_('ULB Name')}}</th>
+                <th>{{_('Water ID')}}</th>
+                <th>{{_('Consumer Name')}}</th>
+                <th>{{_('Current Amount')}}</th>
+                <th>{{_('Penalty')}}</th>
+                <th>{{_('Arrear Amount')}}</th>
+                <th>{{_('Total Due Amount')}}</th>
+                <th>{{_('Billing Type')}}</th>
+                <th>{{_('Due From')}}</th>
+                <th>{{_('Zone')}}</th>
+                <th>{{_('Ward')}}</th>
+                <th>{{_('Colony')}}</th>
+                <th>{{_('Mobile Number')}}</th>
+                <th>{{_('Address')}}</th>
+
+            </tr>
+        </thead>
+        <tbody>
+            {% for transaction in transactions %}
+            <tr>
+                <td>{{ loop.index }}</td>
+                <td>{{ (transaction.ulb) or '' }}</td>
+                <td>{{ (transaction.ulb_name) or '' }}</td>
+                <td>{{ (transaction.name) or 0.00 }}</td>
+                <td>{{ (transaction.applicant_name_english) or "" }}</td>
+                <td>{{ (transaction.current_amount) or 0.00 }}</td>
+                <td>{{ (transaction.penalty) or 0.00 }}</td>
+                <td>{{ (transaction.arrear) or 0}}</td>
+                <td>{{ (transaction.total_due_amount) or '' }}</td>
+                <td>{{ (transaction.billing_type) or '' }}</td>
+                <td>{{ (transaction.due_from) or '' }}</td>
+                <td>{{ (transaction.zone) or '' }}</td>
+                <td>{{ (transaction.ward) or '' }}</td>
+                <td>{{ (transaction.colony) or '' }}</td>
+                <td>{{ (transaction.mobile_number) or '' }}</td>
+                <td>{{ (transaction.locality_english) or '' }}</td>
+
+
+
+               
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</body>
+</html>

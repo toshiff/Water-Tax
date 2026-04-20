@@ -1,0 +1,136 @@
+<html>
+<head>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari&display=swap');
+        body {
+            font-family: 'Noto Sans Devanagari', Arial, sans-serif;
+        } 
+        @media print {
+            body {
+                font-family: 'Noto Sans Devanagari', Arial, sans-serif;
+                margin: 0;
+                padding: 20px;
+                font-size: 12px;
+            }
+            #header {
+                background: #D8BFD8;
+                padding: 10px;
+                text-align: center;
+                margin-bottom: 20px;
+                font-size: 24px;
+                border-radius: 5px;
+            }
+            .table {
+                width: 100%;
+                border-collapse: collapse;
+                margin-bottom: 20px;
+            }
+            .table th, .table td {
+                border: 1px solid #000;
+                text-align: center;
+                padding: 8px;
+                font-size: 12px;
+            }
+            .table th {
+                background-color: #f2f2f2;
+                font-weight: bold;
+            }
+        }
+        .highlight {
+            background-color: #FFB400;
+        }
+        .clearfix::after {
+            content: "";
+            display: table;
+            clear: both;
+        }
+    </style>
+</head>
+<body>
+    <p id="header">{{_('Water Charges ')}}{{ report_title }}</p>
+    <div class="clearfix" style="margin-bottom:20px;">
+        <div class="highlight" style="width:20%; float: left;">
+        {% if title == "collection_summary" %}
+            <p><b>{{ _('Assessment Year') }}</b></p>
+        </div>
+        <div style="float: left; width:30%;">
+            <p>{{ assessment_year if assessment_year else 'None' }}
+            </p>
+        </div>
+        {% endif %}
+
+
+
+    </div>
+
+    {% if title == "collection_summary" %}
+    <table class="table">
+        <thead>
+            <tr>
+                <th>{{ _('S.No') }}</th>
+                <th>{{ _('Ward') }}</th>
+                <th>{{ _('Total Water Connection') }}</th>
+                <th>{{_('Current Year Demand')}}</th>
+                <th>{{_('Arrear Demand')}}</th>
+                <th>{{ _('Total Demand') }}</th>
+                <th>{{_('Current Year Collection')}}</th>
+                <th>{{_('Arrear Collection')}}</th>
+                <th>{{ _('Total Collection') }}</th>
+                <th>{{ _('Percentage') }}</th>
+
+            </tr>
+        </thead>
+        <tbody>
+            {% for transaction in transactions %}
+            <tr>
+                <td>{% if loop.last %}{% else %}{{ loop.index }}{% endif %}</td>
+                <td>{{ transaction.ward or '' }}</td>
+                <td>{{ transaction.total_connection or '' }}</td>
+                <td>{{ "{:.2f}".format(transaction.current_year_demand or 0) }}</td>
+                <td>{{ "{:.2f}".format(transaction.arrear_year_demand or 0) }}</td>
+                <td>{{ "{:.2f}".format(transaction.demand or 0) }}</td>
+                <td>{{ "{:.2f}".format(transaction.current_year_collection or 0) }}</td>
+                <td>{{ "{:.2f}".format(transaction.current_year_collection or 0) }}</td>
+                <td>{{ "{:.2f}".format(transaction.collection or 0) }}</td>
+                <td>{{ "{:.2f}".format(transaction.percentage or 0) }}%</td>
+
+
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>  
+    {% elif title == "ward_transactions" %}
+    <table class="table">
+        <thead>
+            <tr>
+                <th>{{ _('S.No') }}</th>
+                <th>{{ _('Transaction ID') }}</th>
+                <th>{{ _('Ward') }}</th>
+                <th>{{ _(' Zone') }}</th>
+                <th>{{ _('Total Payable') }}</th>
+                <th>{{ _('Collection Mode') }}</th>
+                <th>{{ _('Collected By') }}</th>
+                <th>{{ _('Collection Date') }}</th>
+                <th>{{ _('Billing Type') }}</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for transaction in transactions %}
+            <tr>
+                <td>{{ loop.index }}</td>
+                <td>{{ transaction.name or '' }}</td>
+                <td>{{ transaction.ward or '' }}</td>
+                <td>{{ transaction.zone or '' }}</td>
+                <td>{{ "{:.2f}".format(transaction.total_payable or 0) }}</td>
+                <td>{{ transaction.collection_type or '' }}</td>
+                <td>{{ transaction.owner or '' }}</td>
+                <td>{{ transaction.creation or '' }}</td>
+                <td>{{ transaction.billing_type or '' }}</td>
+
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>  
+    {% endif %}
+</body>
+</html>

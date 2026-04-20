@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        /* Consumer Container */
+        .consumer-container {
+            padding: 20px;
+            max-width: 100%;
+            width: 900px;
+            max-height: 60vh;
+            overflow-y: auto;
+            font-family: Arial, sans-serif;
+            background-color: #fff;
+            box-shadow: 0 1px 5px rgba(0, 0, 0, 0.1);
+            margin: 0 auto;
+            border: none;
+            outline: none;
+        }
+
+        /* Header */
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .title {
+            color: #0066cc;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        .close-btn {
+            padding: 6px 12px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            background-color: #fff;
+            cursor: pointer;
+            font-size: 14px;
+            transition: background-color 0.3s ease;
+        }
+
+        .close-btn:hover {
+            background-color: #f1f1f1;
+        }
+
+        /* Form Grid */
+        .form-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 10px;
+            margin-bottom: 5px;
+            border: none;
+            outline: none;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .form-label {
+            font-size: 14px;
+            font-weight: bold; /* Makes the text bold */
+     
+        }
+
+
+        .form-input {
+            padding: 8px 12px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            background-color: #f9f9f9;
+            color: #666;
+            cursor: not-allowed;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 1200px) {
+            .form-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .form-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .form-input {
+                font-size: 14px;
+                padding: 6px 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="consumer-container">
+        <div class="header">
+            <!-- <h2 class="title">Consumer Found</h2>
+            <button class="close-btn">Close</button> -->
+        </div>
+
+        <div class="form-grid">
+            <!-- Row 1 -->
+            <div class="form-group">
+                <label class="form-label">Application Number</label>
+                <input type="text" class="form-input" value="{{data.name}}" readonly>
+            </div>
+            <div class="form-group">
+                <label class="form-label">Consumer ID</label>
+                <input type="text" class="form-input" value="{{data.application_number}}" readonly>
+            </div>
+            <div class="form-group">
+                <label class="form-label">Application ID</label>
+                <input type="text" class="form-input" value="{{data.name}}" readonly>
+            </div>
+            <div class="form-group">
+                <label class="form-label">Name</label>
+                <input type="text" class="form-input" value="{{data.applicant_name_english}}" readonly>
+            </div>
+
+            <!-- Row 2 -->
+            <div class="form-group">
+                <label class="form-label">Address</label>
+                <input type="text" class="form-input" value="{{data.address}}" readonly>
+            </div>
+            <div class="form-group">
+                <label class="form-label">Zone</label>
+                <input type="text" class="form-input" value="{{data.zone}}" readonly>
+            </div>
+            <div class="form-group">
+                <label class="form-label">Ward</label>
+                <input type="text" class="form-input" value="{{data.ward}}" readonly>
+            </div>
+            <div class="form-group">
+                <label class="form-label">Colony</label>
+                <input type="text" class="form-input" value="{{data.colony}}" readonly>
+            </div>
+
+            <!-- Row 3 -->
+            <div class="form-group">
+                <label class="form-label">Mobile No.</label>
+                <input type="text" class="form-input" value="{{data.mobile_number}}" readonly>
+            </div>
+            <div class="form-group">
+                <label class="form-label">Connection Type</label>
+                <input type="text" class="form-input" value="{{data.connection_type}}" readonly>
+            </div>
+            <div class="form-group">
+                <label class="form-label">Connection Usage Type</label>
+                <input type="text" class="form-input" value="{{data.water_usage_type}}" readonly>
+            </div>
+            <div class="form-group">
+                <label class="form-label">Connection Usage Sub Type</label>
+                <input type="text" class="form-input" value="{{data.water_usage_sub_type}}" readonly>
+            </div>
+            <div class="form-group">
+                <label class="form-label">Connection Size</label>
+                <input type="text" class="form-input" value="{{data.connection_size}}" readonly>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

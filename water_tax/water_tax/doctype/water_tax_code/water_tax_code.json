@@ -1,0 +1,83 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-07-11 17:40:10.620182",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "water_charges_component_code",
+  "billing_type",
+  "usage_type",
+  "water_charges_code_description",
+  "water_charges_code_description_hindi",
+  "gl_code_credit",
+  "gl_code_debit"
+ ],
+ "fields": [
+  {
+   "fieldname": "water_charges_code_description",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Water Charges Code Description",
+   "reqd": 1
+  },
+  {
+   "fieldname": "water_charges_code_description_hindi",
+   "fieldtype": "Data",
+   "label": "Water Charges Code Description Hindi"
+  },
+  {
+   "fieldname": "gl_code_debit",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "GL Code Debit",
+   "options": "Account",
+   "reqd": 1
+  },
+  {
+   "fieldname": "gl_code_credit",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "GL Code Credit",
+   "options": "Account",
+   "reqd": 1
+  },
+  {
+   "fieldname": "billing_type",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Billing Type",
+   "options": "Water Billing Type",
+   "reqd": 1
+  },
+  {
+   "fieldname": "usage_type",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Usage type",
+   "options": "Water Usage Type",
+   "reqd": 1
+  },
+  {
+   "fieldname": "water_charges_component_code",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Water Charges Component Code",
+   "options": "Fees\nPenalty",
+   "reqd": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2024-11-15 14:37:03.436150",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Water Tax Code",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

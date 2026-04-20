@@ -1,0 +1,69 @@
+{
+ "actions": [],
+ "creation": "2025-08-01 17:46:03.978178",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "assessment_year",
+  "column_break_cexl",
+  "credit_from_date",
+  "credit_to_date",
+  "create_credit"
+ ],
+ "fields": [
+  {
+   "fieldname": "assessment_year",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Assessment Year",
+   "options": "Fiscal Year",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_cexl",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "create_credit",
+   "fieldtype": "Button",
+   "label": "Create Credit"
+  },
+  {
+   "fieldname": "credit_to_date",
+   "fieldtype": "Date",
+   "label": "Credit To Date"
+  },
+  {
+   "fieldname": "credit_from_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Credit From Date",
+   "reqd": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-08-05 14:36:23.304026",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Water Tax Credit Generation Tool",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Water Administrator",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

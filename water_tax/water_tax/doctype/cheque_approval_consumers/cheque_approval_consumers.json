@@ -1,0 +1,97 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-08-18 17:59:48.081787",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "transaction_id",
+  "connection_id",
+  "owner_name",
+  "bank_name",
+  "cheque_no",
+  "cheque_date",
+  "cheque_status",
+  "cheque_clear_date",
+  "token_no"
+ ],
+ "fields": [
+  {
+   "columns": 1,
+   "fieldname": "transaction_id",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Transaction ID"
+  },
+  {
+   "columns": 1,
+   "fieldname": "connection_id",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Connection ID",
+   "options": "Water Connection"
+  },
+  {
+   "columns": 1,
+   "fieldname": "owner_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Owner Name"
+  },
+  {
+   "columns": 1,
+   "fieldname": "bank_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Bank Name"
+  },
+  {
+   "columns": 1,
+   "fieldname": "cheque_no",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Cheque No"
+  },
+  {
+   "columns": 1,
+   "fieldname": "cheque_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Cheque Date"
+  },
+  {
+   "columns": 1,
+   "fieldname": "cheque_status",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Cheque Status"
+  },
+  {
+   "columns": 1,
+   "fieldname": "cheque_clear_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Cheque Clear Date"
+  },
+  {
+   "columns": 1,
+   "fieldname": "token_no",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Token No/ Rejection Remark"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2024-08-18 18:02:56.640770",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Cheque Approval Consumers",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

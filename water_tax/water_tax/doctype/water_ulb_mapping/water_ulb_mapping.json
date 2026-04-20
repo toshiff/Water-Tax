@@ -1,0 +1,270 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "autoname": "field:ulb",
+ "creation": "2024-07-15 16:41:14.806074",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "billing_penalty_and_rebate_tab",
+  "ulb_billing_period_and_due_date_section",
+  "ulb",
+  "billing_period",
+  "include_previous_year_arrears_in_penalty",
+  "column_break_qxgp",
+  "billing_due_date",
+  "depends_on_new_demand_structure",
+  "enable_lok_adalat_discount_editing",
+  "enable_seva_sulk",
+  "section_break_rhtg",
+  "water_tax_code_mapping",
+  "water_rate_config_mapping",
+  "water_penalty_configuration",
+  "section_break_vwum",
+  "advance_payment_mapping",
+  "section_break_cjsy",
+  "cheque_bounce_config",
+  "new_connection_configuration_tab",
+  "new_connection_application_gl_configuration_section",
+  "new_connection_tax_code_mapping",
+  "disconnection_and_reconnection_tab",
+  "disconnection_and_reconnection_gl_configuration_section",
+  "disconnection_and_reconnection_tax_code",
+  "ulb_wise_settings_tab",
+  "enable_katta_posting",
+  "post_collection_as_katta_date",
+  "column_break_dxqv",
+  "enable_other_payment_type",
+  "other_payment_details"
+ ],
+ "fields": [
+  {
+   "columns": 7,
+   "fieldname": "water_tax_code_mapping",
+   "fieldtype": "Table",
+   "label": "Water Tax Code Mapping",
+   "options": "Water Tax Code"
+  },
+  {
+   "fieldname": "ulb",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "ULB",
+   "options": "ULB",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "allow_bulk_edit": 1,
+   "fieldname": "water_rate_config_mapping",
+   "fieldtype": "Table",
+   "label": "Water Rate Config Mapping",
+   "options": "Water Tax Rate"
+  },
+  {
+   "fieldname": "column_break_qxgp",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "billing_period",
+   "fieldtype": "Select",
+   "label": "Billing Period",
+   "options": "Monthly\nBi-Monthly\nQuarterly\nYearly",
+   "reqd": 1
+  },
+  {
+   "fieldname": "section_break_rhtg",
+   "fieldtype": "Section Break",
+   "label": "Fees and Penalty Tax Code Mapping, and Rate Configuration"
+  },
+  {
+   "fieldname": "section_break_vwum",
+   "fieldtype": "Section Break",
+   "label": "Rebate Advance Configuration"
+  },
+  {
+   "columns": 6,
+   "fieldname": "advance_payment_mapping",
+   "fieldtype": "Table",
+   "label": "Advance Payment Mapping",
+   "options": "Water Advance Payment"
+  },
+  {
+   "fieldname": "billing_due_date",
+   "fieldtype": "Select",
+   "label": "Billing Due Date (In Days)",
+   "options": "5\n7\n10\n12\n15\n20\n30\n45",
+   "reqd": 1
+  },
+  {
+   "fieldname": "section_break_cjsy",
+   "fieldtype": "Section Break",
+   "label": "Cheque Bounce Penalty"
+  },
+  {
+   "fieldname": "cheque_bounce_config",
+   "fieldtype": "Table",
+   "label": "Cheque Bounce Config",
+   "options": "Cheque Bounce"
+  },
+  {
+   "fieldname": "billing_penalty_and_rebate_tab",
+   "fieldtype": "Tab Break",
+   "label": "Billing, Penalty, and Rebate  "
+  },
+  {
+   "fieldname": "new_connection_configuration_tab",
+   "fieldtype": "Tab Break",
+   "label": "New Connection Configuration"
+  },
+  {
+   "columns": 7,
+   "fieldname": "new_connection_tax_code_mapping",
+   "fieldtype": "Table",
+   "label": "New Connection Tax Code Mapping",
+   "options": "Water New Connection Tax Code"
+  },
+  {
+   "description": "Please avoid doing Duplicate Entries, Define Gl Code configuration for all Water Charges  Component",
+   "fieldname": "new_connection_application_gl_configuration_section",
+   "fieldtype": "Section Break",
+   "label": "New Connection Application GL Configuration"
+  },
+  {
+   "fieldname": "disconnection_and_reconnection_tab",
+   "fieldtype": "Tab Break",
+   "label": "Disconnection and Reconnection"
+  },
+  {
+   "fieldname": "ulb_billing_period_and_due_date_section",
+   "fieldtype": "Section Break",
+   "label": "ULB BIlling Period and Due Date"
+  },
+  {
+   "description": "Please avoid doing Duplicate Entries, Define Gl Code configuration for all Water Charges  Component",
+   "fieldname": "disconnection_and_reconnection_gl_configuration_section",
+   "fieldtype": "Section Break",
+   "label": "Disconnection and Reconnection GL Configuration  "
+  },
+  {
+   "fieldname": "disconnection_and_reconnection_tax_code",
+   "fieldtype": "Table",
+   "label": "Disconnection and Reconnection Tax Code",
+   "options": "Water Disconnection and Reconnection Tax Code"
+  },
+  {
+   "fieldname": "water_penalty_configuration",
+   "fieldtype": "Table",
+   "label": "Water Penalty Configuration",
+   "options": "Water Penatly Rate"
+  },
+  {
+   "fieldname": "ulb_wise_settings_tab",
+   "fieldtype": "Tab Break",
+   "label": "ULB wise Settings"
+  },
+  {
+   "default": "0",
+   "fieldname": "enable_katta_posting",
+   "fieldtype": "Check",
+   "label": "Enable Katta Posting"
+  },
+  {
+   "default": "0",
+   "depends_on": "enable_katta_posting",
+   "fieldname": "post_collection_as_katta_date",
+   "fieldtype": "Check",
+   "label": "Post Collection as Katta Date"
+  },
+  {
+   "default": "0",
+   "description": "If it is checked, System Will Read and Write data in New Demand Table\"",
+   "fieldname": "depends_on_new_demand_structure",
+   "fieldtype": "Check",
+   "label": "Depends on New Demand Structure"
+  },
+  {
+   "default": "0",
+   "description": "Enable this option to include arrears from the previous financial year when calculating penalties.",
+   "fieldname": "include_previous_year_arrears_in_penalty",
+   "fieldtype": "Check",
+   "label": "Include Previous Year Arrears in Penalty"
+  },
+  {
+   "default": "0",
+   "description": "Enable this option to allow users to manually edit the Lok Adalat discount amount on cashdesk ",
+   "fieldname": "enable_lok_adalat_discount_editing",
+   "fieldtype": "Check",
+   "label": "Enable Lok Adalat Discount Editing"
+  },
+  {
+   "default": "0",
+   "fieldname": "enable_seva_sulk",
+   "fieldtype": "Check",
+   "label": "Enable Seva Sulk"
+  },
+  {
+   "fieldname": "column_break_dxqv",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "enable_other_payment_type",
+   "fieldtype": "Check",
+   "label": "Enable Other Payment Type"
+  },
+  {
+   "depends_on": "eval: doc.enable_other_payment_type == 1",
+   "fieldname": "other_payment_details",
+   "fieldtype": "Table",
+   "label": "Other Payment Details",
+   "mandatory_depends_on": "eval: doc.enable_other_payment_type == 1",
+   "options": "Other Payments Detials"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-05-26 16:10:07.886795",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Water ULB Mapping",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "import": 1,
+   "read": 1,
+   "role": "Water Administrator",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "read": 1,
+   "role": "Water HOD",
+   "select": 1
+  },
+  {
+   "read": 1,
+   "role": "Water CMO",
+   "select": 1
+  },
+  {
+   "read": 1,
+   "role": "Water Clerk",
+   "select": 1
+  },
+  {
+   "read": 1,
+   "role": "Water Accountant",
+   "select": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

@@ -1,0 +1,238 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "MRR-.######",
+ "creation": "2025-02-05 18:02:35.301296",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "customer_details_section",
+  "ulb",
+  "consumer_name",
+  "colony",
+  "connection_size",
+  "column_break_qcne",
+  "water_connection_id",
+  "address",
+  "connection_type",
+  "column_break_vido",
+  "old_water_id",
+  "zone",
+  "usage_type",
+  "column_break_iknc",
+  "meter_number",
+  "ward",
+  "usage_sub_type",
+  "meter_reading_details_section",
+  "meter_reading",
+  "column_break_lknd",
+  "column_break_gpnk",
+  "column_break_wjwc",
+  "attach_document_section",
+  "attach",
+  "column_break_ssvd",
+  "discription",
+  "column_break_orqw",
+  "section_break_jqeu",
+  "remarks",
+  "column_break_nvbw"
+ ],
+ "fields": [
+  {
+   "fieldname": "customer_details_section",
+   "fieldtype": "Section Break",
+   "label": "Customer Details"
+  },
+  {
+   "fieldname": "ulb",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "ULB",
+   "options": "ULB",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "consumer_name",
+   "fieldtype": "Data",
+   "label": "Consumer Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "colony",
+   "fieldtype": "Data",
+   "label": "Colony ",
+   "read_only": 1
+  },
+  {
+   "fieldname": "connection_size",
+   "fieldtype": "Link",
+   "label": "Connection Size ",
+   "options": "Water Connection Size",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_qcne",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "water_connection_id",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Water Connection ID",
+   "options": "Water",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "address",
+   "fieldtype": "Data",
+   "label": "Address",
+   "read_only": 1
+  },
+  {
+   "fieldname": "connection_type",
+   "fieldtype": "Link",
+   "label": "Connection Type ",
+   "options": "Water Connection Type",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_vido",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "old_water_id",
+   "fieldtype": "Data",
+   "label": "Old Water Id",
+   "read_only": 1
+  },
+  {
+   "fieldname": "zone",
+   "fieldtype": "Data",
+   "label": "Zone ",
+   "read_only": 1
+  },
+  {
+   "fieldname": "usage_type",
+   "fieldtype": "Link",
+   "label": "Usage Type ",
+   "options": "Water Usage Type",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_iknc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "meter_number",
+   "fieldtype": "Data",
+   "label": "Meter Number ",
+   "read_only": 1
+  },
+  {
+   "fieldname": "ward",
+   "fieldtype": "Data",
+   "label": "Ward ",
+   "read_only": 1
+  },
+  {
+   "fieldname": "usage_sub_type",
+   "fieldtype": "Link",
+   "label": "Usage Sub Type ",
+   "options": "Water Usage Sub Type",
+   "read_only": 1
+  },
+  {
+   "fieldname": "meter_reading_details_section",
+   "fieldtype": "Section Break",
+   "label": "Meter Reading Details"
+  },
+  {
+   "fieldname": "column_break_lknd",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_gpnk",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_wjwc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_jqeu",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Remarks",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_nvbw",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "meter_reading",
+   "fieldtype": "Float",
+   "label": "Meter Reading",
+   "read_only": 1
+  },
+  {
+   "fieldname": "attach_document_section",
+   "fieldtype": "Section Break",
+   "label": "Attach Document"
+  },
+  {
+   "fieldname": "attach",
+   "fieldtype": "Attach",
+   "label": "Attach",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_ssvd",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "discription",
+   "fieldtype": "Data",
+   "label": "Discription",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_orqw",
+   "fieldtype": "Column Break"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-02-11 17:47:37.821018",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Meter Reading Reverse",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

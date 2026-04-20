@@ -1,0 +1,75 @@
+{
+ "actions": [],
+ "allow_copy": 1,
+ "autoname": "format:WT-BMC-C{date}",
+ "creation": "2025-05-23 15:19:09.109188",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_ckop",
+  "date",
+  "column_break_hcya",
+  "water_collection_section",
+  "w_collection"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_ckop",
+   "fieldtype": "Section Break",
+   "read_only": 1
+  },
+  {
+   "fieldname": "date",
+   "fieldtype": "Date",
+   "label": "Date",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_hcya",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "water_collection_section",
+   "fieldtype": "Section Break",
+   "label": "Water Collection",
+   "read_only": 1
+  },
+  {
+   "fieldname": "w_collection",
+   "fieldtype": "Table",
+   "options": "Water Tax BMC Collection",
+   "read_only": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "hide_toolbar": 1,
+ "in_create": 1,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-05-30 15:46:09.007925",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Water Tax BMC Collection Data",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Water Administrator",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "read_only": 1,
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

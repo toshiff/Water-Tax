@@ -1,0 +1,89 @@
+<style>
+    .cash-total-section {
+        margin-top: 20px;
+    }
+
+    .button-container {
+        display: flex;
+        justify-content: flex-end;
+        gap: 10px;
+        margin-bottom: 15px;
+    }
+
+    .download-btn {
+        padding: 6px 12px;
+        border-radius: 4px;
+        border: 1px solid #ddd;
+        background-color: #fff;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        gap: 5px;
+    }
+
+    .download-btn img {
+        width: 16px;
+        height: 16px;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        background-color: white;
+        box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+
+    th {
+        background-color: #f0f8ff;
+        padding: 12px;
+        text-align: left;
+        font-weight: bold;
+        border-bottom: 2px solid #dee2e6;
+    }
+
+    td {
+        padding: 12px;
+        border-bottom: 1px solid #dee2e6;
+        color: #666;
+    }
+
+    .view-btn {
+        color: #0066cc;
+        cursor: pointer;
+    }
+
+</style>
+<div class="cash-total-section">
+
+    <div class="button-container">
+        <button class="downloadExcel btn btn-sm btn-primary" style="margin-right: 10px;"><i class="fa fa-file-excel-o" aria-hidden="true"></i> Excel</button>
+            <button class="downloadPDF btn btn-sm btn-primary"><i class="fa fa-file-pdf-o" aria-hidden="true"></i> PDF</button>
+    </div>
+    <table>
+        <thead>
+            <tr>
+            {% for i in table_data.columns%}
+                <th style="background-color: #f2f2f2;"> {{i}}</th>
+            {% endfor %}
+            </tr>
+        </thead>
+        <tbody>
+            {% for i in table_data.data %}
+            <tr>
+                <td>{{ i.ulb}} </td>
+                <td>{{i.ward}}</td>
+                <td>{{i.zone}}</td> 
+                <td>{{i.receipt_number}}</td>
+                <td>{{i.receipt_date}}</td>
+                <td>{{i.amount}}</td>
+                <td>{{i.water}}</td>
+                <td>{{i.applicant_name_english}}</td>
+                <td>{{i.address}}</td> 
+                <td>{{i.mobile_number}}</td>
+              
+                   
+            </tr>
+            {% endfor %}  
+        </tbody>
+    </table>
+</div>

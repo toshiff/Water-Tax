@@ -1,0 +1,29 @@
+{
+ "content": null,
+ "creation": "2024-11-07 16:46:25.160418",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 3,
+ "modified": "2025-06-17 12:45:01.673055",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "water-missing-connec",
+ "owner": "Administrator",
+ "page_name": "water-missing-connec",
+ "roles": [
+  {
+   "role": "Water HOD"
+  },
+  {
+   "role": "Water CMO"
+  },
+  {
+   "role": "Water Administrator"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Missing Connection Creation"
+}

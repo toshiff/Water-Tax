@@ -1,0 +1,29 @@
+{
+ "content": null,
+ "creation": "2024-11-04 11:37:54.428122",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2024-11-07 17:21:58.152806",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "delete-bill-payment",
+ "owner": "Administrator",
+ "page_name": "delete-bill-payment",
+ "roles": [
+  {
+   "role": "Water HOD"
+  },
+  {
+   "role": "Water CMO"
+  },
+  {
+   "role": "Water Administrator"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Delete Bill Payment Receipt"
+}

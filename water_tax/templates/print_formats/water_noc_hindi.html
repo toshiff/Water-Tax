@@ -1,0 +1,120 @@
+
+<style>
+    .certificate {
+        max-width: 100%;
+        max-height:100%;
+        margin: 0 auto;
+        padding: 20px;
+        border: 1px solid #000;
+        font-size:12;
+    }
+    .certificate-header {
+        text-align: center;
+        margin-bottom: 20px;
+    }
+    .certificate-header h1 {
+        font-size: 1.5em;
+        margin: 0;
+    }
+    .certificate-header .date {
+        text-align: right;
+        font-size: 1em;
+        margin-top: 5px;
+    }
+    .certificate-title {
+        text-align: center;
+        margin: 20px 0;
+        font-size: 1.3em;
+        text-decoration: underline;
+    }
+    .certificate-content {
+        margin-bottom: 20px;
+        font-size: 1em;
+    }
+    .certificate-content strong {
+        font-weight: bold;
+    }
+    .highlight {
+        font-weight: bold;
+        color: #201b1b; /* Highlight text in red */
+    }
+    .footer {
+        margin-top: 20px;
+        font-size: 0.9em;
+        text-align: center;
+        color: #0e0d0d
+    }
+    .watermark-container {
+        position: relative;
+        background-image: url('/files/logo.png'); /* Adjust the path as needed */
+        background-size: 400px;
+        background-repeat: no-repeat;
+        background-position: center;
+        opacity: 1;
+        z-index: 1;
+    }
+    
+    .watermark-overlay {
+        position: relative;
+        z-index: 2;
+        background-color: rgba(255, 255, 255, 0.8); /* Semi-transparent white background */
+        padding: 10px;
+    }
+    
+    </style>
+  {% set obj = frappe.get_doc("Water Applicant Details", {'parent': doc.name}) if frappe.db.exists("Water Applicant Details", {'parent': doc.name}) else None %}
+  {% set ulb_name = frappe.db.get_value("ULB", doc.ulb, "ulb_name") %}
+  {% set colony = frappe.db.get_value("Colony", doc.colony, "colony") %}
+
+  
+  <div class="watermark-container">
+      <div class="watermark-overlay">
+          
+  <div class="certificate" style="border: 2px solid black; padding: 20px; border-radius: 10px; margin: 20px;">
+      <div class="certificate-header">
+          <br>
+          <h1><strong>{{ ulb_name if ulb_name else "एन/ए" }}</strong></h1><br>
+       <div style="display: flex; justify-content: space-between; align-items: center; margin: 0 10px;">
+      <p style="text-align: left; margin: 0;">
+          <strong>{{ _("प्रमाण पत्र क्रमांक:") }}</strong> 1
+      </p>
+      <p style="text-align: right; margin: 0;">
+          <strong>{{ _("दिनांक:") }}</strong> {{ frappe.utils.formatdate(frappe.utils.today(), "dd.MM.yyyy") }}
+      </p>
+  </div>
+  
+      </div>
+  
+      <div class="certificate-title"><strong>{{ _("नो ड्यूज प्रमाण पत्र") }}</strong></div>
+  
+      <div class="certificate-content">
+          <p>यह प्रमाणित किया जाता है कि <strong>{{ obj.applicant_name_english if obj else "" }}</strong> <strong>ई-नगर पालिका</strong> पोर्टल पर पंजीकृत है, जिसका पता है <span class="highlight">
+              {{ _("क्षेत्र-") }}{{ doc.zone if doc.zone else "" }}, {{ _("वार्ड-") }}{{ doc.ward if doc.ward else "" }}, {{ _("घर/नं.") }}{{ doc.house_no_english if doc.house_no_english else "" }}, {{ _("स्थान") }}{{ doc.locality_english if doc.locality_english else "" }}, 
+              {{ _("कॉलोनी-") }}{{ colony if colony else "" }}, {{ _("शहर-") }}{{ doc.city if doc.city else "" }}, {{ _("पिनकोड-") }}{{ doc.postal_code if doc.postal_code else "" }}</span></p>
+          
+          <p>जल कनेक्शन आईडी <strong>{{ doc.name }}</strong> निम्नलिखित उपयोग विवरणों के साथ:</p>
+           <ul>
+              <li><strong>कनेक्शन प्रकार:</strong> {{ doc.connection_type }}</li>
+              <li><strong>उपयोग प्रकार:</strong> {{ doc.water_usage_type }}</li>
+              <li><strong>उपयोग उप प्रकार:</strong> {{ doc.water_usage_sub_type }}</li>
+              <li><strong>बिलिंग प्रकार:</strong> {{ doc.billing_type }}</li>
+              <li><strong>कनेक्शन आकार:</strong> {{ doc.connection_size }}</li>
+          </ul>
+  
+          <p>वित्तीय वर्ष (वर्तमान वर्ष 2024-25) तक की बकाया राशि, ट्रांजैक्शन आईडी <span class="highlight">(WCD-2024-014442)</span> दिनांक (<span class="highlight">dd-mm-yyyy</span>) के साथ <span class="highlight">₹1,987,160</span>/- है।</p>
+  
+          <p>ई-नगर पालिका पोर्टल पर इस उपभोक्ता के लिए कोई लंबित शुल्क या अन्य बकाया नहीं हैं।</p><br>
+  
+          <p style="text-align: center;">यह नो ड्यूज प्रमाण पत्र आवेदक के अनुरोध के अनुसार जारी किया गया है।</p>
+      </div>
+     <br><br>
+      <div class="footer">
+              <p style="text-align:right;font-size:15px; margin-right:40px;">{{ frappe.get_fullname(frappe.session.user) }}</p>
+              <p style="text-align:right;font-size:15px; margin-right:10px;">{{ _('जल कर / राजस्व अधिकारी') }}</p>
+              <p style="text-align:right;font-size:15px; margin-right:20px;">{{ ulb_name if ulb_name else "एन/ए" }}</p>
+      </div>
+      <br><br><br><br>
+         <p style="text-align:right; font-size: 13px;"> <b>नोट: {{ _('यह एक सिस्टम द्वारा उत्पन्न रसीद/प्रमाण पत्र है और इसे हस्ताक्षर की आवश्यकता नहीं है।') }}</b></p>
+  
+  </div>
+  

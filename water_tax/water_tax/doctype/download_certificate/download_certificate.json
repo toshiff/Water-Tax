@@ -1,0 +1,126 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-08-06 12:44:54.370000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "search_criteria_section",
+  "ulb",
+  "column_break_xqgk",
+  "certificate_type",
+  "column_break_emhy",
+  "water_connection_id",
+  "column_break_vddw",
+  "mobile_number",
+  "section_break_xwgh",
+  "buttons_html",
+  "search_result_section",
+  "consumer_details",
+  "section_break_vdju",
+  "download_button"
+ ],
+ "fields": [
+  {
+   "fieldname": "search_criteria_section",
+   "fieldtype": "Section Break",
+   "label": "Search Criteria"
+  },
+  {
+   "fieldname": "ulb",
+   "fieldtype": "Link",
+   "label": "ULB Code",
+   "options": "ULB"
+  },
+  {
+   "fieldname": "column_break_xqgk",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_emhy",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_vddw",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "mobile_number",
+   "fieldtype": "Data",
+   "label": "Mobile Number"
+  },
+  {
+   "fieldname": "section_break_xwgh",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "buttons_html",
+   "fieldtype": "HTML",
+   "label": "Buttons HTML"
+  },
+  {
+   "fieldname": "section_break_vdju",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "download_button",
+   "fieldtype": "HTML",
+   "label": "Download Button"
+  },
+  {
+   "fieldname": "certificate_type",
+   "fieldtype": "Select",
+   "label": "Certificate Type",
+   "options": "Water Connection\nWater Charges Apply for NOC"
+  },
+  {
+   "fieldname": "water_connection_id",
+   "fieldtype": "Link",
+   "label": "Water Connection ID",
+   "options": "Water Connection"
+  },
+  {
+   "fieldname": "search_result_section",
+   "fieldtype": "Section Break",
+   "label": "Search Result"
+  },
+  {
+   "fieldname": "consumer_details",
+   "fieldtype": "Table",
+   "label": "Consumer Details",
+   "options": "Water Consumer Details"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2024-10-30 15:18:32.459238",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Download Certificate",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "read": 1,
+   "role": "Water HOD",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "read": 1,
+   "role": "Water CMO",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "read": 1,
+   "role": "Water Administrator",
+   "select": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

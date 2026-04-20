@@ -1,0 +1,45 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-08-14 01:35:38.701559",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "joint_owner_name",
+  "father_name",
+  "aadhar"
+ ],
+ "fields": [
+  {
+   "fieldname": "joint_owner_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Joint Owner Name"
+  },
+  {
+   "fieldname": "father_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Father Name"
+  },
+  {
+   "fieldname": "aadhar",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Aadhar"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2024-08-14 01:36:36.936100",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Water Desk Joint Owner",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

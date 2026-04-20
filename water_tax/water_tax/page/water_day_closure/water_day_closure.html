@@ -1,0 +1,168 @@
+<style>
+    * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        font-family: Arial, sans-serif;
+    }
+
+    body {
+        padding: 20px;
+        background-color: #f5f5f5;
+    }
+
+    .total-collection {
+        margin-bottom: 30px;
+    }
+
+    .collection-header {
+        color: #0066cc;
+        margin-bottom: 15px;
+        font-size: 18px;
+    }
+
+    .collection-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 15px;
+        margin-bottom: 30px;
+    }
+
+    .collection-input {
+        padding: 8px 12px;
+        border: 1px solid #ddd;
+        border-radius: 4px;
+        width: 100%;
+        font-size: 14px;
+    }
+
+    .cash-total-section {
+        margin-top: 20px;
+        max-width: 100%;
+        overflow-x: auto; /* Enables horizontal scroll */
+    }
+
+    .cash-total-section table {
+        min-width: 1200px; /* Adjust the minimum width as needed */
+    }
+
+    .button-container {
+        display: flex;
+        justify-content: flex-end;
+        gap: 10px;
+        margin-bottom: 15px;
+    }
+
+    .download-btn {
+        padding: 6px 12px;
+        border-radius: 4px;
+        border: 1px solid #ddd;
+        background-color: #fff;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        gap: 5px;
+    }
+
+    .download-btn img {
+        width: 16px;
+        height: 16px;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        background-color: white;
+        box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+
+    th {
+        background-color: #f0f8ff;
+        padding: 12px;
+        text-align: left;
+        font-weight: bold;
+        border-bottom: 2px solid #dee2e6;
+        text-align: center;
+    }
+
+    td {
+        padding: 12px;
+        border-bottom: 1px solid #dee2e6;
+        color: #666;
+    }
+
+    .view-btn {
+        color: #0066cc;
+        cursor: pointer;
+    }
+
+    .search-icon {
+        color: #0066cc;
+        text-align: center;
+    }
+    .report-table-container{
+        text-align: center;
+    }
+    
+</style>
+
+<div class="total-collection">
+    <h2 class="collection-header">Total Collection</h2>
+    <div class="collection-grid">
+            
+        {% for item in total_amount_data %}
+        {% if (item.credit_type == "Cash Payment") || (item.credit_type == "Cheque Payment")  %}
+        <div>
+            <label>{{ item.credit_type }} </label>
+            <input type="text" class="collection-input" value="{{ item.total_amount }}" readonly>
+        </div>
+        {% endif %}
+         {% endfor %}
+    </div>
+</div>
+<div class="cash-total-section">
+    <div class="button-container">
+        <button class="downloadExcel btn btn-sm btn-primary" style="margin-right: 10px;"><i class="fa fa-file-excel-o" aria-hidden="true"></i> Excel</button>
+        <button class="downloadPDF btn btn-sm btn-primary"><i class="fa fa-file-pdf-o" aria-hidden="true"></i> PDF</button>
+
+        {% if show_confirm_button %}
+            <button id="confirm_day_closure" class="btn btn-sm btn-primary">Confirm Day Closure</button>
+        {% endif %}
+    </div>
+    <div class="report-table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th style="width: 150px;">Transaction ID</th>
+                    <th style="width: 120px;">Connection ID</th>
+                    <th style="width: 250px;">Owner Name</th>
+                    <th style="width: 80px;">Mobile No.</th>
+                    <th style="width: 80px;">Total Amount</th>
+                    <th style="width: 80px;"> View</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for row in table_data.data %}
+                <tr data-transaction_date="{{ row.transaction_date }}" 
+                data-transaction_time="{{ row.transaction_time }}" 
+                data-day_closure_status="{{ row.day_closure_status }}" 
+                data-closure_date="{{ row.closure_date }}" 
+                data-owner="{{ row.owner }}"
+                >
+                    <td>{{ row.reference_document }}</td>
+                    <td>{{ row.water_id }}</td>
+                    <td>{{ row.consumer_name }}</td>
+                    <td>{{ row.mobile_number }}</td>
+                    <td>{{ row.total_current_amount_arrear }}</td>
+                    <td class="view-button" onclick="handleViewButtonClick(event)">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M10 2a8 8 0 105.3 14.3l5.4 5.4a1 1 0 001.4-1.4l-5.4-5.4A8 8 0 0010 2zm0 2a6 6 0 110 12 6 6 0 010-12z"/>
+                        </svg>
+                    </td>
+                </tr>
+            {% endfor %}
+            </tbody>
+        </table>
+    </div>
+</div>
+

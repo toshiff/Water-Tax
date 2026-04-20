@@ -1,0 +1,98 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-03-04 14:32:04.288570",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "ulb",
+  "ulb_name",
+  "total_water_with_dues",
+  "column_break_mmmv",
+  "sms_template_name",
+  "sms_template_id",
+  "sms_content",
+  "start_sending"
+ ],
+ "fields": [
+  {
+   "fetch_from": "ulb.ulb_name",
+   "fieldname": "ulb_name",
+   "fieldtype": "Data",
+   "label": "ULB Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_mmmv",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "sms_template_name",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "SMS Template Name",
+   "options": "ENP SMS Template",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "sms_template_name.template_id",
+   "fieldname": "sms_template_id",
+   "fieldtype": "Data",
+   "label": "SMS Template ID",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "sms_template_name.message",
+   "fieldname": "sms_content",
+   "fieldtype": "Long Text",
+   "label": "SMS Content",
+   "read_only": 1
+  },
+  {
+   "fieldname": "start_sending",
+   "fieldtype": "Button",
+   "label": "Start Sending"
+  },
+  {
+   "fieldname": "ulb",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "ULB",
+   "options": "ULB",
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "total_water_with_dues",
+   "fieldtype": "Int",
+   "hidden": 1,
+   "label": "Total Water With Dues",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-07-31 11:56:57.649805",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Water Tax SMS Utility",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,854 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "WDIS-.YY.-.######.",
+ "creation": "2024-07-12 15:18:23.359502",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "details_of_applicant_tab",
+  "details_of_applicant_section",
+  "ulb",
+  "email_id",
+  "address",
+  "connection_type",
+  "billing_type",
+  "ulb_name",
+  "column_break_ildn",
+  "water_connection_id",
+  "samagra_id",
+  "ward",
+  "connection_usage_type",
+  "meter_number",
+  "column_break_wrfl",
+  "consumer_name",
+  "adhaar_number",
+  "zone",
+  "connection_usage_sub_type",
+  "property_id",
+  "column_break_fynz",
+  "mobile_number",
+  "old_water_id",
+  "colony_name",
+  "connection_size",
+  "rental_id",
+  "colony",
+  "disconnection_details_tab",
+  "disconnection_detail_section",
+  "disconnection_type",
+  "dues_detail_section",
+  "total_due",
+  "column_break_geaz",
+  "pay_dues_html",
+  "payment_method_section",
+  "due_cash",
+  "column_break_dgzp",
+  "due_cheque",
+  "section_break_cfnq",
+  "due_cheque_issue_date",
+  "due_cheque_status",
+  "column_break_rin8",
+  "due_cheque_number",
+  "column_break_hyov",
+  "due_account_holder_name",
+  "column_break_2ckj",
+  "due_bank_name",
+  "attachment_section",
+  "attach_receipt",
+  "column_break_ottx",
+  "receipt_description",
+  "column_break_gjep",
+  "other",
+  "column_break_bepi",
+  "other_description",
+  "section_break_cnlb",
+  "html_term",
+  "section_break_bzst",
+  "preview_button",
+  "workflow_tab",
+  "application_number",
+  "column_break_ncri",
+  "applied_by",
+  "demand_date",
+  "section_break_chbe",
+  "cityulb_name",
+  "column_break_ymxi",
+  "is_digitally_signed",
+  "esigned_cerificate_url",
+  "certificate_url",
+  "column_break_wejp",
+  "workflow_section",
+  "approval_attachment",
+  "charges_and_payments_tab",
+  "charges_section",
+  "disconnection_charges",
+  "column_break_fbqx",
+  "other_charges",
+  "column_break_sqmh",
+  "ref_doc",
+  "section_break_ebdr",
+  "total_charges",
+  "column_break_hhxa",
+  "cheque_approved_for_clear_dues",
+  "column_break_nvyf",
+  "cheque_approved",
+  "mode_of_payments_section",
+  "cash",
+  "column_break_utbq",
+  "cheque",
+  "column_break_aitc",
+  "pos",
+  "column_break_djsx",
+  "upi",
+  "section_break_wtso",
+  "cheque_date",
+  "pos_reference_number",
+  "epay_transaction_number",
+  "column_break_lami",
+  "cheque_number",
+  "edc_bank_name",
+  "epay_bank_name",
+  "column_break_cgzr",
+  "cheque_drawer_name",
+  "bank_card_name",
+  "epay_bank_date",
+  "column_break_comw",
+  "cheque_bank_name",
+  "card_last_four_digits",
+  "organization_name",
+  "section_break_cvkb",
+  "billing_date",
+  "column_break_usec",
+  "payment_collected_by",
+  "section_break_ceye",
+  "demand_and_credits"
+ ],
+ "fields": [
+  {
+   "fieldname": "ulb",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "ULB Code",
+   "options": "ULB",
+   "read_only": 1
+  },
+  {
+   "fieldname": "property_id",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Property ID",
+   "read_only": 1
+  },
+  {
+   "fieldname": "ward",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Ward",
+   "read_only": 1
+  },
+  {
+   "fieldname": "address",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Address",
+   "read_only": 1
+  },
+  {
+   "fieldname": "rental_id",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Rental ID",
+   "read_only": 1
+  },
+  {
+   "fieldname": "connection_type",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Connection Type",
+   "options": "Water Connection Type",
+   "read_only": 1
+  },
+  {
+   "fieldname": "connection_size",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Connection Size",
+   "options": "Water Connection Size",
+   "read_only": 1
+  },
+  {
+   "fieldname": "meter_number",
+   "fieldtype": "Data",
+   "label": "Meter Number\u2028",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_ildn",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "zone",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Zone",
+   "read_only": 1
+  },
+  {
+   "fieldname": "colony",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "in_list_view": 1,
+   "label": "Colony",
+   "read_only": 1
+  },
+  {
+   "fieldname": "connection_usage_type",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Connection Usage Type",
+   "options": "Water Usage Type",
+   "read_only": 1
+  },
+  {
+   "fieldname": "connection_usage_sub_type",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Connection Usage Sub Type",
+   "options": "Water Usage Sub Type",
+   "read_only": 1
+  },
+  {
+   "fieldname": "disconnection_detail_section",
+   "fieldtype": "Section Break",
+   "label": "Disconnection Detail"
+  },
+  {
+   "fieldname": "disconnection_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Disconnection Type",
+   "options": "Permanent\nTemporary"
+  },
+  {
+   "fieldname": "dues_detail_section",
+   "fieldtype": "Section Break",
+   "label": "Dues Detail"
+  },
+  {
+   "fieldname": "attachment_section",
+   "fieldtype": "Section Break",
+   "label": "Attachment"
+  },
+  {
+   "fieldname": "section_break_cnlb",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "workflow_tab",
+   "fieldtype": "Tab Break",
+   "hidden": 1,
+   "label": "Workflow / Attachment"
+  },
+  {
+   "fieldname": "application_number",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Application Number",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_ncri",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "ULB",
+   "fieldname": "applied_by",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Applied By",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_chbe",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "cityulb_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "City/ULB Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "workflow_section",
+   "fieldtype": "Section Break",
+   "label": "Workflow"
+  },
+  {
+   "fieldname": "approval_attachment",
+   "fieldtype": "Table",
+   "label": "Approval Attachment",
+   "options": "Approval Attachment",
+   "read_only": 1
+  },
+  {
+   "fieldname": "details_of_applicant_tab",
+   "fieldtype": "Tab Break",
+   "label": "Details of Applicant"
+  },
+  {
+   "fieldname": "disconnection_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Connection Details"
+  },
+  {
+   "fieldname": "details_of_applicant_section",
+   "fieldtype": "Section Break",
+   "label": "Details of Applicant"
+  },
+  {
+   "fieldname": "column_break_wrfl",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_fynz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "attach_receipt",
+   "fieldtype": "Attach",
+   "in_list_view": 1,
+   "label": "Attach Receipt",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_geaz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_ottx",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_gjep",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "other",
+   "fieldtype": "Attach",
+   "in_list_view": 1,
+   "label": "Other"
+  },
+  {
+   "fieldname": "column_break_bepi",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "other_description",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Description"
+  },
+  {
+   "fieldname": "water_connection_id",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Water Connection ID",
+   "options": "Water",
+   "read_only": 1
+  },
+  {
+   "fieldname": "old_water_id",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Old Water ID",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_bzst",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "preview_button",
+   "fieldtype": "HTML",
+   "label": "Preview Button"
+  },
+  {
+   "fieldname": "receipt_description",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Description"
+  },
+  {
+   "fieldname": "consumer_name",
+   "fieldtype": "Data",
+   "label": "Consumer Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "email_id",
+   "fieldtype": "Data",
+   "label": "Email ID",
+   "read_only": 1
+  },
+  {
+   "fieldname": "samagra_id",
+   "fieldtype": "Data",
+   "label": "Samagra ID",
+   "read_only": 1
+  },
+  {
+   "fieldname": "mobile_number",
+   "fieldtype": "Data",
+   "label": "Mobile Number",
+   "read_only": 1
+  },
+  {
+   "fieldname": "adhaar_number",
+   "fieldtype": "Data",
+   "label": "Adhaar Number",
+   "read_only": 1
+  },
+  {
+   "fieldname": "html_term",
+   "fieldtype": "HTML",
+   "label": "HTML Term"
+  },
+  {
+   "depends_on": "eval:doc.total_due!=0",
+   "fieldname": "pay_dues_html",
+   "fieldtype": "HTML",
+   "label": "Pay Dues HTML"
+  },
+  {
+   "fieldname": "other_charges",
+   "fieldtype": "Float",
+   "label": "Other Charges",
+   "no_copy": 1
+  },
+  {
+   "fieldname": "column_break_wejp",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "total_charges",
+   "fieldtype": "Float",
+   "label": "Total Charges",
+   "no_copy": 1
+  },
+  {
+   "fieldname": "charges_section",
+   "fieldtype": "Section Break",
+   "label": "Charges"
+  },
+  {
+   "fieldname": "disconnection_charges",
+   "fieldtype": "Float",
+   "label": "Disconnection Charges",
+   "no_copy": 1
+  },
+  {
+   "fieldname": "billing_type",
+   "fieldtype": "Link",
+   "label": "Billing Type",
+   "options": "Water Billing Type",
+   "read_only": 1
+  },
+  {
+   "default": "0.00",
+   "fieldname": "total_due",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Total Due",
+   "read_only": 1
+  },
+  {
+   "fieldname": "charges_and_payments_tab",
+   "fieldtype": "Tab Break",
+   "hidden": 1,
+   "label": "Charges & Payments"
+  },
+  {
+   "fieldname": "column_break_ymxi",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_fbqx",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_ebdr",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "mode_of_payments_section",
+   "fieldtype": "Section Break",
+   "label": "Mode of Payments"
+  },
+  {
+   "default": "0",
+   "fieldname": "cash",
+   "fieldtype": "Check",
+   "label": "Cash",
+   "no_copy": 1
+  },
+  {
+   "fieldname": "column_break_utbq",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "cheque",
+   "fieldtype": "Check",
+   "label": "Cheque",
+   "no_copy": 1
+  },
+  {
+   "fieldname": "column_break_aitc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "pos",
+   "fieldtype": "Check",
+   "label": "POS",
+   "no_copy": 1
+  },
+  {
+   "fieldname": "column_break_djsx",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "upi",
+   "fieldtype": "Check",
+   "label": "UPI",
+   "no_copy": 1
+  },
+  {
+   "fieldname": "section_break_wtso",
+   "fieldtype": "Section Break"
+  },
+  {
+   "depends_on": "eval:doc.cheque==1\r\n",
+   "fieldname": "cheque_date",
+   "fieldtype": "Date",
+   "label": "Cheque Date",
+   "mandatory_depends_on": "eval:doc.cheque==1\r\n",
+   "no_copy": 1
+  },
+  {
+   "fieldname": "column_break_lami",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_cgzr",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_comw",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "eval:doc.cheque==1\r\n",
+   "fieldname": "cheque_number",
+   "fieldtype": "Data",
+   "label": "Cheque Number",
+   "mandatory_depends_on": "eval:doc.cheque==1\r\n",
+   "no_copy": 1
+  },
+  {
+   "depends_on": "eval:doc.cheque==1\r\n",
+   "fieldname": "cheque_drawer_name",
+   "fieldtype": "Data",
+   "label": "Cheque Drawer Name",
+   "mandatory_depends_on": "eval:doc.cheque==1\r\n",
+   "no_copy": 1
+  },
+  {
+   "depends_on": "eval:doc.cheque==1\r\n",
+   "fieldname": "cheque_bank_name",
+   "fieldtype": "Data",
+   "label": "Cheque Bank Name",
+   "mandatory_depends_on": "eval:doc.cheque==1\r\n",
+   "no_copy": 1
+  },
+  {
+   "depends_on": "eval:doc.pos==1\r\n",
+   "fieldname": "pos_reference_number",
+   "fieldtype": "Data",
+   "label": "POS Reference Number",
+   "mandatory_depends_on": "eval:doc.pos==1\r\n",
+   "no_copy": 1
+  },
+  {
+   "depends_on": "eval:doc.pos==1\r\n",
+   "fieldname": "edc_bank_name",
+   "fieldtype": "Data",
+   "label": "EDC Bank Name",
+   "mandatory_depends_on": "eval:doc.pos==1\r\n",
+   "no_copy": 1
+  },
+  {
+   "depends_on": "eval:doc.pos==1\r\n",
+   "fieldname": "bank_card_name",
+   "fieldtype": "Data",
+   "label": "Bank Card Name",
+   "mandatory_depends_on": "eval:doc.pos==1\r\n",
+   "no_copy": 1
+  },
+  {
+   "depends_on": "eval:doc.pos==1\r\n",
+   "fieldname": "card_last_four_digits",
+   "fieldtype": "Data",
+   "label": "Card Last Four Digits",
+   "mandatory_depends_on": "eval:doc.pos==1\r\n",
+   "no_copy": 1
+  },
+  {
+   "depends_on": "eval:doc.upi==1\r\n",
+   "fieldname": "epay_transaction_number",
+   "fieldtype": "Data",
+   "label": "Epay Transaction Number",
+   "mandatory_depends_on": "eval:doc.upi==1\r\n",
+   "no_copy": 1
+  },
+  {
+   "depends_on": "eval:doc.upi==1\r\n",
+   "fieldname": "epay_bank_name",
+   "fieldtype": "Data",
+   "label": "Epay Bank Name",
+   "mandatory_depends_on": "eval:doc.upi==1\r\n",
+   "no_copy": 1
+  },
+  {
+   "depends_on": "eval:doc.upi==1\r\n",
+   "fieldname": "epay_bank_date",
+   "fieldtype": "Date",
+   "label": "Epay Bank Date",
+   "mandatory_depends_on": "eval:doc.upi==1\r\n",
+   "no_copy": 1
+  },
+  {
+   "depends_on": "eval:doc.upi==1\r\n",
+   "fieldname": "organization_name",
+   "fieldtype": "Data",
+   "label": "Organization Name",
+   "mandatory_depends_on": "eval:doc.upi==1\r\n",
+   "no_copy": 1
+  },
+  {
+   "fieldname": "section_break_cvkb",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "billing_date",
+   "fieldtype": "Date",
+   "label": "Billing Date",
+   "no_copy": 1
+  },
+  {
+   "fieldname": "column_break_usec",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "payment_collected_by",
+   "fieldtype": "Data",
+   "label": "Payment Collected By",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "fetch_from": "colony.colony",
+   "fieldname": "colony_name",
+   "fieldtype": "Data",
+   "label": "Colony Name",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "ulb.concatenation_name",
+   "fieldname": "ulb_name",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "ULB Name"
+  },
+  {
+   "depends_on": "eval:doc.total_due>0",
+   "fieldname": "payment_method_section",
+   "fieldtype": "Section Break",
+   "label": "Payment Method"
+  },
+  {
+   "default": "0",
+   "fieldname": "due_cash",
+   "fieldtype": "Check",
+   "label": "Cash"
+  },
+  {
+   "fieldname": "column_break_dgzp",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "due_cheque",
+   "fieldtype": "Check",
+   "label": "Cheque"
+  },
+  {
+   "fieldname": "section_break_cfnq",
+   "fieldtype": "Section Break"
+  },
+  {
+   "depends_on": "eval:doc.due_cheque == 1",
+   "fieldname": "due_cheque_issue_date",
+   "fieldtype": "Date",
+   "label": "Cheque Issue Date",
+   "mandatory_depends_on": "eval:doc.due_cheque == 1"
+  },
+  {
+   "fieldname": "due_cheque_status",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Cheque Status"
+  },
+  {
+   "fieldname": "column_break_rin8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "eval:doc.due_cheque == 1",
+   "fieldname": "due_cheque_number",
+   "fieldtype": "Data",
+   "label": "Cheque Number",
+   "mandatory_depends_on": "eval:doc.due_cheque == 1"
+  },
+  {
+   "fieldname": "column_break_hyov",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "eval:doc.due_cheque == 1",
+   "fieldname": "due_account_holder_name",
+   "fieldtype": "Data",
+   "label": "Account Holder Name",
+   "mandatory_depends_on": "eval:doc.due_cheque == 1"
+  },
+  {
+   "fieldname": "column_break_2ckj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "eval:doc.due_cheque == 1",
+   "fieldname": "due_bank_name",
+   "fieldtype": "Data",
+   "label": "Bank Name",
+   "mandatory_depends_on": "eval:doc.due_cheque == 1"
+  },
+  {
+   "fieldname": "section_break_ceye",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "demand_and_credits",
+   "fieldtype": "JSON",
+   "label": "Demand and Credit"
+  },
+  {
+   "fieldname": "column_break_nvyf",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "cheque_approved",
+   "fieldtype": "Check",
+   "label": "Cheque Approved"
+  },
+  {
+   "fieldname": "column_break_hhxa",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "cheque_approved_for_clear_dues",
+   "fieldtype": "Check",
+   "label": "Cheque Approved for Clear Dues"
+  },
+  {
+   "fieldname": "column_break_sqmh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "ref_doc",
+   "fieldtype": "Data",
+   "label": "Ref Doc"
+  },
+  {
+   "fieldname": "demand_date",
+   "fieldtype": "Date",
+   "label": "Demand Date"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_digitally_signed",
+   "fieldtype": "Check",
+   "hidden": 1,
+   "label": "Is Digitally Signed"
+  },
+  {
+   "fieldname": "esigned_cerificate_url",
+   "fieldtype": "Attach",
+   "label": "ESigned Certificate URL"
+  },
+  {
+   "fieldname": "certificate_url",
+   "fieldtype": "Attach",
+   "label": "Certificate URL"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-06-18 17:58:34.203149",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Water Disconnection",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Water Clerk",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Water HOD",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Water CMO",
+   "select": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Water Administrator",
+   "select": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

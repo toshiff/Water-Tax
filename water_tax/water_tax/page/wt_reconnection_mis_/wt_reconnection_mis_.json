@@ -1,0 +1,29 @@
+{
+ "content": null,
+ "creation": "2025-02-04 13:05:12.122408",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2025-07-23 12:28:22.932207",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "wt_reconnection_mis_",
+ "owner": "Administrator",
+ "page_name": "wt_reconnection_mis_",
+ "roles": [
+  {
+   "role": "Water Administrator"
+  },
+  {
+   "role": "Water CMO"
+  },
+  {
+   "role": "Water Clerk"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 1,
+ "title": "Reconnection Report"
+}

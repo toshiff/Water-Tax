@@ -1,0 +1,95 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-07-22 17:45:32.205141",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "action_by",
+  "remark",
+  "submittedcomment_datetime",
+  "verification_type",
+  "mode_of_payment",
+  "mode_of_collection",
+  "enp_transaction_id",
+  "status",
+  "attachment"
+ ],
+ "fields": [
+  {
+   "fieldname": "remark",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Remark",
+   "read_only": 1
+  },
+  {
+   "fieldname": "submittedcomment_datetime",
+   "fieldtype": "Datetime",
+   "in_list_view": 1,
+   "label": "Submitted/Comment Datetime",
+   "read_only": 1
+  },
+  {
+   "fieldname": "attachment",
+   "fieldtype": "Attach",
+   "in_list_view": 1,
+   "label": "Attachment",
+   "read_only": 1
+  },
+  {
+   "fieldname": "action_by",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Action By",
+   "read_only": 1
+  },
+  {
+   "fieldname": "verification_type",
+   "fieldtype": "Data",
+   "label": "Verification Type",
+   "read_only": 1
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Status",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval: doc.mode_of_payment",
+   "fieldname": "mode_of_payment",
+   "fieldtype": "Data",
+   "label": "Mode of Payment",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval: doc.mode_of_collection",
+   "fieldname": "mode_of_collection",
+   "fieldtype": "Data",
+   "label": "Mode of Collection",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval: doc.enp_transaction_id",
+   "fieldname": "enp_transaction_id",
+   "fieldtype": "Data",
+   "label": "Enp Transaction Id",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-05-28 17:56:49.207382",
+ "modified_by": "Administrator",
+ "module": "Water Tax",
+ "name": "Approval Attachment",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

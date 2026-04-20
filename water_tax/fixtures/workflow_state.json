@@ -1,0 +1,110 @@
+[
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2024-12-17 14:44:39.226166",
+  "name": "Payment Approval",
+  "style": "",
+  "workflow_state_name": "Payment Approval"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2024-09-12 14:39:21.902886",
+  "name": "Inspection Done/Demand Generated",
+  "style": "",
+  "workflow_state_name": "Inspection Done/Demand Generated"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2024-09-12 14:40:08.955615",
+  "name": "Returned",
+  "style": "",
+  "workflow_state_name": "Returned"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2024-09-13 14:44:39.226166",
+  "name": "Returned L2",
+  "style": "",
+  "workflow_state_name": "Returned L2"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2024-09-12 14:39:30.624104",
+  "name": "Payment Collected",
+  "style": "",
+  "workflow_state_name": "Payment Collected"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2024-09-12 14:38:45.067981",
+  "name": "Document Verified",
+  "style": "",
+  "workflow_state_name": "Document Verified"
+ },
+ {
+    "docstatus": 0,
+    "doctype": "Workflow State",
+    "icon": "",
+    "modified": "2024-12-23 18:38:45.067981",
+    "name": "Returned L3",
+    "style": "",
+    "workflow_state_name": "Returned L3"
+},
+{
+    "docstatus": 0,
+    "doctype": "Workflow State",
+    "icon": "",
+    "modified": "2024-12-23 18:38:45.067981",
+    "name": "Returned L4",
+    "style": "",
+    "workflow_state_name": "Returned L4"
+},
+{
+    "docstatus": 0,
+    "doctype": "Workflow State",
+    "icon": "",
+    "modified": "2024-12-23 18:38:45.067981",
+    "name": "Returned L5",
+    "style": "",
+    "workflow_state_name": "Returned L5"
+},
+{
+    "docstatus": 0,
+    "doctype": "Workflow State",
+    "icon": "",
+    "modified": "2024-12-27 18:38:45.067981",
+    "name": "Demand Generated",
+    "style": "",
+    "workflow_state_name": "Demand Generated"
+},
+{
+    "docstatus": 0,
+    "doctype": "Workflow State",
+    "icon": "",
+    "modified": "2024-12-31 17:10:45.067981",
+    "name": "Demand Approved",
+    "style": "",
+    "workflow_state_name": "Demand Approved"
+},
+{
+    "docstatus": 0,
+    "doctype": "Workflow State",
+    "icon": "",
+    "modified": "2024-12-30 16:55:45.067981",
+    "name": "Site Inspected",
+    "style": "",
+    "workflow_state_name": "Site Inspected"
+}
+]
